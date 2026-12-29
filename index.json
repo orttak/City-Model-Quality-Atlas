@@ -4547,14 +4547,6 @@
       "href": "fixtures/citydoctor/AllPolygonsWrongOrientation_Test1/fixture.json"
     },
     {
-      "id": "HFT/feature_types",
-      "title": "Feature types test (undocumented)",
-      "role": "unlabelled",
-      "source": "citydoctor",
-      "scene": false,
-      "href": "fixtures/citydoctor/feature_types/fixture.json"
-    },
-    {
       "id": "HFT/QA-CS-CONCOMP",
       "title": "Two gabled houses in one building, local coordinates",
       "role": "defect",
@@ -4577,14 +4569,6 @@
       "source": "citydoctor",
       "scene": true,
       "href": "fixtures/citydoctor/QA-CS-OUTEREDGE/fixture.json"
-    },
-    {
-      "id": "HFT/SimpleSolid_SrefBS",
-      "title": "Valid gabled house (base model)",
-      "role": "control",
-      "source": "citydoctor",
-      "scene": true,
-      "href": "fixtures/citydoctor/SimpleSolid_SrefBS/fixture.json"
     },
     {
       "id": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0001",
@@ -4803,6 +4787,14 @@
       "href": "fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001/fixture.json"
     },
     {
+      "id": "HFT/SimpleSolid_SrefBS",
+      "title": "Valid gabled house (base model)",
+      "role": "control",
+      "source": "citydoctor",
+      "scene": true,
+      "href": "fixtures/citydoctor/SimpleSolid_SrefBS/fixture.json"
+    },
+    {
       "id": "HFT/SimpleSolid_SrefBS_SchematronTest",
       "title": "Schematron test on the gabled house (undocumented)",
       "role": "unlabelled",
@@ -4865,6 +4857,14 @@
       "source": "citydoctor",
       "scene": false,
       "href": "fixtures/citydoctor/SolidSelfIntTest1/fixture.json"
+    },
+    {
+      "id": "HFT/feature_types",
+      "title": "Feature types test (undocumented)",
+      "role": "unlabelled",
+      "source": "citydoctor",
+      "scene": false,
+      "href": "fixtures/citydoctor/feature_types/fixture.json"
     },
     {
       "id": "own/00_base",

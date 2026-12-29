@@ -24,12 +24,6 @@
     },
     {
       "rel": "item",
-      "href": "./citydoctor/feature_types/fixture.json",
-      "type": "application/json",
-      "title": "Feature types test (undocumented)"
-    },
-    {
-      "rel": "item",
       "href": "./citydoctor/QA-CS-CONCOMP/fixture.json",
       "type": "application/json",
       "title": "Two gabled houses in one building, local coordinates"
@@ -45,12 +39,6 @@
       "href": "./citydoctor/QA-CS-OUTEREDGE/fixture.json",
       "type": "application/json",
       "title": "Two gabled houses in one building, one of them open"
-    },
-    {
-      "rel": "item",
-      "href": "./citydoctor/SimpleSolid_SrefBS/fixture.json",
-      "type": "application/json",
-      "title": "Valid gabled house (base model)"
     },
     {
       "rel": "item",
@@ -216,6 +204,12 @@
     },
     {
       "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS/fixture.json",
+      "type": "application/json",
+      "title": "Valid gabled house (base model)"
+    },
+    {
+      "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS_SchematronTest/fixture.json",
       "type": "application/json",
       "title": "Schematron test on the gabled house (undocumented)"
@@ -261,6 +255,12 @@
       "href": "./citydoctor/SolidSelfIntTest1/fixture.json",
       "type": "application/json",
       "title": "Solid self-intersection test 1 (undocumented)"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/feature_types/fixture.json",
+      "type": "application/json",
+      "title": "Feature types test (undocumented)"
     },
     {
       "rel": "item",

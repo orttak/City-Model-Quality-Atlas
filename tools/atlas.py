@@ -42,7 +42,7 @@ def path_of(rec):
 
 def record_files():
     for group in GROUPS:
-        for p in sorted((ROOT / group).glob("*/*/fixture.json" if group == "fixtures" else "*.json")):
+        for p in sorted((ROOT / group).glob("*/*/fixture.json" if group == "fixtures" else "*.json"), key=Path.as_posix):  # paths themselves sort differently on Windows and Linux
             if p.name != "catalog.json":
                 yield p.relative_to(ROOT).as_posix()
 
@@ -164,7 +164,7 @@ def generate():
                              link("describedby", p, "README.md", "Overview", "text/markdown"), link("index", p, "index.json", "All defects, sources, requirements and test models in one file"),
                              link("resolve", p, "resolve/index.json", "Source and code to defect or requirement")]
                    + [link("child", p, f"{g}/catalog.json", g.capitalize()) for g in GROUPS]
-                   + [link("schema", p, q.relative_to(ROOT).as_posix(), q.name, "application/schema+json") for q in sorted((ROOT / "schemas").glob("*.json"))]})
+                   + [link("schema", p, q.relative_to(ROOT).as_posix(), q.name, "application/schema+json") for q in sorted((ROOT / "schemas").glob("*.json"), key=Path.as_posix)]})
     out["index.json"] = dump({"title": "All defects, sources, requirements and test models", "defects": index,
                               "sources": [{**{k: s[k] for k in ("id", "title", "source_type", "publisher", "summary", "version")}, "codes": len({c["code"] or c.get("text") for c in s["codes"] if c["kind"] != "no_code"}), "href": path_of(s)} for s in of("source")],
                               "requirements": [{**{k: q[k] for k in ("id", "title", "format", "module", "section", "citygml_classes")}, "href": path_of(q)} for q in of("requirement")],
