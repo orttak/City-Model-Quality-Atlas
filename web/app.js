@@ -4,7 +4,7 @@ const ROOT = new URL("..", import.meta.url), $ = s => document.querySelector(s),
 const cache = new Map();
 const get = path => { // records never change while the page is open
   const url = new URL(path, ROOT).href;
-  if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); }));
+  if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); }).catch(e => { cache.delete(url); throw e; })); // a failed load may be tried again
   return cache.get(url);
 };
 /** h("p.dim", {…}, children): text always goes in as text, never as HTML. */
@@ -133,7 +133,7 @@ async function defectPage(id) {
     g.untested_proposals && [h("h3", "Untested proposals"), table(["First tell apart", "Then", "Only if", "Avoid", "Check afterwards"], g.untested_proposals.map(p => [p.alternatives, p.action, p.precondition, p.avoid, p.check_after]))],
     h("h3", "Limits"), list(g.limitations),
     d.open_question && [h("h2", "Open question"), h("p", d.open_question)],
-  ], shown && shown.start];
+  ], shown ? shown.start : null];
 }
 async function sourcePage(id) {
   const s = await get(`sources/${id}.json`), link = m => h("div", h("a", { href: to(m.target_type, m.target) }, m.target_type === "defect" ? titles[m.target] : m.target), h("span.dim", ` ${RELATION[m.relation]}`), m.note && h("div.dim", m.note));
