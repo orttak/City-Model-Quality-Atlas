@@ -5,10 +5,10 @@
   "version": "3.18.3, commit 031f3296c9, and its history",
   "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2",
   "licence": {
-    "spdx": "LGPL-3.0-only",
+    "spdx": "LGPL-3.0-or-later",
     "commercial_use": "yes",
-    "material_in_atlas": "codes; test files made at HFT Stuttgart, byte for byte",
-    "note": "The repository README and LICENSE state LGPL 3.0. The header comment of most copied files has a field 'Lizenz:' that is empty."
+    "material_in_atlas": "codes as identifiers; test files made at HFT Stuttgart, byte for byte",
+    "note": "LICENSE holds LGPL 3; the source headers say \"version 3 of the License, or (at your option) any later version\". Copyright 2020 Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart. The header comment of most copied test files has a field \"Lizenz:\" that is empty."
   },
   "codes": [
     {

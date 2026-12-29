@@ -7,7 +7,8 @@
   "licence": {
     "spdx": "MIT",
     "commercial_use": "yes",
-    "material_in_atlas": "input checks in own words"
+    "material_in_atlas": "input checks in own words",
+    "note": "LICENSE: MIT, copyright 2013 Architecture and Building Systems, ETH Zurich."
   },
   "codes": [
     {

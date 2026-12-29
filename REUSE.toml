@@ -1,0 +1,27 @@
+# Licence of every file, readable by machines (https://reuse.software). In words: LICENSING.md
+version = 1
+
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 Mehmet Akif Ortak"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "fixtures/val3dity/**"
+SPDX-FileCopyrightText = "2011-2026 3D geoinformation research group, TU Delft"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "fixtures/citydoctor/**"
+SPDX-FileCopyrightText = "2020 Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart"
+SPDX-License-Identifier = "LGPL-3.0-or-later"
+
+[[annotations]]
+path = "fixtures/own/**"
+SPDX-FileCopyrightText = ["2020 Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart", "2026 Mehmet Akif Ortak"]
+SPDX-License-Identifier = "LGPL-3.0-or-later"
+
+[[annotations]]
+path = "web/vendor/**"
+SPDX-FileCopyrightText = "2010-2025 three.js authors"
+SPDX-License-Identifier = "MIT"

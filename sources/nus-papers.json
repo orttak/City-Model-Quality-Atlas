@@ -4,9 +4,10 @@
   "title": "Biljecki and Tauscher 2019; Lei et al. 2023",
   "version": "2019 and 2023",
   "licence": {
-    "commercial_use": "unclear",
-    "material_in_atlas": "named errors in own words (the 2019 paper is CC BY 4.0)",
-    "note": "Licence terms not recorded."
+    "spdx": "CC-BY-4.0",
+    "commercial_use": "yes",
+    "material_in_atlas": "named errors in own words",
+    "note": "Both articles state CC BY 4.0: Biljecki and Tauscher 2019 (doi:10.5194/isprs-annals-IV-4-W8-35-2019); Lei et al. 2023 (Automation in Construction 147, 104716)."
   },
   "codes": [
     {

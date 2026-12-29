@@ -5,9 +5,9 @@
   "version": "OGC 16-064r1 (2016)",
   "url": "https://docs.ogc.org/per/16-064r1.html",
   "licence": {
-    "commercial_use": "unclear",
-    "material_in_atlas": "codes as identifiers; definitions written anew",
-    "note": "Licence terms not recorded."
+    "commercial_use": "yes",
+    "material_in_atlas": "codes and short names as identifiers; definitions written in own words",
+    "note": "OGC Document License Agreement: use, copying and modification are allowed if the copyright notice is kept and changes are marked. Copyright 2015 Open Geospatial Consortium. The Atlas is not approved or adopted by OGC."
   },
   "codes": [
     {

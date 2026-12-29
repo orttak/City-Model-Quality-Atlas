@@ -13,7 +13,7 @@ People and agents can propose three things through GitHub. An issue is enough; a
 1. **Search first.** Look in `index.json`, in the `variants` and `distinguish_from` of the closest defects, and in the open issues.
 2. **Is it a new variant or a new defect?** It is a variant if the definition of an existing defect covers it. If no definition does, open an issue. A new defect id is decided by a maintainer, not in a pull request by an agent.
 3. **Bring evidence that others can repeat:** the smallest file that shows it, tool name, exact version, parameters, and the original report.
-4. **Check the rights.** Only files with a stated licence that allows commercial use and redistribution are copied. If you are not sure, propose a reference (`reference_only`). Make a synthetic file instead of cutting one from a customer's or a city's model.
+4. **Check the rights.** Only files with a stated licence that allows commercial use and redistribution are copied; [LICENSING.md](LICENSING.md) lists the accepted licences. By contributing records or code you agree to MIT for them. If you are not sure, propose a reference (`reference_only`). Make a synthetic file instead of cutting one from a customer's or a city's model.
 5. **Remove private data:** addresses, owner names, real coordinates, local paths.
 
 ## Rules for records

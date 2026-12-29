@@ -33,8 +33,8 @@
     }
   ],
   "licence": {
-    "spdx": "GPL-3.0-only",
-    "holder": "3D geoinformation group, TU Delft",
+    "spdx": "GPL-3.0-or-later",
+    "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
   "demonstrates": [],

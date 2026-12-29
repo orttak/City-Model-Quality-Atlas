@@ -7,7 +7,8 @@
   "licence": {
     "spdx": "MIT",
     "commercial_use": "yes",
-    "material_in_atlas": "codes; the project has no test files, it builds its cases in code"
+    "material_in_atlas": "codes as identifiers; results of runs on the test files. The project has no test files, it builds its cases in code.",
+    "note": "LICENSE: MIT, copyright 2026 DD BIM."
   },
   "codes": [
     {

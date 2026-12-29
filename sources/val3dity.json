@@ -5,9 +5,10 @@
   "version": "2.7.0, commit ea024d2e59, and all tags from 0.9",
   "url": "https://github.com/tudelft3d/val3dity",
   "licence": {
-    "spdx": "GPL-3.0-only",
+    "spdx": "GPL-3.0-or-later",
     "commercial_use": "yes",
-    "material_in_atlas": "codes; test files, byte for byte"
+    "material_in_atlas": "codes as identifiers; test files, byte for byte",
+    "note": "LICENSE holds GPL 3; the source headers say \"version 3 of the License, or (at your option) any later version\". Copyright 2011-2026, 3D geoinformation research group, TU Delft."
   },
   "codes": [
     {

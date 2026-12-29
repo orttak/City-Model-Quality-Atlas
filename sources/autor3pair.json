@@ -6,8 +6,8 @@
   "url": "https://github.com/Lkeurentjes/AUTOr3pair",
   "licence": {
     "commercial_use": "unclear",
-    "material_in_atlas": "names of repair routines; none of its files",
-    "note": "No licence stated in the repository."
+    "material_in_atlas": "names of repair routines; results of runs on the test files; none of its own files",
+    "note": "No licence stated in the repository, so nothing of it may be copied. Checked again on 2026-12-29."
   },
   "codes": [
     {

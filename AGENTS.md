@@ -50,7 +50,7 @@ After a repair, compare more than validity: extent, volume, number of polygons, 
 - `demonstrates[].link` says how strong the label is. `label` is an expected result stated upstream; `observed` is only a validator report.
 - `role: control` files are free of the defect. Use them to find false alarms.
 - Several `.poly` files form one solid: outer shell first, then inner shells.
-- Keep the licence with the file (`licence.spdx`). GPL and LGPL files stay under GPL and LGPL.
+- Keep the licence with the file (`licence.spdx`). GPL and LGPL files stay under GPL and LGPL. `LICENSING.md` explains what that means when you pass them on.
 - `scene.json` is for display only. It is shifted to a local origin. Do not validate or measure it.
 
 ## Data quality

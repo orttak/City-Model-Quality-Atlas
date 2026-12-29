@@ -7,7 +7,8 @@
   "licence": {
     "spdx": "MIT",
     "commercial_use": "yes",
-    "material_in_atlas": "codes"
+    "material_in_atlas": "codes as identifiers; nothing else",
+    "note": "LICENSE: MIT, copyright 2024 Hugo Ledoux."
   },
   "codes": [
     {

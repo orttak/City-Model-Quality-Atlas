@@ -4,9 +4,9 @@
   "title": "PLATEAU Technical Report 61",
   "version": "table 3-15 (Japanese)",
   "licence": {
-    "commercial_use": "unclear",
+    "commercial_use": "yes",
     "material_in_atlas": "check names as identifiers",
-    "note": "Licence terms not recorded."
+    "note": "The PLATEAU site policy offers its content under the Public Data License 1.0, compatible with CC BY 4.0. No licence statement for the report itself was found. Source: PLATEAU, Ministry of Land, Infrastructure, Transport and Tourism of Japan."
   },
   "codes": [
     {

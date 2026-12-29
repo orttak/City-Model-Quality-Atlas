@@ -97,7 +97,7 @@ function facts(f, e, path) {
       ["Place of the defect", f.location ? f.location.basis : "Not recorded, so nothing is marked in red"],
       ...(f.validator_results ?? []).map(v => [v.tool, [v.result, v.note && h("span.dim", ` (${v.note})`)]]),
       ["Origin", [f.source.url ? h("a", { href: f.source.url }, sources[f.source.source] ?? f.source.source) : `${sources[f.source.source] ?? f.source.source}. ${f.source.note ?? ""}`, f.source.commit && `, commit ${f.source.commit.slice(0, 10)}`]],
-      ["Licence", [f.licence.spdx ?? "none stated", f.licence.holder && `, ${f.licence.holder}`, f.licence.note && h("div.dim", f.licence.note)]],
+      ["Licence", [f.licence.spdx ?? "None stated", f.licence.holder && `, ${f.licence.holder}`, f.licence.note && h("div.dim", f.licence.note)]],
       ["Files", f.files ? f.files.map((x, i) => [i > 0 && ", ", h("a", at(x.path), x.path)]) : "Not copied into the Atlas; open the origin"],
       ...(f.notes ?? []).map(n => ["Note", n])]),
     repairs.length > 0 && [h("h3", "What the repair tools did"), table(["Tool", "Result", "Polygons", "New points", "Steps"], repairs.map(r => [h("a", at(r.path), r.tool), h("span", { class: VERDICT[r.verdict][0] }, VERDICT[r.verdict][1], r.difference && ` (${r.difference})`),
@@ -137,7 +137,7 @@ async function defectPage(id) {
 }
 async function sourcePage(id) {
   const s = await get(`sources/${id}.json`), link = m => h("div", h("a", { href: to(m.target_type, m.target) }, m.target_type === "defect" ? titles[m.target] : m.target), h("span.dim", ` ${RELATION[m.relation]}`), m.note && h("div.dim", m.note));
-  return [[h("h1", s.title), h(".facts", h("span", s.version), h("span", `Licence: ${s.licence.spdx ?? "not recorded"}`), s.url && h("a", { href: s.url }, "Website"), h("a", file(`sources/${id}.json`), "JSON")),
+  return [[h("h1", s.title), h(".facts", h("span", s.version), h("span", `Licence: ${s.licence.spdx ?? "see the note below"}`), s.url && h("a", { href: s.url }, "Website"), h("a", file(`sources/${id}.json`), "JSON")),
     h("p", `Commercial use: ${s.licence.commercial_use}. Taken into the Atlas: ${s.licence.material_in_atlas}.`), s.licence.note && h("p.dim", s.licence.note),
     s.codes.length > 0 && table(["Code", "Version looked at", "What it is", "Stands for"], s.codes.map(c => [[c.code && h("code", c.code), c.text && h("div.dim", c.text)], c.versions, KIND[c.kind], c.maps_to.length ? c.maps_to.map(link) : h("span.dim", c.note)]))]];
 }

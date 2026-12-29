@@ -5,9 +5,9 @@
   "version": "OGC 12-019",
   "url": "https://docs.ogc.org/is/12-019/12-019.html",
   "licence": {
-    "commercial_use": "unclear",
-    "material_in_atlas": "requirement ids; definitions written anew",
-    "note": "Licence terms not recorded."
+    "commercial_use": "yes",
+    "material_in_atlas": "requirement ids and short names; content of the requirements in own words",
+    "note": "OGC Document License Agreement: use, copying and modification are allowed if the copyright notice is kept and changes are marked. Copyright 2012 Open Geospatial Consortium. The wording of the Atlas is not approved or adopted by OGC."
   },
   "codes": [
     {

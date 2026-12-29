@@ -103,8 +103,8 @@
     "The correct result is two houses of 56.25 m3 each. The repairs were compared by total volume only."
   ],
   "licence": {
-    "spdx": "LGPL-3.0-only",
-    "holder": "HFT Stuttgart",
+    "spdx": "LGPL-3.0-or-later",
+    "holder": "Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart",
     "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
   },
   "links": [

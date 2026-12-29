@@ -56,4 +56,8 @@ python tools/atlas.py build    # after every change of a record
 python tools/atlas.py check    # schemas, ids, links, checksums, generated files
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Licences: own content MIT; test files keep their upstream licence, see [LICENSES/README.md](LICENSES/README.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+Own content: MIT. The test files are not MIT: `fixtures/val3dity/` is GPL-3.0-or-later, `fixtures/citydoctor/` and `fixtures/own/` are LGPL-3.0-or-later. Commercial use is allowed for all of them. [LICENSING.md](LICENSING.md) lists every source with its licence and what was taken from it.

@@ -4,9 +4,9 @@
   "title": "PLATEAU Standard Product Specification",
   "version": "5.1, section 6.3 (Japanese)",
   "licence": {
-    "commercial_use": "unclear",
-    "material_in_atlas": "rule ids; conditions in own words",
-    "note": "Licence terms not recorded."
+    "commercial_use": "yes",
+    "material_in_atlas": "rule ids; conditions in own words, in English",
+    "note": "The PLATEAU site policy offers its content under the Public Data License 1.0, compatible with CC BY 4.0, with attribution and a mark on changes. No licence statement for the specification itself was found. Source: PLATEAU, Ministry of Land, Infrastructure, Transport and Tourism of Japan; reworded for the Atlas."
   },
   "codes": [
     {

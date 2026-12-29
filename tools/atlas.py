@@ -233,6 +233,7 @@ def check():
             for name in on_disk ^ set(listed): say(p, f"{name} is {'not listed in the record' if name in on_disk else 'missing'}")
             for name in on_disk & set(listed):
                 if hashlib.sha256((folder / name).read_bytes()).hexdigest() != listed[name]["sha256"]: say(p, f"{name}: SHA-256 differs")
+            if on_disk and r["licence"]["spdx"] and not (ROOT / "LICENSES" / f"{r['licence']['spdx']}.txt").is_file(): say(p, f"text of the licence {r['licence']['spdx']} is missing in LICENSES/")
             if on_disk and not r["licence"]["spdx"]: say(p, "files without a stated licence must not be copied; use availability reference_only")
     if errors: return errors
 

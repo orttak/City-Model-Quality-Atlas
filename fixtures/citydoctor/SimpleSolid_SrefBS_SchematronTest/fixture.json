@@ -24,8 +24,8 @@
     }
   ],
   "licence": {
-    "spdx": "LGPL-3.0-only",
-    "holder": "HFT Stuttgart",
+    "spdx": "LGPL-3.0-or-later",
+    "holder": "Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart",
     "note": "Origin of the geometry not stated in the file, or no defect described. Not copied."
   },
   "demonstrates": [],

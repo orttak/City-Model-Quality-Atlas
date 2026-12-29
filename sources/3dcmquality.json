@@ -7,7 +7,8 @@
   "licence": {
     "spdx": "CC-BY-NC-4.0",
     "commercial_use": "no",
-    "material_in_atlas": "property names as identifiers; nothing else"
+    "material_in_atlas": "property names as identifiers; nothing else",
+    "note": "LICENSE: CC BY-NC 4.0, copyright 2025 Alper Tunga Akin. Do not copy the ontology or the shapes into the Atlas."
   },
   "codes": [
     {
