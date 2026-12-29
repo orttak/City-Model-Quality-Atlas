@@ -1,0 +1,74 @@
+{
+  "type": "fixture",
+  "id": "own/11_parts_overlap",
+  "role": "defect",
+  "description": "Two copies of a house as building parts, shifted by 1.5 m, so that they overlap.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE-bldg:BP-OVERLAP",
+      "variant": "large-overlap",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "atlas-research",
+    "derived_from": "HFT/SimpleSolid_SrefBS",
+    "note": "One change made to the CityDoctor file SimpleSolid_SrefBS.gml."
+  },
+  "availability": "included",
+  "validator_results": [
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_BS_UNFRAGMENTED x2"
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "GE_BP_HEALING_FAILED x2, GE_B_INVALID_BUILDING_PARTS x1, GE_SO_BUILDINGPARTS_OVERLAP x2"
+    }
+  ],
+  "files": [
+    {
+      "path": "11_parts_overlap.gml",
+      "role": "geometry",
+      "sha256": "2abb5b07cce7a42a9c25ce3613cc4e7e4fa32e34c9525463542da473dcbc1281",
+      "bytes": 11107
+    }
+  ],
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart (base file); change by the CityGML Quality Atlas",
+    "note": "Derived from an LGPL file, so the licence of that file applies."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/atlas-research.json",
+      "type": "application/json",
+      "title": "Own observations of the research D01 to D16"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "Building parts overlap"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

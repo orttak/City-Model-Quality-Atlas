@@ -1,0 +1,390 @@
+{
+  "type": "source",
+  "id": "autor3pair",
+  "title": "AUTOr3pair",
+  "version": "1.0.0, commit 71a2792c09",
+  "url": "https://github.com/Lkeurentjes/AUTOr3pair",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "names of repair routines; none of its files",
+    "note": "No licence stated in the repository."
+  },
+  "codes": [
+    {
+      "code": "Ringr3pair101",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "Healer counts positions (<4) incl. closing point; CityDoctor counts <3 exactly distinct vertices"
+        }
+      ]
+    },
+    {
+      "code": "Ringr3pair102",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "tolerance: val3dity snap_tol 0.001 m, CityDoctor minVertexDistance 0.0001 m; the two are not the same operation"
+        }
+      ]
+    },
+    {
+      "versions": "1.0.0",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "cannot be expressed in CityJSON, so val3dity 2.7.0 cannot find it there; CityDoctor compares exactly, Healer with a point threshold"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "Ringr3pair104",
+      "text": "convex hull of the ring",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "CityDoctor id covers four defects: repeated point, point on edge, edge-edge, degenerate ring"
+        }
+      ]
+    },
+    {
+      "versions": "1.0.0",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "all tools report ring self-intersection for i105"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "Polyr3pair201",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "QIE spells INTERSECTION, tools spell INTERSECTING; val3dity class comes from the GEOS message text; CityDoctor ignores crossings within 1 % of a segment end"
+        },
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "Equivalent on the four fixtures; algorithms differ"
+        }
+      ]
+    },
+    {
+      "versions": "1.0.0",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "val3dity 2.2.0 gives 202, 2.7.0 gives 201 for the same file: bundled GEOS changed"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "Polyr3pair203",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "default 0.01 m in val3dity and CityDoctor; Healer uses sqrt(3)/2 * 10^-decimals and a minimax plane"
+        }
+      ]
+    },
+    {
+      "code": "Polyr3pair204",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "val3dity 20 deg (1 deg before 2.x); CityDoctor 1 deg and off by default"
+        }
+      ]
+    },
+    {
+      "code": "Polyr3pair206",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "CityDoctor needs every vertex of the hole outside; partly outside holes go to INTERSECTING_RINGS"
+        }
+      ]
+    },
+    {
+      "code": "Polyr3pair207",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "CityDoctor also reports duplicated rings here"
+        }
+      ]
+    },
+    {
+      "code": "Polyr3pair208",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "related"
+        }
+      ]
+    },
+    {
+      "code": "Shellr3pair301",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_S_TOO_FEW_POLYGONS",
+          "target_type": "defect",
+          "relation": "related"
+        }
+      ]
+    },
+    {
+      "code": "Shellr3pair302",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "val3dity snaps within 0.001 m and tests the triangulated shell; CityDoctor tests original edges with exact vertex identity"
+        }
+      ]
+    },
+    {
+      "code": "Shellr3pair303",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "val3dity merged 303+304 on 2017-10-27; dangling faces are NOT_CLOSED in CityDoctor"
+        },
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "see previous row; i304_1 is in fact an open T-junction, not a non-manifold edge"
+        }
+      ]
+    },
+    {
+      "code": "Shellr3pair305",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "order: CityDoctor reports an open part first"
+        }
+      ]
+    },
+    {
+      "code": "Shellr3pair306",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a roof tip touching the floor: val3dity invalid, CityDoctor valid"
+        }
+      ]
+    },
+    {
+      "code": "Shellr3pair307",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "val3dity result depends on face order"
+        }
+      ]
+    },
+    {
+      "code": "Solidr3pair405",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "val3dity 308 disappeared; 405 took over for solids"
+        }
+      ]
+    },
+    {
+      "code": "Solidr3pair401",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERSECTION_SHELLS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair routine named after the val3dity code"
+        }
+      ]
+    },
+    {
+      "code": "Solidr3pair402",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_DUPLICATED_SHELLS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair routine named after the val3dity code"
+        }
+      ]
+    },
+    {
+      "code": "Solidr3pair403",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair routine named after the val3dity code"
+        }
+      ]
+    },
+    {
+      "code": "Solidr3pair404",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair routine named after the val3dity code"
+        }
+      ]
+    },
+    {
+      "code": "SolidIr3pair501",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CS_INTERSECTION_SOLIDS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair routine named after the val3dity code"
+        }
+      ]
+    },
+    {
+      "code": "SolidIr3pair502",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CS_DUPLICATED_SOLIDS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair routine named after the val3dity code"
+        }
+      ]
+    },
+    {
+      "code": "SolidIr3pair503",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CS_DISCONNECTED_SOLIDS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair routine named after the val3dity code"
+        }
+      ]
+    },
+    {
+      "code": "BuildingPartr3pair601",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BP-OVERLAP",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair routine named after the val3dity code"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

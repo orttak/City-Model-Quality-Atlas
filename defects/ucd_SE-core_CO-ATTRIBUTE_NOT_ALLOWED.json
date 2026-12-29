@@ -1,0 +1,65 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CO-ATTRIBUTE_NOT_ALLOWED",
+  "id_status": "proposed",
+  "title": "Forbidden attribute present",
+  "definition": "An attribute is present although it is forbidden.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_CompletenessOmission / DQ_NonQuantitativeAttributeCorrectness"
+  },
+  "citygml_classes": [
+    "any feature"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citydoctor",
+      "code": "SE_ATTRIBUTE_INVALID",
+      "text": "invalid",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "relation": "same",
+      "note": "CityDoctor documentation: an attribute is present but forbidden. The code is set by the Schematron rule that fires; requirement R_SE_ATTRIBUTES_VALID in QualityADE."
+    },
+    {
+      "source": "qualityade",
+      "code": "SE_ATTRIBUTE_INVALID",
+      "text": "QualityADE",
+      "versions": "QualityADE from 1.0.0",
+      "kind": "code",
+      "relation": "same",
+      "note": "added to the schema in 1.0.0 together with the requirement R_SE_ATTRIBUTES_VALID"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_SE_ATTRIBUTES_VALID",
+      "versions": "QualityADE 1.0.0 and 2.0.0, requirement id not in CityDoctor's own list",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "a requirement id, not an error code: the requirement behind SE_ATTRIBUTE_INVALID"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CO-ATTRIBUTE_NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

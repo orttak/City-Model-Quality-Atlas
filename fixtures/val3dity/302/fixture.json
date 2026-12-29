@@ -1,0 +1,172 @@
+{
+  "type": "fixture",
+  "id": "V3D/302",
+  "role": "defect",
+  "description": "Unit cube without its bottom.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "variant": "missing-face",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/302.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/302.poly",
+    "sha256": "88edb9c57bdd2b47fa9cd205aaf3649bee2ce175da64c05397b52234a31c3b38"
+  },
+  "availability": "included",
+  "expected": "302 S_NOT_CLOSED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "302x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1 SE_POLYGON_WITHOUT_SURFACEx5",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "location": {
+    "points": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "edges": [
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "basis": "report of val3dity 2.7.0 and CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "302.poly",
+      "role": "geometry",
+      "sha256": "88edb9c57bdd2b47fa9cd205aaf3649bee2ce175da64c05397b52234a31c3b38",
+      "bytes": 225
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "907bf3f3bc89e911221f331483f33c0ca7c4f4d6aa190d85d94d91415d912a4c",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        5,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "302 SHELL_NOT_CLOSED": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

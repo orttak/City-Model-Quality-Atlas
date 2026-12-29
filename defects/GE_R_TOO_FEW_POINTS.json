@@ -1,0 +1,207 @@
+{
+  "type": "defect",
+  "id": "GE_R_TOO_FEW_POINTS",
+  "id_status": "ogc",
+  "title": "Ring with too few points",
+  "definition": "A ring has fewer than three different points (the repeated closing point not counted).",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "ring",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:LinearRing"
+  ],
+  "variants": [
+    {
+      "id": "two-point-ring",
+      "title": "Ring with one or two different points",
+      "description": "The ring names at most two positions; it spans no area."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_R_COLLAPSED_TO_LINE",
+      "difference": "Too few points: fewer than three different positions. Collapsed: three or more, all on one line.",
+      "basis": "definition"
+    },
+    {
+      "defect": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "difference": "A repeated point can leave a ring with fewer than three different points; then both conditions hold and tools report only one of them.",
+      "basis": "measured",
+      "evidence": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "tooFewPoints",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no: program stops"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Ringr3pair101",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "Healer counts positions (<4) incl. closing point; CityDoctor counts <3 exactly distinct vertices"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_R_TOO_FEW_POINTS",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same",
+      "note": "Healer counts positions (<4) incl. closing point; CityDoctor counts <3 exactly distinct vertices"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_TOO_FEW_POINTS",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_R_TOO_FEW_POINTS",
+      "versions": "0.4.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "Healer counts positions (<4) incl. closing point; CityDoctor counts <3 exactly distinct vertices"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_PL_TOO_FEW_POINTS",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "older name; the tool counts fewer than 4 positions including the closing point"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CP-NUMPOINTS",
+      "text": "Ring too few points",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same",
+      "note": "mapping given in OGC 16-064r1 section 7.7"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "RING_NOT_ENOUGH_POINTS",
+      "text": "ring not enough points",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same",
+      "note": "message: fewer than 3 points"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_R_TOO_FEW_POINTS",
+      "text": "too few points",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau-61",
+      "code": "TOPOLOGICAL_SHORTAGE_POINT_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "relation": "related",
+      "note": "a sub-code of the topology check of the road generator; the report states no count"
+    },
+    {
+      "source": "plateau",
+      "code": "L07",
+      "text": "near consecutive vertices",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "L07 asks for fewer than 2 points, OGC for fewer than 3 different points"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_R_TOO_FEW_POINTS",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "101",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same",
+      "note": "Healer counts positions (<4) incl. closing point; CityDoctor counts <3 exactly distinct vertices"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0001",
+      "link": "label",
+      "variant": "two-point-ring",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0001-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/i101_1",
+      "link": "label",
+      "variant": "two-point-ring",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i101_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/101",
+      "link": "label",
+      "variant": "two-point-ring",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/101/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_R_TOO_FEW_POINTS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_COLLAPSED_TO_LINE.json",
+      "type": "application/json",
+      "title": "Ring collapsed to a line"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_CONSECUTIVE_POINTS_SAME.json",
+      "type": "application/json",
+      "title": "Repeated neighbouring point in a ring"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "type": "guide",
+  "id": "guide:GE_R_SELF_INTERSECTION",
+  "defect": "GE_R_SELF_INTERSECTION",
+  "evidence_level": "measured",
+  "causes": [
+    {
+      "cause": "bow tie from a wrong vertex order; ring closed early; repeated point that is not a neighbour",
+      "basis": "upstream",
+      "evidence": "AUTOr3pair data/README.md"
+    },
+    {
+      "cause": "parts of different height were pulled up one by one, so walls exist twice",
+      "basis": "upstream",
+      "evidence": "PLATEAU / AIGID article 2025 (D10)"
+    }
+  ],
+  "repair_results": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 11,
+      "valid_in_both_validators_after": 11,
+      "files_with_new_vertex_positions": 2,
+      "files_with_changed_extent": 3,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured",
+      "known_building": {
+        "files": 4,
+        "restored": 4,
+        "valid_but_different": 0,
+        "not_valid": 0
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "defective_files": 4,
+      "valid_in_both_validators_after": 4,
+      "files_with_new_vertex_positions": 1,
+      "files_with_changed_extent": 0,
+      "ids_lost": 4,
+      "surface_types_changed": 4,
+      "known_building": {
+        "files": 4,
+        "restored": 3,
+        "valid_but_different": 1,
+        "not_valid": 0
+      }
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "replace the ring by its 2D convex hull",
+      "tool": "AUTOr3pair 1.0.0 (Ringr3pair104)",
+      "result": "11/11 valid in both; true building restored 4/4",
+      "side_effects": "new vertex positions in 2 files, changed extent in 3",
+      "basis": "measured",
+      "evidence": "D13_repair_by_class.csv"
+    },
+    {
+      "method": "same tool when the hull does not end it",
+      "tool": "AUTOr3pair 1.0.0",
+      "result": "QIE/i104_2: after 104 and 307, 49 rounds of 303 and a global wrap (1001): valid in both, 8 -> 28 polygons, extent 1.0 -> 1.57 m",
+      "basis": "measured",
+      "evidence": "repair_result.csv; RepairReport.json"
+    },
+    {
+      "method": "whole-building healing",
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "4/4 valid in both; 3/4 restored, 1 with other vertices",
+      "side_effects": "ids lost in 4/4",
+      "basis": "measured"
+    },
+    {
+      "method": "insert a node at the crossing, or split at loops",
+      "tool": "Alam et al. 2013",
+      "result": "not measured",
+      "basis": "upstream"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "the ring is concave: a convex hull fills every notch (follows from the method; the four truth files are convex)",
+    "the finding comes from CityDoctor alone: first find out which of the four defects it is"
+  ],
+  "evidence_needed": [
+    "the intended outline: cadastral footprint or source model; orthophoto for a roof outline"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Sampling artefact versus genuine edge or missing fragment",
+      "action": "Restore source vertices or split on an evidenced break",
+      "precondition": "Compare exact local coordinates and authoring tolerances with source",
+      "avoid": "Do not collapse a narrow feature or invent a closing edge",
+      "check_after": "Check vertex lineage, ring simplicity, face area, adjacency and displacement",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "tls",
+        "photo"
+      ]
+    },
+    {
+      "alternatives": "Encoding, missing field or reference versus import loss",
+      "action": "Recover original field, reference or occurrence",
+      "precondition": "Compare source paths and export history, identify unique intended target",
+      "avoid": "Never guess a target or erase an unresolved external link",
+      "check_after": "Parse, check unique typed targets, inbound links and round trip",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim"
+      ]
+    },
+    {
+      "alternatives": "Generalised network versus gap or bad junction segmentation",
+      "action": "Rebuild evidenced shared edge or reference",
+      "precondition": "Compare same-level neighbours and shared breaklines",
+      "avoid": "Do not join different levels or close intentional gaps",
+      "check_after": "Check road connectivity, shared nodes, area and grades",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "register",
+        "true",
+        "ortho",
+        "mobile",
+        "street",
+        "als"
+      ]
+    }
+  ],
+  "limitations": [
+    "\"Valid after\" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean that the result matches the real building.",
+    "All figures come from small test files. The known building is one gabled house (the SimpleSolid series). Nothing was measured on real city data.",
+    "AUTOr3pair rewrote the surface types in every run; types and ids were not compared afterwards."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

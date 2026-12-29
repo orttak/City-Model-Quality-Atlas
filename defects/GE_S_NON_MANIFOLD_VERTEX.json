@@ -1,0 +1,230 @@
+{
+  "type": "defect",
+  "id": "GE_S_NON_MANIFOLD_VERTEX",
+  "id_status": "ogc",
+  "title": "Non-manifold vertex",
+  "definition": "The polygons around a vertex do not form one fan: two parts of the shell meet in a single point.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "shell",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "variants": [
+    {
+      "id": "dangling-face",
+      "title": "Dangling face",
+      "description": "An extra face hangs on the shell by one point."
+    },
+    {
+      "id": "volumes-touch-in-point",
+      "title": "Two volumes touch in a point",
+      "description": "Two closed bodies in one shell share a single vertex."
+    },
+    {
+      "id": "hole-touches-side",
+      "title": "A tunnel touches the side",
+      "description": "A torus whose hole touches the outer faces."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "difference": "A dangling face has free edges. CityDoctor reports an open shell, val3dity a non-manifold case (303).",
+      "basis": "measured",
+      "evidence": "V3D/303"
+    },
+    {
+      "defect": "GE_S_NON_MANIFOLD_EDGE",
+      "difference": "Vertex: parts meet in one point. Edge: more than two polygons use one edge. val3dity from 2.0.0 reports both as 303.",
+      "basis": "measured"
+    },
+    {
+      "defect": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "difference": "Pieces that do not touch at all, or pieces that meet in a single point.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isVertexManifold",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Shellr3pair303",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "val3dity merged 303+304 on 2017-10-27; dangling faces are NOT_CLOSED in CityDoctor"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_NON_MANIFOLD_VERTEX",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity merged 303+304 on 2017-10-27; dangling faces are NOT_CLOSED in CityDoctor"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "val3dity merged 303+304 on 2017-10-27; dangling faces are NOT_CLOSED in CityDoctor"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS-UMBRELLA",
+      "text": "Non-manifold vertex",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_S_NON_MANIFOLD_VERTEX",
+      "text": "non manifold vertex",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_S_NON_MANIFOLD_VERTEX",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "303",
+      "text": "NON_MANIFOLD_VERTEX",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same",
+      "note": "from 2.0.0 the number 303 is NON_MANIFOLD_CASE and covers vertex and edge"
+    },
+    {
+      "source": "val3dity",
+      "code": "303",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "broader",
+      "note": "val3dity merged 303+304 on 2017-10-27; dangling faces are NOT_CLOSED in CityDoctor"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0003-T0001",
+      "link": "label",
+      "variant": "volumes-touch-in-point",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0003-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/i303_1",
+      "link": "label",
+      "variant": "dangling-face",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i303_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/i303_2",
+      "link": "label",
+      "variant": "dangling-face",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i303_2/fixture.json"
+    },
+    {
+      "fixture": "QIE/i303_3",
+      "link": "label",
+      "variant": "volumes-touch-in-point",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i303_3/fixture.json"
+    },
+    {
+      "fixture": "V3D/303",
+      "link": "label",
+      "variant": "dangling-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/303/fixture.json"
+    },
+    {
+      "fixture": "V3D/303_1",
+      "link": "label",
+      "variant": "volumes-touch-in-point",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/303_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/303_2",
+      "link": "label",
+      "variant": "hole-touches-side",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/303_2/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_S_NON_MANIFOLD_VERTEX.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "Non-manifold edge"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_MULTIPLE_CONNECTED_COMPONENTS.json",
+      "type": "application/json",
+      "title": "Shell in several pieces"
+    }
+  ]
+}

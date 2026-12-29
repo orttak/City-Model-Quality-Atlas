@@ -1,0 +1,1034 @@
+{
+  "type": "Catalog",
+  "id": "fixtures",
+  "title": "Fixtures",
+  "description": "Test geometries, each linked to the defect and variant it shows.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/AllPolygonsWrongOrientation_Test1/fixture.json",
+      "type": "application/json",
+      "title": "HFT/AllPolygonsWrongOrientation_Test1"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/feature_types/fixture.json",
+      "type": "application/json",
+      "title": "HFT/feature_types"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/QA-CS-CONCOMP/fixture.json",
+      "type": "application/json",
+      "title": "HFT/QA-CS-CONCOMP"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/QA-CS-CONCOMPGK/fixture.json",
+      "type": "application/json",
+      "title": "HFT/QA-CS-CONCOMPGK"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/QA-CS-OUTEREDGE/fixture.json",
+      "type": "application/json",
+      "title": "HFT/QA-CS-OUTEREDGE"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0001-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0002/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0002"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0003/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0003"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0003-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0003-T0002/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0002"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0004-T0004/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0004-T0004"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0004-T0005/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0004-T0005"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0001-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0001-T0002/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0002"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0001-T0003/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0003"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0002-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0002-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0002-T0002/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0002-T0002"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0003-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0004-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0004-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0006-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0006-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0001-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0001-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0002-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0002-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0003-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0003-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0004-T0002/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0004-T0002"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS_SchematronTest/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS_SchematronTest"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SimpleSolid_SrefBS_XMLInvalid/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SimpleSolid_SrefBS_XMLInvalid"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/Snapping_test2/fixture.json",
+      "type": "application/json",
+      "title": "HFT/Snapping test2"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SolidSelfIntTest-known_false_positive1/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SolidSelfIntTest-known_false_positive1"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SolidSelfIntTest-known_false_positive2/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SolidSelfIntTest-known_false_positive2"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SolidSelfIntTest-known_false_positive_Big_Mesh1/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SolidSelfIntTest-known_false_positive_Big_Mesh1"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SolidSelfIntTest-known_false_positive_Big_Mesh2/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SolidSelfIntTest-known_false_positive_Big_Mesh2"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor/SolidSelfIntTest1/fixture.json",
+      "type": "application/json",
+      "title": "HFT/SolidSelfIntTest1"
+    },
+    {
+      "rel": "item",
+      "href": "./own/00_base/fixture.json",
+      "type": "application/json",
+      "title": "own/00_base"
+    },
+    {
+      "rel": "item",
+      "href": "./own/01_no_roof_surface/fixture.json",
+      "type": "application/json",
+      "title": "own/01_no_roof_surface"
+    },
+    {
+      "rel": "item",
+      "href": "./own/02_no_ground_surface/fixture.json",
+      "type": "application/json",
+      "title": "own/02_no_ground_surface"
+    },
+    {
+      "rel": "item",
+      "href": "./own/03_no_wall_surface/fixture.json",
+      "type": "application/json",
+      "title": "own/03_no_wall_surface"
+    },
+    {
+      "rel": "item",
+      "href": "./own/04_one_wall_unclassified/fixture.json",
+      "type": "application/json",
+      "title": "own/04_one_wall_unclassified"
+    },
+    {
+      "rel": "item",
+      "href": "./own/05_roof_called_wall/fixture.json",
+      "type": "application/json",
+      "title": "own/05_roof_called_wall"
+    },
+    {
+      "rel": "item",
+      "href": "./own/06_wall_called_roof/fixture.json",
+      "type": "application/json",
+      "title": "own/06_wall_called_roof"
+    },
+    {
+      "rel": "item",
+      "href": "./own/07_ground_called_roof/fixture.json",
+      "type": "application/json",
+      "title": "own/07_ground_called_roof"
+    },
+    {
+      "rel": "item",
+      "href": "./own/08_wall_called_ground/fixture.json",
+      "type": "application/json",
+      "title": "own/08_wall_called_ground"
+    },
+    {
+      "rel": "item",
+      "href": "./own/09_building_id_missing/fixture.json",
+      "type": "application/json",
+      "title": "own/09_building_id_missing"
+    },
+    {
+      "rel": "item",
+      "href": "./own/10_polygon_id_twice/fixture.json",
+      "type": "application/json",
+      "title": "own/10_polygon_id_twice"
+    },
+    {
+      "rel": "item",
+      "href": "./own/11_parts_overlap/fixture.json",
+      "type": "application/json",
+      "title": "own/11_parts_overlap"
+    },
+    {
+      "rel": "item",
+      "href": "./own/12_parts_apart/fixture.json",
+      "type": "application/json",
+      "title": "own/12_parts_apart"
+    },
+    {
+      "rel": "item",
+      "href": "./own/13_window_outside_wall/fixture.json",
+      "type": "application/json",
+      "title": "own/13_window_outside_wall"
+    },
+    {
+      "rel": "item",
+      "href": "./own/14_no_solid/fixture.json",
+      "type": "application/json",
+      "title": "own/14_no_solid"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i101_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i101_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i102_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i102_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i103_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i103_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i104_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i104_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i104_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i104_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i105_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i105_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i201_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i201_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i202_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i202_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i204_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i204_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i204_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i204_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i205_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i205_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i206_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i206_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i207_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i207_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i208_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i208_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i301_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i301_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i301_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i301_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i302_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i302_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i302_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i302_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i303_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i303_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i303_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i303_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i303_3/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i303_3"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i304_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i304_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i304_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i304_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i305_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i305_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i305_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i305_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i306_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i306_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i306_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i306_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i306_3/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i306_3"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i306_4/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i306_4"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i307_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i307_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i308_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i308_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/i308_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/i308_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/t203_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/t203_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/t203_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/t203_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/t203_3/fixture.json",
+      "type": "application/json",
+      "title": "QIE/t203_3"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/t203_4/fixture.json",
+      "type": "application/json",
+      "title": "QIE/t203_4"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/t203_5/fixture.json",
+      "type": "application/json",
+      "title": "QIE/t203_5"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/t302_1/fixture.json",
+      "type": "application/json",
+      "title": "QIE/t302_1"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/t302_2/fixture.json",
+      "type": "application/json",
+      "title": "QIE/t302_2"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/t302_3/fixture.json",
+      "type": "application/json",
+      "title": "QIE/t302_3"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v001/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v001"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v002/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v002"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v003/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v003"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v004/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v004"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v005/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v005"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v006/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v006"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v007/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v007"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v008/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v008"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v009/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v009"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v011/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v011"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v012/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v012"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v013/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v013"
+    },
+    {
+      "rel": "item",
+      "href": "./qie/v014/fixture.json",
+      "type": "application/json",
+      "title": "QIE/v014"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/101/fixture.json",
+      "type": "application/json",
+      "title": "V3D/101"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/102/fixture.json",
+      "type": "application/json",
+      "title": "V3D/102"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/104/fixture.json",
+      "type": "application/json",
+      "title": "V3D/104"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/104_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/104_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/104_2/fixture.json",
+      "type": "application/json",
+      "title": "V3D/104_2"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/104_3/fixture.json",
+      "type": "application/json",
+      "title": "V3D/104_3"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/104_4/fixture.json",
+      "type": "application/json",
+      "title": "V3D/104_4"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/201/fixture.json",
+      "type": "application/json",
+      "title": "V3D/201"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/201_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/201_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/202/fixture.json",
+      "type": "application/json",
+      "title": "V3D/202"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/203/fixture.json",
+      "type": "application/json",
+      "title": "V3D/203"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/203_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/203_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/203_2/fixture.json",
+      "type": "application/json",
+      "title": "V3D/203_2"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/204_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/204_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/204_valid_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/204_valid_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/204_valid_2/fixture.json",
+      "type": "application/json",
+      "title": "V3D/204_valid_2"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/205/fixture.json",
+      "type": "application/json",
+      "title": "V3D/205"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/206/fixture.json",
+      "type": "application/json",
+      "title": "V3D/206"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/206_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/206_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/207/fixture.json",
+      "type": "application/json",
+      "title": "V3D/207"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/207_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/207_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/207_2/fixture.json",
+      "type": "application/json",
+      "title": "V3D/207_2"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/208/fixture.json",
+      "type": "application/json",
+      "title": "V3D/208"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/301/fixture.json",
+      "type": "application/json",
+      "title": "V3D/301"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/301_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/301_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/302/fixture.json",
+      "type": "application/json",
+      "title": "V3D/302"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/302_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/302_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/302_2/fixture.json",
+      "type": "application/json",
+      "title": "V3D/302_2"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/303/fixture.json",
+      "type": "application/json",
+      "title": "V3D/303"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/303_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/303_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/303_2/fixture.json",
+      "type": "application/json",
+      "title": "V3D/303_2"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/303_cs/fixture.json",
+      "type": "application/json",
+      "title": "V3D/303_cs"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/304_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/304_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/304_2/fixture.json",
+      "type": "application/json",
+      "title": "V3D/304_2"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/305/fixture.json",
+      "type": "application/json",
+      "title": "V3D/305"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/305_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/305_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/306/fixture.json",
+      "type": "application/json",
+      "title": "V3D/306"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/306_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/306_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/307/fixture.json",
+      "type": "application/json",
+      "title": "V3D/307"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/307_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/307_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/401/fixture.json",
+      "type": "application/json",
+      "title": "V3D/401"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/401_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/401_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/401_2/fixture.json",
+      "type": "application/json",
+      "title": "V3D/401_2"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/401_3/fixture.json",
+      "type": "application/json",
+      "title": "V3D/401_3"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/401_4/fixture.json",
+      "type": "application/json",
+      "title": "V3D/401_4"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/401_5/fixture.json",
+      "type": "application/json",
+      "title": "V3D/401_5"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/401_6/fixture.json",
+      "type": "application/json",
+      "title": "V3D/401_6"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/402_in_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/402_in_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/403/fixture.json",
+      "type": "application/json",
+      "title": "V3D/403"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/404/fixture.json",
+      "type": "application/json",
+      "title": "V3D/404"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/405/fixture.json",
+      "type": "application/json",
+      "title": "V3D/405"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/501/fixture.json",
+      "type": "application/json",
+      "title": "V3D/501"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/501_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/501_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/502/fixture.json",
+      "type": "application/json",
+      "title": "V3D/502"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/503/fixture.json",
+      "type": "application/json",
+      "title": "V3D/503"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/601/fixture.json",
+      "type": "application/json",
+      "title": "V3D/601"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/601_1/fixture.json",
+      "type": "application/json",
+      "title": "V3D/601_1"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/empty_primitive/fixture.json",
+      "type": "application/json",
+      "title": "V3D/empty_primitive"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/inner_shell/fixture.json",
+      "type": "application/json",
+      "title": "V3D/inner_shell"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity/invalid_json_cityjson/fixture.json",
+      "type": "application/json",
+      "title": "V3D/invalid_json_cityjson"
+    }
+  ]
+}

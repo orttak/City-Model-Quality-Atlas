@@ -1,0 +1,62 @@
+{
+  "type": "fixture",
+  "id": "V3D/invalid_json_cityjson",
+  "role": "defect",
+  "description": "CityJSON file with a missing brace.",
+  "demonstrates": [
+    {
+      "defect": "ucd:SC-core:CM-NOT_WELL_FORMED",
+      "variant": "json-missing-brace",
+      "link": "label",
+      "note": "label in the upstream test suite"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_file_format/invalid_json_cityjson.json",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_file_format/invalid_json_cityjson.json",
+    "sha256": "fd63e6b57d7434dd9118dc91fad63912a5bfec283c732aabe24f5a6b7543cc80"
+  },
+  "availability": "included",
+  "expected": "val3dity test suite: 901",
+  "files": [
+    {
+      "path": "invalid_json_cityjson.json",
+      "role": "geometry",
+      "sha256": "fd63e6b57d7434dd9118dc91fad63912a5bfec283c732aabe24f5a6b7543cc80",
+      "bytes": 1074
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_SC-core_CM-NOT_WELL_FORMED.json",
+      "type": "application/json",
+      "title": "Document not well-formed"
+    }
+  ]
+}

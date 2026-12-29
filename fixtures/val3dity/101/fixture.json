@@ -1,0 +1,120 @@
+{
+  "type": "fixture",
+  "id": "V3D/101",
+  "role": "defect",
+  "description": "Unit cube; one ring has two points, another only one.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_TOO_FEW_POINTS",
+      "variant": "two-point-ring",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/101.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/101.poly",
+    "sha256": "ff1e71008e8fca592ab8af60b5c67f147c785b616eff973ec9f5caca818eb3bf"
+  },
+  "availability": "included",
+  "expected": "101 R_TOO_FEW_POINTS",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "101x2",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_R_TOO_FEW_POINTSx2 SE_POLYGON_WITHOUT_SURFACEx6",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "location": {
+    "faces": [
+      0,
+      1
+    ],
+    "basis": "report of val3dity 2.7.0 and CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "101.poly",
+      "role": "geometry",
+      "sha256": "ff1e71008e8fca592ab8af60b5c67f147c785b616eff973ec9f5caca818eb3bf",
+      "bytes": 231
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "116fb6106090cd449febd4fe8c118b601ff6489d462fdff69a6f160b9b264e4d",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        6,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "101 TOO_FEW_POINTS": 2,
+        "302 SHELL_NOT_CLOSED": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_TOO_FEW_POINTS.json",
+      "type": "application/json",
+      "title": "Ring with too few points"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

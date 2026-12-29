@@ -1,0 +1,194 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+  "id_status": "proposed",
+  "title": "Required attribute missing",
+  "definition": "A required attribute or property is absent.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_CompletenessOmission / DQ_NonQuantitativeAttributeCorrectness"
+  },
+  "citygml_classes": [
+    "any feature"
+  ],
+  "variants": [
+    {
+      "id": "no-solid",
+      "title": "Building without a solid",
+      "description": "The missing property is the solid; required by the default rule of CityDoctor, not by CityGML."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "missing envelope properties",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "input rule of a simulation tool"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_ATTRIBUTE_MISSING",
+      "text": "missing",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_ATTRIBUTE_MISSING",
+      "text": "missing",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "CityDoctor default rule: a building must have a solid. A tool rule, not CityGML."
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_MISSING_MAIN_BUILDING",
+      "text": "missing main building",
+      "versions": "CityDoctor 3.18.3 healing module, commit 031f3296c9",
+      "kind": "check",
+      "relation": "related",
+      "note": "not an error code: the id of CityDoctor's healing method HealMainBuilding, which acts on the attribute-missing error. The baseline listed it as an error."
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_MISSING_LOD2_SOLID",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "not an error code: the id of the healing method HealMissingSolid"
+    },
+    {
+      "source": "plateau",
+      "code": "C05",
+      "text": "mandatory property absent",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    },
+    {
+      "source": "plateau",
+      "code": null,
+      "text": "missing survey metadata",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "restates C07 and C08"
+    },
+    {
+      "source": "plateau",
+      "code": "C06",
+      "text": "required property absent",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "attributes the extended product specification names as target"
+    },
+    {
+      "source": "plateau",
+      "code": "C07",
+      "text": "source quality metadata",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "quality attribute: kind of source material; Japan profile"
+    },
+    {
+      "source": "plateau",
+      "code": "C08",
+      "text": "survey provenance",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "quality attribute: kind of survey result; Japan profile"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-04",
+      "text": "use hierarchy",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "conditional: uro:majorUsage2 needs uro:majorUsage; Japan ADE"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-05",
+      "text": "use hierarchy",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "conditional: uro:detailedUsage levels; Japan ADE"
+    },
+    {
+      "source": "qualityade",
+      "code": "SEM_ATTRIBUTE_MISSING",
+      "versions": "QualityADE 0.1 only",
+      "kind": "code",
+      "relation": "same",
+      "note": "older spelling; SE_ATTRIBUTE_MISSING from 0.1.1"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_SE_ATTRIBUTES_EXISTING",
+      "versions": "QualityADE requirement id, 0.1.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_SEM_ATTRIBUTES_EXISTING",
+      "versions": "QualityADE requirement id, 0.1 only (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "609",
+      "text": "CITYOBJECT_HAS_NO_GEOMETRY",
+      "versions": "2.0.0 to 2.3.1",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "the missing property is the geometry of a city object; withdrawn after 2.3.1"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/14_no_solid",
+      "link": "label",
+      "variant": "no-solid",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/14_no_solid/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CO-ATTRIBUTE_MISSING.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

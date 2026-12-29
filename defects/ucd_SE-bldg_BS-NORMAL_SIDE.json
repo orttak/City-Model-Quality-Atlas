@@ -1,0 +1,60 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:BS-NORMAL_SIDE",
+  "id_status": "proposed",
+  "title": "Boundary surface faces the wrong side",
+  "definition": "A boundary surface faces the wrong side: an outer surface into the building, or a room surface out of the room.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "bldg:_BoundarySurface"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "difference": "Geometry of the shell, or direction of a thematic surface.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L-bldg-10",
+      "text": "orientation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_BS-NORMAL_SIDE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "All polygons facing inward"
+    }
+  ]
+}

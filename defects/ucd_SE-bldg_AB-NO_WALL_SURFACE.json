@@ -1,0 +1,75 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:AB-NO_WALL_SURFACE",
+  "id_status": "proposed",
+  "title": "No WallSurface",
+  "definition": "A building or building part has boundary surfaces but none is a WallSurface. A rule of tools and delivery profiles, not of CityGML 2.0.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "bldg:_AbstractBuilding",
+    "bldg:WallSurface"
+  ],
+  "variants": [
+    {
+      "id": "wall-labels-lost",
+      "title": "Wall polygons without label",
+      "description": "The wall polygons are in the solid, but no WallSurface holds them."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygmlhealer",
+      "code": "SE_BP_TOO_FEW_WALL_SURFACES",
+      "text": "no valid wall",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "same",
+      "note": "despite its name the code fires only when there is no wall at all"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "CITYGML_MISSING_WALL_SURFACE",
+      "text": "citygml missing wall surface",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same",
+      "note": "a warning in the tool"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/03_no_wall_surface",
+      "link": "label",
+      "variant": "wall-labels-lost",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/03_no_wall_surface/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_AB-NO_WALL_SURFACE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

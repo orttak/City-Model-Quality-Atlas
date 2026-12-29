@@ -1,0 +1,113 @@
+{
+  "type": "fixture",
+  "id": "V3D/201_1",
+  "role": "defect",
+  "description": "A single polygon whose hole crosses the outer ring.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_INTERSECTION_RINGS",
+      "variant": "inner-crosses-outer",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/201_1.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/201_1.poly",
+    "sha256": "67ebfb54feec51e32c35e9e2133a4179b232536978fa3fd72eeabae043f4cf5d"
+  },
+  "availability": "included",
+  "expected": "201 P_INTERSECTING_RINGS",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "201x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_INTERSECTING_RINGSx1 SE_POLYGON_WITHOUT_SURFACEx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "files": [
+    {
+      "path": "201_1.poly",
+      "role": "geometry",
+      "sha256": "67ebfb54feec51e32c35e9e2133a4179b232536978fa3fd72eeabae043f4cf5d",
+      "bytes": 152
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "1ba95ab515e5cc95cc638e88b34fa285526668407e534e5b96cdb7230bfd25c0",
+      "verdict": "not_valid",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "S_TOO_FEW_POLYGONS"
+      },
+      "polygons": [
+        1,
+        1
+      ],
+      "new_vertex_positions": 1,
+      "extent": [
+        [
+          1.5,
+          1.5,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "operations": {
+        "Semantic repairs Validate and set all semantics": 1,
+        "201 INTERSECTION_RINGS": 1,
+        "301 TOO_FEW_POLYGONS": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_INTERSECTION_RINGS.json",
+      "type": "application/json",
+      "title": "Rings of a polygon intersect"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

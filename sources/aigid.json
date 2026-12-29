@@ -1,0 +1,69 @@
+{
+  "type": "source",
+  "id": "aigid",
+  "title": "AIGID article with three examples",
+  "version": "2025",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "cases in own words",
+    "note": "Licence terms not recorded."
+  },
+  "codes": [
+    {
+      "text": "point spacing on round pillar",
+      "versions": "article with three examples, as cited in D10",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a case: dense points on a round pillar fall under the 0.01 m rule of L07"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "duplicate walls from stepped extrusion",
+      "versions": "article with three examples, as cited in D10",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a case: doubled walls after a stepped extrusion"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "roof exit interpenetrates volume",
+      "versions": "article with three examples, as cited in D10",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BP-OVERLAP",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a case: a roof exit runs into the building body. The baseline pointed to val3dity 501."
+        }
+      ],
+      "code": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

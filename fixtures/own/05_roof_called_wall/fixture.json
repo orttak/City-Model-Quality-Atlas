@@ -1,0 +1,94 @@
+{
+  "type": "fixture",
+  "id": "own/05_roof_called_wall",
+  "role": "defect",
+  "description": "House whose roof is stored as WallSurface.",
+  "demonstrates": [
+    {
+      "defect": "SE-bldg:WS-FN",
+      "variant": "sloped",
+      "link": "implied",
+      "note": "the mislabelled wall is not vertical"
+    },
+    {
+      "defect": "ucd:SE-bldg:BS-WRONG_TYPE",
+      "variant": "roof-as-wall",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "atlas-research",
+    "derived_from": "HFT/SimpleSolid_SrefBS",
+    "note": "One change made to the CityDoctor file SimpleSolid_SrefBS.gml."
+  },
+  "availability": "included",
+  "validator_results": [
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "nothing reported"
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "GE_BP_HEALING_FAILED x1, GE_B_INVALID_BUILDING_PARTS x1, SE_BP_MISSING_ROOF_SURFACE x1, SE_BUILDING_NO_VALID_BUILDING_PARTS x1, SE_CITYMODEL_NO_VALID_BUILDINGS x1"
+    }
+  ],
+  "location": {
+    "faces": [
+      5,
+      6
+    ],
+    "basis": "difference to the base file"
+  },
+  "files": [
+    {
+      "path": "05_roof_called_wall.gml",
+      "role": "geometry",
+      "sha256": "4507441be507f3eb4e63ce145a118141583e35256cda093687f5bc7a1ae8adf5",
+      "bytes": 6970
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart (base file); change by the CityGML Quality Atlas",
+    "note": "Derived from an LGPL file, so the licence of that file applies."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/atlas-research.json",
+      "type": "application/json",
+      "title": "Own observations of the research D01 to D16"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/SE-bldg_WS-FN.json",
+      "type": "application/json",
+      "title": "WallSurface is not vertical"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

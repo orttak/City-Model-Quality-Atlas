@@ -1,0 +1,176 @@
+{
+  "type": "defect",
+  "id": "GE_P_INNER_RINGS_NESTED",
+  "id_status": "ogc",
+  "title": "Nested inner rings",
+  "definition": "An inner ring lies completely inside another inner ring.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "polygon",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon"
+  ],
+  "variants": [
+    {
+      "id": "hole-in-hole",
+      "title": "Hole inside a hole",
+      "description": "One inner ring lies inside another."
+    },
+    {
+      "id": "double-nesting",
+      "title": "Several levels of nesting",
+      "description": "A ring in a ring in a ring."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_P_DUPLICATED_RINGS",
+      "difference": "CityDoctor reports identical holes as nested.",
+      "basis": "measured",
+      "evidence": "V3D/202"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "hasInnerNestedRings",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no: same reason as 201"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Polyr3pair207",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "CityDoctor also reports duplicated rings here"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_INNER_RINGS_NESTED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "broader",
+      "note": "CityDoctor also reports duplicated rings here"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "CityDoctor also reports duplicated rings here"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "POLYGON_VOID_ERROR",
+      "text": "polygon void error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "broader"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_P_INNER_RINGS_NESTED",
+      "text": "inner rings nested",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L13",
+      "text": "interior rings",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L13 condition 3: inner rings contain each other"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_P_INNER_RINGS_NESTED",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "207",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same",
+      "note": "CityDoctor also reports duplicated rings here"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001",
+      "link": "label",
+      "variant": "hole-in-hole",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/i207_1",
+      "link": "label",
+      "variant": "hole-in-hole",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i207_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/207",
+      "link": "label",
+      "variant": "hole-in-hole",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/207/fixture.json"
+    },
+    {
+      "fixture": "V3D/207_1",
+      "link": "label",
+      "variant": "double-nesting",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/207_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_P_INNER_RINGS_NESTED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_DUPLICATED_RINGS.json",
+      "type": "application/json",
+      "title": "Duplicated rings in a polygon"
+    }
+  ]
+}

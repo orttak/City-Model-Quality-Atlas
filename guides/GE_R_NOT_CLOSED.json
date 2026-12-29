@@ -1,0 +1,152 @@
+{
+  "type": "guide",
+  "id": "guide:GE_R_NOT_CLOSED",
+  "defect": "GE_R_NOT_CLOSED",
+  "evidence_level": "measured",
+  "causes": [
+    {
+      "cause": "closing point left out on export",
+      "basis": "assumed"
+    },
+    {
+      "cause": "last point differs from the first by rounding",
+      "basis": "upstream",
+      "evidence": "CityGmlHealer PosList.cs:56-72"
+    }
+  ],
+  "repair_results": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 3,
+      "valid_in_both_validators_after": 3,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured",
+      "known_building": {
+        "files": 2,
+        "restored": 2,
+        "valid_but_different": 0,
+        "not_valid": 0
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "defective_files": 2,
+      "valid_in_both_validators_after": 2,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": 2,
+      "surface_types_changed": 2,
+      "known_building": {
+        "files": 2,
+        "restored": 2,
+        "valid_but_different": 0,
+        "not_valid": 0
+      }
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "append the first point",
+      "tool": "CityDoctorHealer, Alam et al. 2013",
+      "result": "not measured (CityDoctorHealer run inconclusive)",
+      "basis": "upstream"
+    },
+    {
+      "method": "whole-building healing",
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "2/2 valid in both validators, true building restored 2/2",
+      "side_effects": "3 of 21 ids lost; one surface object added (ClosureSurface)",
+      "basis": "measured",
+      "evidence": "D13_repair_by_class.csv; repair_result.csv"
+    },
+    {
+      "method": "conversion to CityJSON",
+      "tool": "any",
+      "result": "defect disappears without a repair being recorded",
+      "basis": "measured"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "the ring has fewer than 3 distinct points (that is GE_R_TOO_FEW_POINTS)",
+    "first and last point are far apart: the last point may be a real vertex and the closing point missing, or a wrong vertex"
+  ],
+  "evidence_needed": [
+    "none outside the file: after closing, the polygon must stay planar and the shell must stay closed"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "missing closing coordinate or truncated ring",
+      "action": "restore closing copy in GML only",
+      "precondition": "only the final repeated point is absent",
+      "avoid": "do not invent edge or repeat first CityJSON index",
+      "check_after": "GML closure, ring simplicity and adjacency before conversion"
+    },
+    {
+      "alternatives": "Sampling artefact versus genuine edge or missing fragment",
+      "action": "Restore source vertices or split on an evidenced break",
+      "precondition": "Compare exact local coordinates and authoring tolerances with source",
+      "avoid": "Do not collapse a narrow feature or invent a closing edge",
+      "check_after": "Check vertex lineage, ring simplicity, face area, adjacency and displacement",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "tls",
+        "photo"
+      ]
+    },
+    {
+      "alternatives": "Encoding, missing field or reference versus import loss",
+      "action": "Recover original field, reference or occurrence",
+      "precondition": "Compare source paths and export history, identify unique intended target",
+      "avoid": "Never guess a target or erase an unresolved external link",
+      "check_after": "Parse, check unique typed targets, inbound links and round trip",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim"
+      ]
+    }
+  ],
+  "limitations": [
+    "\"Valid after\" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean that the result matches the real building.",
+    "All figures come from small test files. The known building is one gabled house (the SimpleSolid series). Nothing was measured on real city data.",
+    "AUTOr3pair rewrote the surface types in every run; types and ids were not compared afterwards."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/GE_R_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Ring not closed"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

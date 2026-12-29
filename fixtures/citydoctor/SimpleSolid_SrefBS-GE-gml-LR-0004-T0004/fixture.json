@@ -1,0 +1,181 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0004-T0004",
+  "role": "defect",
+  "description": "Gabled house; a roof ring crosses itself.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_SELF_INTERSECTION",
+      "variant": "bow-tie",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-LR-0004-T0004.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-LR-0004-T0004.gml",
+    "sha256": "8dcdc59fbda2307b4becde144f9cdbfab990c96c6906433a6e9a71aee44dd921"
+  },
+  "availability": "included",
+  "expected": "104 R_SELF_INTERSECTION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "104x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_R_SELF_INTERSECTIONx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "location": {
+    "faces": [
+      5
+    ],
+    "edges": [
+      [
+        [
+          11.5,
+          10.0,
+          4.5
+        ],
+        [
+          10.0,
+          15.0,
+          3.0
+        ]
+      ],
+      [
+        [
+          11.5,
+          15.0,
+          4.5
+        ],
+        [
+          10.0,
+          10.0,
+          3.0
+        ]
+      ]
+    ],
+    "points": [
+      [
+        10.75,
+        12.5,
+        3.75
+      ]
+    ],
+    "basis": "report of val3dity 2.7.0 and CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS-GE-gml-LR-0004-T0004.gml",
+      "role": "geometry",
+      "sha256": "8dcdc59fbda2307b4becde144f9cdbfab990c96c6906433a6e9a71aee44dd921",
+      "bytes": 7064
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "0186245874c85b7ae24f47b43020cf6c96c51fe256942048987e622ae6fe9674",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "operations": {
+        "104 RING_SELF_INTERSECTION": 1,
+        "307 POLYGON_WRONG_ORIENTATION": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "path": "repaired/citygmlhealer-0.4.1.gml",
+      "sha256": "39d34fdd4bd15cd9a00369e4237a23eaba7db8f22124a731fa8639a70b986c39",
+      "verdict": "valid_but_different",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        8
+      ],
+      "new_vertex_positions": 1,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "difference": "volume right, other vertices"
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

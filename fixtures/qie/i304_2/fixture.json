@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i304_2",
+  "role": "defect",
+  "description": "Unit cube split by a face in the middle.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NON_MANIFOLD_EDGE",
+      "variant": "internal-face",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i304_2.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i304_2.gml",
+    "sha256": "f8ccfc83e290a69f8b5f110414d2ff0b0355e22bbcd4bd62f867e3863bed9ed5"
+  },
+  "availability": "reference_only",
+  "expected": "304 S_NON_MANIFOLD_EDGE",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "303x2",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NON_MANIFOLD_EDGEx1 GE_S_NOT_CLOSEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "Non-manifold edge"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "source",
+  "id": "cjval",
+  "title": "cjval",
+  "version": "0.10.0, commit c85df3f8aa",
+  "url": "https://github.com/cityjson/cjval",
+  "licence": {
+    "spdx": "MIT",
+    "commercial_use": "yes",
+    "material_in_atlas": "codes"
+  },
+  "codes": [
+    {
+      "code": "wrong_vertex_index",
+      "versions": "0.10.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:RI-xlink:HREF-NO_TARGET",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "CityJSON: a vertex index without a vertex"
+        }
+      ]
+    },
+    {
+      "code": "parents_children_consistency",
+      "versions": "0.10.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:RI-xlink:HREF-NO_TARGET",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "CityJSON: a parent or child id without an object"
+        }
+      ]
+    },
+    {
+      "text": "CityJSON schema or extension mismatch",
+      "versions": "0.10.0, commit c85df3f8aa",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-SCHEMA_INVALID",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "CityJSON schema instead of XML Schema"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "missing required extension declarations",
+      "versions": "0.10.0, commit c85df3f8aa",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-SCHEMA_INVALID",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "CityJSON only: an extension is used but not declared"
+        }
+      ],
+      "code": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

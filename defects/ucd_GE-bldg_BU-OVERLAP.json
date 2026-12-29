@@ -1,0 +1,89 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-bldg:BU-OVERLAP",
+  "id_status": "proposed",
+  "title": "Buildings overlap",
+  "definition": "The solids of two different buildings overlap.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "bldg:Building"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:GE-bldg:BP-OVERLAP",
+      "difference": "Two buildings, or two parts of one building.",
+      "basis": "definition"
+    },
+    {
+      "defect": "ucd:GE-core:CO-COLLISION",
+      "difference": "Buildings only, or any two city objects. Whether one code should serve both is open.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "overlap in plan and height",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "footprints with heights (2.5D), not solids"
+    },
+    {
+      "source": "citydoctor",
+      "code": "ST_FEATURE_COLLISION",
+      "text": "two buildings",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "relation": "broader",
+      "note": "the collision check covers every pair of city objects and tests polygons, not volumes"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-01",
+      "text": "Solids of different buildings overlap",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-bldg_BU-OVERLAP.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "Building parts overlap"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE-core_CO-COLLISION.json",
+      "type": "application/json",
+      "title": "City objects collide"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "type": "fixture",
+  "id": "QIE/i304_1",
+  "role": "defect",
+  "description": "Unit cube; only one of two neighbours has the extra vertex on the common edge.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NON_MANIFOLD_EDGE",
+      "variant": "mislabelled-t-junction",
+      "link": "label"
+    },
+    {
+      "defect": "ucd:GE_SU_PARTIAL_EDGE",
+      "variant": "t-junction-extra-vertex",
+      "link": "observed",
+      "note": "labelled non-manifold edge upstream; both tools report an open shell"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i304_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i304_1.gml",
+    "sha256": "071fab2a0a76d108ab1f4f86f38a6645c3d509dd1f2b6155467376598558a363"
+  },
+  "availability": "reference_only",
+  "expected": "304 S_NON_MANIFOLD_EDGE",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "302x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "Non-manifold edge"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE_SU_PARTIAL_EDGE.json",
+      "type": "application/json",
+      "title": "Neighbours share only part of an edge"
+    }
+  ]
+}

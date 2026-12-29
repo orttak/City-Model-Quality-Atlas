@@ -1,0 +1,77 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_P_NULL_AREA",
+  "id_status": "proposed",
+  "title": "Tiny or sliver polygon",
+  "definition": "A polygon has an area below the stated threshold (a tiny or sliver polygon) without all its points lying on one line.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "polygon",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_R_COLLAPSED_TO_LINE",
+      "difference": "Collapsed: area exactly zero, all points on one line. Null area: a small area below a stated threshold.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "htw-hft-papers",
+      "code": "CP-NULLAREA",
+      "text": "Ring zero area / collinear",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "related"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "RING_ZERO_AREA",
+      "text": "Polygon with (almost) zero area",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "related",
+      "note": "KIT has no area threshold; a sliver with a small area passes"
+    },
+    {
+      "source": "plateau-61",
+      "code": "MINUSCULE_POLYGON_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "area below the parameter MinArea (square metres)"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_P_NULL_AREA.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_COLLAPSED_TO_LINE.json",
+      "type": "application/json",
+      "title": "Ring collapsed to a line"
+    }
+  ]
+}

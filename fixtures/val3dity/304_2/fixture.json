@@ -1,0 +1,68 @@
+{
+  "type": "fixture",
+  "id": "V3D/304_2",
+  "role": "defect",
+  "description": "Cube with one corner as a separate part.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NON_MANIFOLD_EDGE",
+      "variant": "separate-corner",
+      "link": "label",
+      "note": "label in the upstream test suite"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/304_2.obj",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/304_2.obj",
+    "sha256": "036635d2c9c10aa62081eb40a379d85cfdb21f4b59f0d04f69e005208d502c6b"
+  },
+  "availability": "included",
+  "expected": "val3dity test suite: 303",
+  "files": [
+    {
+      "path": "304_2.obj",
+      "role": "geometry",
+      "sha256": "036635d2c9c10aa62081eb40a379d85cfdb21f4b59f0d04f69e005208d502c6b",
+      "bytes": 2483
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "Non-manifold edge"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

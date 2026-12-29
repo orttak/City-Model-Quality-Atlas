@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i207_1",
+  "role": "defect",
+  "description": "Unit cube with nested rings in the top face.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_INNER_RINGS_NESTED",
+      "variant": "hole-in-hole",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i207_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i207_1.gml",
+    "sha256": "19b000ecff6cd39aee9445f5ef3047646883e005914f3e99b73816edb25f3f2e"
+  },
+  "availability": "reference_only",
+  "expected": "207 P_INNER_RINGS_NESTED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "207x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_INNER_RINGS_NESTEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_INNER_RINGS_NESTED.json",
+      "type": "application/json",
+      "title": "Nested inner rings"
+    }
+  ]
+}

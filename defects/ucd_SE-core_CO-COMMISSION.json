@@ -1,0 +1,95 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CO-COMMISSION",
+  "id_status": "proposed",
+  "title": "Surplus object in the model",
+  "definition": "The model holds an object that does not exist in the real world or in the reference data.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_CompletenessOmission / DQ_CompletenessCommission"
+  },
+  "citygml_classes": [
+    "any feature"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "commission",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "same"
+    },
+    {
+      "source": "plateau-61",
+      "code": "EXCESS_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "relation": "related",
+      "note": "a generated road face sticks out of the source road polygon; measured as area, not as objects"
+    },
+    {
+      "source": "plateau",
+      "code": "C02",
+      "text": "reference count discrepancy",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader"
+    },
+    {
+      "source": "plateau",
+      "code": "C03",
+      "text": "omission or commission",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader"
+    },
+    {
+      "source": "plateau",
+      "code": "C-bldg-02",
+      "text": "IFC building or space reconciliation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower"
+    },
+    {
+      "source": "plateau",
+      "code": "C-bldg-03",
+      "text": "LoD4 opening completeness",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower"
+    },
+    {
+      "source": "plateau",
+      "code": "C-bldg-04",
+      "text": "LoD4 installation excess",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CO-COMMISSION.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002",
+  "role": "defect",
+  "description": "Gabled house; two holes separate a wall.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_INTERIOR_DISCONNECTED",
+      "variant": "two-holes-split",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002.gml",
+    "sha256": "4e9ccfd7aa74bb157d4238365ac7044fd22c41c031dffe8ba550f9ddf0f7d0cd"
+  },
+  "availability": "included",
+  "expected": "205 P_INTERIOR_DISCONNECTED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "205x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_INTERIOR_DISCONNECTEDx1 SE_BS_UNFRAGMENTEDx1",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "location": {
+    "faces": [
+      1
+    ],
+    "basis": "report of val3dity 2.7.0 and CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS-GE-gml-PO-0003-T0002.gml",
+      "role": "geometry",
+      "sha256": "4e9ccfd7aa74bb157d4238365ac7044fd22c41c031dffe8ba550f9ddf0f7d0cd",
+      "bytes": 7648
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "112a8f8b1fbae103fa0cfd585dc478e9fc5243c3f1ad8e7aaa9ac75bb5118689",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "operations": {
+        "205 POLYGON_INTERIOR_DISCONNECTED": 1,
+        "302 SHELL_NOT_CLOSED": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "path": "repaired/citygmlhealer-0.4.1.gml",
+      "sha256": "34c090d9a67daac57e33476da88cf1a2708fd9aed141da53d98c1a87344fe5ef",
+      "verdict": "valid_but_different",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "difference": "volume right, other vertices"
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Polygon interior disconnected"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

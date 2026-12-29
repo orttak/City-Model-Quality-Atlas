@@ -1,0 +1,65 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-tran:TA-OVERLAP",
+  "id_status": "proposed",
+  "title": "Traffic areas overlap",
+  "definition": "Two traffic areas of one road overlap instead of sharing a boundary line or lying apart.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "tran:TrafficArea",
+    "tran:AuxiliaryTrafficArea"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau-61",
+      "code": "SUPERIMPOSE_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "two intersection polygons of the carriageway overlap"
+    },
+    {
+      "source": "plateau-61",
+      "code": "WITHIN_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "one intersection polygon of the carriageway lies inside another"
+    },
+    {
+      "source": "plateau",
+      "code": "L-tran-02",
+      "text": "Neighbouring road surfaces do not share an edge, or overlap",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same",
+      "note": "exceptions: median and separator, median and marginal strip, shoulder and marginal strip"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-tran_TA-OVERLAP.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

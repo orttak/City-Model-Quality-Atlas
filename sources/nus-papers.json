@@ -1,0 +1,162 @@
+{
+  "type": "source",
+  "id": "nus-papers",
+  "title": "Biljecki and Tauscher 2019; Lei et al. 2023",
+  "version": "2019 and 2023",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "named errors in own words (the 2019 paper is CC BY 4.0)",
+    "note": "Licence terms not recorded."
+  },
+  "codes": [
+    {
+      "text": "redundant geometry, profile dependent",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "CO-bldg:BU-003",
+          "target_type": "requirement",
+          "relation": "related",
+          "note": "redundant geometry is named as depending on the profile, not as a defect"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "Solid with internal cavity, compatibility risk",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a valid construct (solid with a cavity) named as a risk for software, not a defect"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "above or below terrain",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BU-TERRAIN_MISMATCH",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "displacement",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "constructive element instead of boundary",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "another defect: a conversion keeps building elements (walls, slabs as bodies) instead of boundary surfaces. No identifier anywhere, no entry."
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "attribute mistranslation",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "a cause (conversion), not another defect"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "omission",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-OMISSION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "commission",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-COMMISSION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "wrong unit",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CM-UNIT_MISMATCH",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "numeric magnitude or format",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CM-UNIT_MISMATCH",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "the symptom (numbers far too large), not the cause"
+        }
+      ],
+      "code": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

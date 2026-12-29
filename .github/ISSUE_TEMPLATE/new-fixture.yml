@@ -1,0 +1,42 @@
+name: New test geometry
+description: A file that shows a defect or tests a limit
+labels: [fixture]
+body:
+  - type: textarea
+    id: defect
+    attributes:
+      label: Defect id and variant
+      description: "What the file shows, or 'control' if it is free of defects"
+    validations:
+      required: true
+  - type: textarea
+    id: origin
+    attributes:
+      label: Origin and licence
+      description: "Who made it, link, commit, licence. Without a licence only a reference is added."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: "And who states it"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: "Tool, exact version, parameters and the original report. Smallest file that shows it."
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Before sending
+      options:
+        - label: I searched the Atlas and the open issues.
+          required: true
+        - label: Nothing here is private, and I may share the attached files.
+          required: true
+        - label: This issue was written by an agent. The person it works for agreed to send it.

@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:RI-gml:SRS-MISSING",
+  "id_status": "proposed",
+  "title": "Reference system missing",
+  "definition": "No coordinate reference system, or no dimension, is given or inherited.",
+  "category": {
+    "domain": "referential integrity",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_DomainConsistency"
+  },
+  "citygml_classes": [
+    "gml:Envelope, srsName"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "sig3d",
+      "code": null,
+      "text": "missing spatial reference or dimension",
+      "versions": "Modeling Guide part 1 v0.7.x, part 2 v2.0.1",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_RI-gml_SRS-MISSING.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

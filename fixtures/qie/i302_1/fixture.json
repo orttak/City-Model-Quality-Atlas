@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i302_1",
+  "role": "defect",
+  "description": "Unit cube without its bottom.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "variant": "missing-face",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i302_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i302_1.gml",
+    "sha256": "edd3d9178b783a20cbd879a3114b1968a8a0e4d156666b994b5ab8222df0abfd"
+  },
+  "availability": "reference_only",
+  "expected": "302 S_NOT_CLOSED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "302x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    }
+  ]
+}

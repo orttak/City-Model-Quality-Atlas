@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_LS_SELF_INTERSECTION",
+  "id_status": "proposed",
+  "title": "Line intersects itself",
+  "definition": "A line crosses or touches itself away from its end points.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "line",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:LineString"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L08",
+      "text": "self crossing or contact",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_LS_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

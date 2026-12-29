@@ -1,0 +1,77 @@
+{
+  "type": "defect",
+  "id": "ucd:RI-gml:ID-DUPLICATE",
+  "id_status": "proposed",
+  "title": "Duplicate gml:id",
+  "definition": "Two objects of one data product share one gml:id.",
+  "category": {
+    "domain": "referential integrity",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_CompletenessCommission (twice, as PLATEAU)"
+  },
+  "citygml_classes": [
+    "gml:AbstractGML"
+  ],
+  "variants": [
+    {
+      "id": "polygon-id-twice",
+      "title": "One gml:id on two objects",
+      "description": "One gml:id on two objects."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-bldg:BU-DUPLICATE_BUILDING_ID",
+      "difference": "The XML identifier, or the building number as an attribute.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "C01",
+      "text": "duplicate gml:id",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/10_polygon_id_twice",
+      "link": "label",
+      "variant": "polygon-id-twice",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/10_polygon_id_twice/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_RI-gml_ID-DUPLICATE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_BU-DUPLICATE_BUILDING_ID.json",
+      "type": "application/json",
+      "title": "Duplicate building number"
+    }
+  ]
+}

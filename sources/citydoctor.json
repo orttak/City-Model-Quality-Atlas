@@ -1,0 +1,1197 @@
+{
+  "type": "source",
+  "id": "citydoctor",
+  "title": "CityDoctor2",
+  "version": "3.18.3, commit 031f3296c9, and its history",
+  "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "commercial_use": "yes",
+    "material_in_atlas": "codes; test files made at HFT Stuttgart, byte for byte",
+    "note": "The repository README and LICENSE state LGPL 3.0. The header comment of most copied files has a field 'Lizenz:' that is empty."
+  },
+  "codes": [
+    {
+      "code": "GE_R_TOO_FEW_POINTS",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "Healer counts positions (<4) incl. closing point; CityDoctor counts <3 exactly distinct vertices"
+        }
+      ]
+    },
+    {
+      "code": "R_TOO_FEW_POINTS",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "tolerance: val3dity snap_tol 0.001 m, CityDoctor minVertexDistance 0.0001 m; the two are not the same operation"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_TINY_EDGE",
+      "versions": "2020-09-30 to 2021-03-03 (first open-source release)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a constant without a check class. A tiny edge is two neighbouring points closer than a tolerance."
+        }
+      ]
+    },
+    {
+      "code": "R_CONSECUTIVE_POINTS_SAME",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_NOT_CLOSED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "cannot be expressed in CityJSON, so val3dity 2.7.0 cannot find it there; CityDoctor compares exactly, Healer with a point threshold"
+        }
+      ]
+    },
+    {
+      "code": "R_NOT_CLOSED",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_SELF_INTERSECTION",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "CityDoctor id covers four defects: repeated point, point on edge, edge-edge, degenerate ring"
+        }
+      ]
+    },
+    {
+      "code": "R_SELF_INTERSECTION",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_COLLAPSED_TO_LINE",
+      "versions": "documentation pages (docs_src/citydoctor_geometric.html)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "named in the documentation; the code holds GE_R_NULL_AREA, which is not registered"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_NULL_AREA",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "all points lie closer than 0.0001 m to a fitted line; implemented, never registered, so the tool does not report it"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_DEGENERATED_POLYGON",
+      "versions": "all versions incl. 3.17.2 and 3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a dead constant: nothing raises it"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_DEGENERATED_RING",
+      "text": "printed name of GE_P_DEGENERATED_POLYGON",
+      "versions": "all versions incl. 3.17.2 and 3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a dead constant: nothing raises it"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_R_NULL_AREA",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_NULL_AREA",
+      "text": "implemented, never registered",
+      "versions": "3.18.3",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "all tools report ring self-intersection for i105"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_INTERSECTING_RINGS",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "QIE spells INTERSECTION, tools spell INTERSECTING; val3dity class comes from the GEOS message text; CityDoctor ignores crossings within 1 % of a segment end"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_INTERSECTION_RINGS",
+      "versions": "history, older spelling",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "the OGC spelling; today GE_P_INTERSECTING_RINGS"
+        }
+      ]
+    },
+    {
+      "text": "reported as GE_P_INNER_RINGS_NESTED",
+      "versions": "3.18.3",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "val3dity 2.2.0 gives 202, 2.7.0 gives 201 for the same file: bundled GEOS changed"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "default 0.01 m in val3dity and CityDoctor; Healer uses sqrt(3)/2 * 10^-decimals and a minimax plane"
+        }
+      ]
+    },
+    {
+      "code": "P_NON_PLANAR_POLYGON",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "P_NON_PLANAR_POLYGON_CPP",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method; present, not registered, needs a native library"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity 20 deg (1 deg before 2.x); CityDoctor 1 deg and off by default"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_INTERIOR_DISCONNECTED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "unresolved",
+          "note": "Equivalent on the four fixtures; algorithms differ"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_HOLE_OUTSIDE",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "CityDoctor needs every vertex of the hole outside; partly outside holes go to INTERSECTING_RINGS"
+        }
+      ]
+    },
+    {
+      "code": "P_HOLE_OUTSIDE",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_INNER_RINGS_NESTED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "CityDoctor also reports duplicated rings here"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_ORIENTATION_RINGS_SAME",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "P_SAME_ORIENTATION",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_TOO_FEW_POLYGONS",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_TOO_FEW_POLYGONS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_NOT_CLOSED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity snaps within 0.001 m and tests the triangulated shell; CityDoctor tests original edges with exact vertex identity"
+        }
+      ]
+    },
+    {
+      "code": "S_NOT_CLOSED",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "S_NOT_CLOSED_CPP",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method; present, not registered, needs a native library"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_NON_MANIFOLD_VERTEX",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity merged 303+304 on 2017-10-27; dangling faces are NOT_CLOSED in CityDoctor"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_NON_MANIFOLD_EDGE",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "see previous row; i304_1 is in fact an open T-junction, not a non-manifold edge"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_INTERIOR_FACE",
+      "versions": "2024-07-11 to 2024-07-12",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "planned check for a polygon lying inside the solid; its body was a to-do note and it was withdrawn after one day"
+        }
+      ]
+    },
+    {
+      "code": "S_NON_MANIFOLD_EDGE",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "order: CityDoctor reports an open part first"
+        }
+      ]
+    },
+    {
+      "code": "S_GEOMETRIC_SIMPLIFIER",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "S_WRONG_DORMERS",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_SELF_INTERSECTION",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "a roof tip touching the floor: val3dity invalid, CityDoctor valid"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity result depends on face order"
+        }
+      ]
+    },
+    {
+      "code": "S_POLYGON_WRONG_ORIENTATION",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "val3dity 308 disappeared; 405 took over for solids"
+        }
+      ]
+    },
+    {
+      "code": "S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "SE_BS_NOT_WALL",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-FN",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "limits 45 and 135 degrees; not raised for a roof labelled wall in the test"
+        },
+        {
+          "target": "ucd:SE-bldg:BS-WRONG_TYPE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "direction as a proxy for the type; found 1 of 4 mislabelled surfaces"
+        }
+      ]
+    },
+    {
+      "code": "SEM_BS_NOT_WALL",
+      "versions": "history, older spelling of SE_BS_NOT_WALL",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-FN",
+          "target_type": "defect",
+          "relation": "same_conditional"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_BS_IS_WALL",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_BS_NOT_GROUND",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:GS-FN",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "normal z not below zero"
+        },
+        {
+          "target": "ucd:SE-bldg:BS-WRONG_TYPE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "direction as a proxy for the type; found 1 of 4 mislabelled surfaces"
+        }
+      ]
+    },
+    {
+      "code": "SEM_BS_NOT_GROUND",
+      "versions": "history, older spelling of SE_BS_NOT_GROUND",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:GS-FN",
+          "target_type": "defect",
+          "relation": "same_conditional"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_BS_IS_GROUND",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "SE-bldg:GS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_BS_NOT_FLOOR",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OFS-FN",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "also for interior FloorSurface; not tested here"
+        },
+        {
+          "target": "ucd:SE-bldg:BS-WRONG_TYPE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "direction as a proxy for the type; found 1 of 4 mislabelled surfaces"
+        }
+      ]
+    },
+    {
+      "code": "SEM_BS_NOT_FLOOR",
+      "versions": "history, older spelling of SE_BS_NOT_FLOOR",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OFS-FN",
+          "target_type": "defect",
+          "relation": "same_conditional"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_BS_IS_FLOOR",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OFS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_BS_NOT_CEILING",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OCS-FN",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "also for interior CeilingSurface; not tested here"
+        },
+        {
+          "target": "ucd:SE-bldg:BS-WRONG_TYPE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "direction as a proxy for the type; found 1 of 4 mislabelled surfaces"
+        }
+      ]
+    },
+    {
+      "code": "SEM_BS_NOT_CEILING",
+      "versions": "history, older spelling of SE_BS_NOT_CEILING",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OCS-FN",
+          "target_type": "defect",
+          "relation": "same_conditional"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_BS_IS_CEILING",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OCS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_BS_UNFRAGMENTED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:RS-PL",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "roof only; also fires on a clean saddle roof stored as one surface"
+        }
+      ]
+    },
+    {
+      "code": "SEM_BS_UNFRAGMENTED",
+      "versions": "history, older spelling of SE_BS_UNFRAGMENTED",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:RS-PL",
+          "target_type": "defect",
+          "relation": "same_conditional"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_BS_ROOF_UNFRAGMENTED",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "SE-bldg:RS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_BS_UNFRAGMENTED",
+      "text": "ground check",
+      "versions": "3.18.3, check C_SE_BS_GROUND_NOT_FRAGMENTED, not registered",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:GS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the check exists for GroundSurface but is not switched on"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_BS_GROUND_UNFRAGMENTED",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "SE-bldg:GS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "ST_FEATURE_COLLISION",
+      "text": "two buildings",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BU-OVERLAP",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "the collision check covers every pair of city objects and tests polygons, not volumes"
+        }
+      ]
+    },
+    {
+      "code": "SE_POLYGON_WITHOUT_SURFACE",
+      "text": "Polygon of the solid belongs to no boundary surface",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "same"
+        },
+        {
+          "target": "CO-bldg:BU-004",
+          "target_type": "requirement",
+          "relation": "narrower",
+          "note": "the second part of the requirement: a solid has to refer to the polygons of the boundary surfaces instead of defining its own"
+        }
+      ]
+    },
+    {
+      "code": "SE_POLYGON_WITHOUT_SURFACE",
+      "text": "healing id",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "id of a repair method"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_POLYGON_WITHOUT_SURFACE",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_ATTRIBUTE_MISSING",
+      "text": "missing",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "same"
+        },
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "CityDoctor default rule: a building must have a solid. A tool rule, not CityGML."
+        }
+      ]
+    },
+    {
+      "code": "SE_MISSING_MAIN_BUILDING",
+      "text": "missing main building",
+      "versions": "CityDoctor 3.18.3 healing module, commit 031f3296c9",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "not an error code: the id of CityDoctor's healing method HealMainBuilding, which acts on the attribute-missing error. The baseline listed it as an error."
+        }
+      ]
+    },
+    {
+      "code": "SE_MISSING_LOD2_SOLID",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "not an error code: the id of the healing method HealMissingSolid"
+        }
+      ]
+    },
+    {
+      "code": "SE_ATTRIBUTE_WRONG_VALUE",
+      "text": "wrong value",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "SE_ATTRIBUTE_INVALID",
+      "text": "invalid",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_NOT_ALLOWED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "CityDoctor documentation: an attribute is present but forbidden. The code is set by the Schematron rule that fires; requirement R_SE_ATTRIBUTES_VALID in QualityADE."
+        }
+      ]
+    },
+    {
+      "code": "SEM_F_MISSING_ID",
+      "versions": "2020-11-30 to 2021-03-12",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:RI-gml:ID-MISSING",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "withdrawn"
+        }
+      ]
+    },
+    {
+      "code": "SC_SCHEMA_VALIDATION",
+      "text": "XML schema violation including ADE",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-SCHEMA_INVALID",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "only when XML validation is switched on"
+        }
+      ]
+    },
+    {
+      "code": "SC_SCHEMA_NOT_VALID",
+      "versions": "documentation page for requirement R_SC_SCHEMA_VALIDATION (docs_src/adv/cd_de_schemaRequirements.html)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-SCHEMA_INVALID",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the code raises SC_SCHEMA_VALIDATION; documentation and code differ in the name"
+        }
+      ]
+    },
+    {
+      "code": "R_SC_SCHEMA_VALIDATION",
+      "versions": "CityDoctor requirement id (Requirement.java, documentation page only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-SCHEMA_INVALID",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "ST_FEATURE_COLLISION",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-COLLISION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "polygon pairs of two city objects intersect; tolerance is the minimum vertex distance"
+        }
+      ]
+    },
+    {
+      "code": "TO_FEATURE_COLLISION",
+      "versions": "branch dev_advanced_db_management, earlier name",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-COLLISION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "R_TO_FEATURE_COLLISION",
+      "versions": "CityDoctor requirement id (Requirement.java, dev only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-COLLISION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "ST_FLOATING_UTILITY",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-UTILITY_FLOATING",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "TO_FLOATING_UTILITY",
+      "versions": "history of the development branch, earlier name",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-UTILITY_FLOATING",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "R_TO_UTILITY_LINES_DISCONNECTED",
+      "versions": "CityDoctor requirement id (Requirement.java, dev only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-UTILITY_FLOATING",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "ST_UTILITY_CONNECTION_MISALIGNED",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-UTILITY_CONNECTION_MISALIGNED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "three kinds: BENT, SHEARED, UNKNOWN (the last is a warning)"
+        }
+      ]
+    },
+    {
+      "code": "TO_UTILITY_CONNECTION_MISALIGNED",
+      "versions": "history of the development branch, earlier name",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-UTILITY_CONNECTION_MISALIGNED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "R_TO_UTILITY_LINES_DISCONNECTED",
+      "text": "misaligned",
+      "versions": "CityDoctor requirement id (Requirement.java, dev only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-UTILITY_CONNECTION_MISALIGNED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_BS_FRAGMENTED_CLOSURE",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:CLS-FRAGMENTED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_BS_FRAGMENTED_CLOSURE",
+      "versions": "CityDoctor requirement id (Requirement.java, dev only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:CLS-FRAGMENTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_SCHEMATRON_ERROR",
+      "text": "custom rule finding, inspect rule",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "note": "a container for the findings of a user-written Schematron rule; the rule decides what the defect is",
+      "maps_to": []
+    },
+    {
+      "code": "Dependencies_not_met",
+      "versions": "all versions",
+      "kind": "check",
+      "note": "status: a check was skipped because an earlier check failed",
+      "maps_to": []
+    },
+    {
+      "code": "Unknown_error",
+      "versions": "all versions",
+      "kind": "tool_status",
+      "note": "status of the tool",
+      "maps_to": []
+    },
+    {
+      "code": "SEM_SCHEMATRON_ERROR",
+      "versions": "history, older spelling of SE_SCHEMATRON_ERROR",
+      "kind": "check",
+      "note": "a container for the findings of a user-written rule",
+      "maps_to": []
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

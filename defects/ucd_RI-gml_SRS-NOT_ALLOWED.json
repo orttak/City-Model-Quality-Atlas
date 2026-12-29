@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:RI-gml:SRS-NOT_ALLOWED",
+  "id_status": "proposed",
+  "title": "Reference system not allowed",
+  "definition": "The stated coordinate reference system is not the one the product specification allows.",
+  "category": {
+    "domain": "referential integrity",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_DomainConsistency"
+  },
+  "citygml_classes": [
+    "gml:Envelope, srsName"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L05",
+      "text": "disallowed CRS",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_RI-gml_SRS-NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

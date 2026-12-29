@@ -1,0 +1,54 @@
+{
+  "type": "fixture",
+  "id": "V3D/601_1",
+  "role": "defect",
+  "description": "Real building with six parts that overlap by less than 1 cm.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE-bldg:BP-OVERLAP",
+      "variant": "small-overlap",
+      "link": "label",
+      "note": "label in the upstream test suite"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_specific/601_1.json",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_specific/601_1.json",
+    "sha256": "673989d39b037053de60258e5db17db63b82285ae1d4c980fa059ae2ab71e0fb"
+  },
+  "availability": "reference_only",
+  "expected": "val3dity test suite: 601",
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Part of an open dataset of The Hague; the licence of that data is not stated. Not copied."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "Building parts overlap"
+    }
+  ]
+}

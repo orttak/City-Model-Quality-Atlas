@@ -1,0 +1,86 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-bldg:BP-DISCONNECTED",
+  "id_status": "proposed",
+  "title": "Building part not connected",
+  "definition": "A part of a building shares no boundary face with any other part of that building.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "bldg:BuildingPart"
+  ],
+  "variants": [
+    {
+      "id": "parts-apart",
+      "title": "Parts far apart",
+      "description": "The parts do not touch."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "difference": "Pieces inside one shell, or separate building parts of one building.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L-bldg-02",
+      "text": "Parts of one building do not touch",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    },
+    {
+      "source": "sig3d",
+      "code": null,
+      "text": "nested or ungrounded part",
+      "versions": "Modeling Guide part 1 v0.7.x, part 2 v2.0.1",
+      "kind": "rule",
+      "relation": "related",
+      "note": "the guide bundles three rules for a building part: it touches the others, stands on the ground, is not divided further. Only the first is this entry; the other two have no entry."
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/12_parts_apart",
+      "link": "label",
+      "variant": "parts-apart",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/12_parts_apart/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-bldg_BP-DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_MULTIPLE_CONNECTED_COMPONENTS.json",
+      "type": "application/json",
+      "title": "Shell in several pieces"
+    }
+  ]
+}

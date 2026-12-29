@@ -1,0 +1,578 @@
+{
+  "type": "Catalog",
+  "id": "guides",
+  "title": "Guides",
+  "description": "Repair knowledge for each defect: causes, tested repairs, risks, evidence needed.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "item",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_DUPLICATED_RINGS.json",
+      "type": "application/json",
+      "title": "guide:GE_P_DUPLICATED_RINGS"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_HOLE_OUTSIDE.json",
+      "type": "application/json",
+      "title": "guide:GE_P_HOLE_OUTSIDE"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_INNER_RINGS_NESTED.json",
+      "type": "application/json",
+      "title": "guide:GE_P_INNER_RINGS_NESTED"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "guide:GE_P_INTERIOR_DISCONNECTED"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_INTERSECTION_RINGS.json",
+      "type": "application/json",
+      "title": "guide:GE_P_INTERSECTION_RINGS"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE.json",
+      "type": "application/json",
+      "title": "guide:GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION.json",
+      "type": "application/json",
+      "title": "guide:GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_ORIENTATION_RINGS_SAME.json",
+      "type": "application/json",
+      "title": "guide:GE_P_ORIENTATION_RINGS_SAME"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_COLLAPSED_TO_LINE.json",
+      "type": "application/json",
+      "title": "guide:GE_R_COLLAPSED_TO_LINE"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_CONSECUTIVE_POINTS_SAME.json",
+      "type": "application/json",
+      "title": "guide:GE_R_CONSECUTIVE_POINTS_SAME"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "guide:GE_R_NOT_CLOSED"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "guide:GE_R_SELF_INTERSECTION"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_TOO_FEW_POINTS.json",
+      "type": "application/json",
+      "title": "guide:GE_R_TOO_FEW_POINTS"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "guide:GE_S_ALL_POLYGONS_WRONG_ORIENTATION"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_MULTIPLE_CONNECTED_COMPONENTS.json",
+      "type": "application/json",
+      "title": "guide:GE_S_MULTIPLE_CONNECTED_COMPONENTS"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "guide:GE_S_NON_MANIFOLD_EDGE"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_NON_MANIFOLD_VERTEX.json",
+      "type": "application/json",
+      "title": "guide:GE_S_NON_MANIFOLD_VERTEX"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "guide:GE_S_NOT_CLOSED"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_POLYGON_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "guide:GE_S_POLYGON_WRONG_ORIENTATION"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "guide:GE_S_SELF_INTERSECTION"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_TOO_FEW_POLYGONS.json",
+      "type": "application/json",
+      "title": "guide:GE_S_TOO_FEW_POLYGONS"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_AB-AMH.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:AB-AMH"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_AB-ASA.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:AB-ASA"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_GS-FN.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:GS-FN"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_GS-PL.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:GS-PL"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_OCS-FN.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:OCS-FN"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_OFS-FN.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:OFS-FN"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_RS-FN.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:RS-FN"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_RS-PL.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:RS-PL"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_WS-FN.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:WS-FN"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_WS-PL.json",
+      "type": "application/json",
+      "title": "guide:SE-bldg:WS-PL"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_BP-DISCONNECTED.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-bldg:BP-DISCONNECTED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-bldg:BP-OVERLAP"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_BU-OVERLAP.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-bldg:BU-OVERLAP"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_BU-TERRAIN_MISMATCH.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-bldg:BU-TERRAIN_MISMATCH"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_OP-NO_SHARED_BOUNDARY.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-bldg:OP-NO_SHARED_BOUNDARY"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_OP-OUTSIDE_SURFACE.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-bldg:OP-OUTSIDE_SURFACE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_RO-OUTSIDE_BUILDING.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-bldg:RO-OUTSIDE_BUILDING"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-core_CO-COLLISION.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-core:CO-COLLISION"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-core_CO-DISLOCATED.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-core:CO-DISLOCATED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-core_CO-UTILITY_CONNECTION_MISALIGNED.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-core:CO-UTILITY_CONNECTION_MISALIGNED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-core_CO-UTILITY_FLOATING.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-core:CO-UTILITY_FLOATING"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-tran_TA-NOT_CONTINUOUS.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-tran:TA-NOT_CONTINUOUS"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-tran_TA-OVERLAP.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE-tran:TA-OVERLAP"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_CC_NOT_CONNECTED.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_CC_NOT_CONNECTED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_CS_DISCONNECTED_SOLIDS.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_CS_DISCONNECTED_SOLIDS"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_CS_DUPLICATED_SOLIDS.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_CS_DUPLICATED_SOLIDS"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_CS_INTERSECTION_SOLIDS.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_CS_INTERSECTION_SOLIDS"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_G_EMPTY.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_G_EMPTY"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_G_OUTSIDE_ENVELOPE.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_G_OUTSIDE_ENVELOPE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_G_VERTEX_NOT_USED.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_G_VERTEX_NOT_USED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_LS_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_LS_SELF_INTERSECTION"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_P_NULL_AREA.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_P_NULL_AREA"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SO_DUPLICATED_SHELLS.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_SO_DUPLICATED_SHELLS"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SO_INNER_SHELL_OUTSIDE.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_SO_INNER_SHELL_OUTSIDE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SO_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_SO_INTERIOR_DISCONNECTED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SO_INTERSECTION_SHELLS.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_SO_INTERSECTION_SHELLS"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SU_PARTIAL_EDGE.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_SU_PARTIAL_EDGE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SU_POINT_TOUCH.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_SU_POINT_TOUCH"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SU_POLYGONS_OVERLAP.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_SU_POLYGONS_OVERLAP"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_TR_NOT_TRIANGLE.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_TR_NOT_TRIANGLE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_TS_CLOSED.json",
+      "type": "application/json",
+      "title": "guide:ucd:GE_TS_CLOSED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-gml_ID-DUPLICATE.json",
+      "type": "application/json",
+      "title": "guide:ucd:RI-gml:ID-DUPLICATE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-gml_ID-MISSING.json",
+      "type": "application/json",
+      "title": "guide:ucd:RI-gml:ID-MISSING"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-gml_SRS-MISSING.json",
+      "type": "application/json",
+      "title": "guide:ucd:RI-gml:SRS-MISSING"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-gml_SRS-NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "guide:ucd:RI-gml:SRS-NOT_ALLOWED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-tran_RD-SURFACES_NOT_REFERENCED.json",
+      "type": "application/json",
+      "title": "guide:ucd:RI-tran:RD-SURFACES_NOT_REFERENCED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-xlink_HREF-NO_TARGET.json",
+      "type": "application/json",
+      "title": "guide:ucd:RI-xlink:HREF-NO_TARGET"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
+      "type": "application/json",
+      "title": "guide:ucd:RI-xlink:HREF-WRONG_TARGET_TYPE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SC-core_CM-NOT_WELL_FORMED.json",
+      "type": "application/json",
+      "title": "guide:ucd:SC-core:CM-NOT_WELL_FORMED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SC-core_CM-SCHEMA_INVALID.json",
+      "type": "application/json",
+      "title": "guide:ucd:SC-core:CM-SCHEMA_INVALID"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-BOUNDARY_SURFACES_NO_SOLID.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:AB-BOUNDARY_SURFACES_NO_SOLID"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-NO_GROUND_SURFACE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:AB-NO_GROUND_SURFACE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-NO_ROOF_SURFACE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:AB-NO_ROOF_SURFACE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-NO_WALL_SURFACE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:AB-NO_WALL_SURFACE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_BS-NORMAL_SIDE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:BS-NORMAL_SIDE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:BS-WRONG_TYPE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_BU-DUPLICATE_BUILDING_ID.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:BU-DUPLICATE_BUILDING_ID"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_CLS-FRAGMENTED.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:CLS-FRAGMENTED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_RO-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CM-UNIT_MISMATCH.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CM-UNIT_MISMATCH"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CM-UNKNOWN_FEATURE_TYPE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CM-UNKNOWN_FEATURE_TYPE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_IMPLAUSIBLE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_MISSING.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CO-ATTRIBUTE_MISSING"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CO-ATTRIBUTE_NOT_ALLOWED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_WRONG_VALUE.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-COMMISSION.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CO-COMMISSION"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-GEOMETRY_TYPE_NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CO-GEOMETRY_TYPE_NOT_ALLOWED"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CO-NOT_ALLOWED_IN_LOD"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-OMISSION.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-core:CO-OMISSION"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-gml_CT-NOT_IN_CODELIST.json",
+      "type": "application/json",
+      "title": "guide:ucd:SE-gml:CT-NOT_IN_CODELIST"
+    }
+  ]
+}

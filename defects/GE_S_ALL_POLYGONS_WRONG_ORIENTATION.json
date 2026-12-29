@@ -1,0 +1,207 @@
+{
+  "type": "defect",
+  "id": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+  "id_status": "ogc",
+  "title": "All polygons facing inward",
+  "definition": "All polygons of a shell are consistently oriented, but their normals point into the solid.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "shell",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "variants": [
+    {
+      "id": "inside-out",
+      "title": "Shell turned inside out",
+      "description": "Every normal points into the solid."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "difference": "Some polygons disagree with their neighbours, or all agree and point inward.",
+      "basis": "definition"
+    },
+    {
+      "defect": "ucd:SE-bldg:BS-NORMAL_SIDE",
+      "difference": "Geometry of the shell, or direction of a thematic surface.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isCorrectOriented",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Solidr3pair405",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "val3dity 308 disappeared; 405 took over for solids"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same",
+      "note": "val3dity 308 disappeared; 405 took over for solids"
+    },
+    {
+      "source": "citydoctor",
+      "code": "S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "val3dity 308 disappeared; 405 took over for solids"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS-FACEOUT",
+      "text": "All normals inward / face outward",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "text": "all polygons wrong orientation",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L14",
+      "text": "solid boundary integrity",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L14 condition 3"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "versions": "QualityADE requirement id, 0.1.4 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "308",
+      "text": "ALL_POLYGONS_WRONG_ORIENTATION",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "relation": "same",
+      "note": "became 405 WRONG_ORIENTATION_SHELL in v1.1 (printed as GE_SO_WRONG_ORIENTATION_SHELL up to v1.4)"
+    },
+    {
+      "source": "val3dity",
+      "code": "405",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity 308 disappeared; 405 took over for solids"
+    },
+    {
+      "source": "val3dity",
+      "code": "405",
+      "text": "WRONG_ORIENTATION_SHELL",
+      "versions": "v1.1 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity treats it as an error of the solid (4xx), OGC as an error of the shell"
+    },
+    {
+      "source": "val3dity",
+      "code": "GE_SO_WRONG_ORIENTATION_SHELL",
+      "text": "printed name of 405 WRONG_ORIENTATION_SHELL",
+      "versions": "v1.1 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity treats it as an error of the solid (4xx), OGC as an error of the shell"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "QIE/i308_1",
+      "link": "label",
+      "variant": "inside-out",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i308_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/i308_2",
+      "link": "label",
+      "variant": "inside-out",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i308_2/fixture.json"
+    },
+    {
+      "fixture": "V3D/405",
+      "link": "label",
+      "variant": "inside-out",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/405/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_POLYGON_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "Single polygon with wrong orientation"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_BS-NORMAL_SIDE.json",
+      "type": "application/json",
+      "title": "Boundary surface faces the wrong side"
+    }
+  ]
+}

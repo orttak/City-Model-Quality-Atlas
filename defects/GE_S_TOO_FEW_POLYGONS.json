@@ -1,0 +1,158 @@
+{
+  "type": "defect",
+  "id": "GE_S_TOO_FEW_POLYGONS",
+  "id_status": "ogc",
+  "title": "Shell with too few polygons",
+  "definition": "A shell has fewer than four polygons.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "shell",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "variants": [
+    {
+      "id": "flat-solid",
+      "title": "Flat solid",
+      "description": "Two faces on each other; the volume is zero."
+    },
+    {
+      "id": "three-faces",
+      "title": "Three faces only",
+      "description": "Most faces of the volume are missing."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "tooFewPolygons",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no: reported as isWatertight instead"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Shellr3pair301",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_TOO_FEW_POLYGONS",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS-NUMFACES",
+      "text": "Fewer than 4 faces",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_S_TOO_FEW_POLYGONS",
+      "text": "too few polygons",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_S_TOO_FEW_POLYGONS",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "301",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0001-T0001",
+      "link": "label",
+      "variant": "three-faces",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0001-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/i301_1",
+      "link": "label",
+      "variant": "three-faces",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i301_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/i301_2",
+      "link": "label",
+      "variant": "flat-solid",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i301_2/fixture.json"
+    },
+    {
+      "fixture": "V3D/301",
+      "link": "label",
+      "variant": "flat-solid",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/301/fixture.json"
+    },
+    {
+      "fixture": "V3D/301_1",
+      "link": "label",
+      "variant": "three-faces",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/301_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_S_TOO_FEW_POLYGONS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "type": "fixture",
+  "id": "V3D/301_1",
+  "role": "defect",
+  "description": "Cube with three faces.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_TOO_FEW_POLYGONS",
+      "variant": "three-faces",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/301_1.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/301_1.poly",
+    "sha256": "0855cead741c81e63f7c6f56865c327954688f61a160607dc88a4f2b2a4d24ef"
+  },
+  "availability": "included",
+  "expected": "301 S_TOO_FEW_POLYGONS",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "301x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_TOO_FEW_POLYGONSx1 SE_POLYGON_WITHOUT_SURFACEx3",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "files": [
+    {
+      "path": "301_1.poly",
+      "role": "geometry",
+      "sha256": "0855cead741c81e63f7c6f56865c327954688f61a160607dc88a4f2b2a4d24ef",
+      "bytes": 191
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "289938be15ac257bd590fab57aa34fff8cc6e90828dceb7a0c2872d7011657ef",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        3,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "301 TOO_FEW_POLYGONS": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_TOO_FEW_POLYGONS.json",
+      "type": "application/json",
+      "title": "Shell with too few polygons"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

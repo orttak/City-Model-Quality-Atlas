@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i307_1",
+  "role": "defect",
+  "description": "Unit cube with one reversed face.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "variant": "one-face-reversed",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i307_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i307_1.gml",
+    "sha256": "9e56c8ba15e648617c743790fcb9f7f3e8c588a1de8e18ee063aaf2c4ae04a4d"
+  },
+  "availability": "reference_only",
+  "expected": "307 S_POLYGON_WRONG_ORIENTATION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "303x2 307x2",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_POLYGON_WRONG_ORIENTATIONx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_POLYGON_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "Single polygon with wrong orientation"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE",
+  "id_status": "proposed",
+  "title": "Room polygon without a boundary surface",
+  "definition": "A polygon of the solid of a room belongs to no boundary surface of that room and to no opening.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon",
+    "bldg:Room",
+    "bldg:_BoundarySurface"
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-bldg:BU-009",
+      "relation": "breaks_part",
+      "note": "the same for the solid of a room"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L-bldg-09",
+      "text": "room partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same",
+      "note": "the rule of L-bldg-06 on bldg:Room, LoD4"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-11",
+      "text": "room boundary relation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L-bldg-11 asks for more: the geometry of a room must reuse the polygons of its boundary surfaces, and reversed (orientation minus). The reversal is an encoding rule of the PLATEAU LoD4 profile and has no entry. The baseline had this record under concept 46.; see row 58"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_RO-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-009.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-009 (OGC 12-019 (CityGML 2.0), 10.3.9 (9))"
+    }
+  ]
+}

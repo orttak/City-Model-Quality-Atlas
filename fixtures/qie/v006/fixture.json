@@ -1,0 +1,52 @@
+{
+  "type": "fixture",
+  "id": "QIE/v006",
+  "role": "control",
+  "description": "Cube with negative heights.",
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/v006.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/v006.gml",
+    "sha256": "5f58ec4292ef728cc20c56024e1b4028e9b9ac9d922543639f60c804bd86ee4b"
+  },
+  "availability": "reference_only",
+  "expected": "valid",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "valid",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "demonstrates": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    }
+  ]
+}

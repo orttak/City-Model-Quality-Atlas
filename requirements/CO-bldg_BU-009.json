@@ -1,0 +1,78 @@
+{
+  "type": "requirement",
+  "id": "CO-bldg:BU-009",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.3.9 (9)",
+  "module": "building",
+  "citygml_classes": [
+    "bldg:Room"
+  ],
+  "violated_when": "A room is used for a building that has LoD1 to LoD3 only; or a room is bounded by a surface type other than Floor, Ceiling, InteriorWall or ClosureSurface; or the solid or multi-surface of a room defines its own polygons instead of referring to those of its boundary surfaces.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+      "relation": "breaks_part",
+      "note": "no room when the building has LoD1 to LoD3 only"
+    },
+    {
+      "defect": "ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE",
+      "relation": "breaks_part",
+      "note": "the same for the solid of a room"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-009",
+      "text": "room_LoD",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-09",
+      "text": "room partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "the second part of the requirement: the solid of a room has to refer to the polygons of its boundary surfaces"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-11",
+      "text": "room boundary relation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
+      "type": "application/json",
+      "title": "Object type not allowed in this LoD"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_RO-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Room polygon without a boundary surface"
+    }
+  ]
+}

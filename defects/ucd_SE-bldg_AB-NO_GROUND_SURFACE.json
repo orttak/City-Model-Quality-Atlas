@@ -1,0 +1,74 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:AB-NO_GROUND_SURFACE",
+  "id_status": "proposed",
+  "title": "No GroundSurface",
+  "definition": "A building or building part has boundary surfaces but none is a GroundSurface. A rule of tools and delivery profiles, not of CityGML 2.0.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "bldg:_AbstractBuilding",
+    "bldg:GroundSurface"
+  ],
+  "variants": [
+    {
+      "id": "ground-label-lost",
+      "title": "Ground polygon without label",
+      "description": "The ground polygon is in the solid, but no GroundSurface holds it."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygmlhealer",
+      "code": "SE_BP_MISSING_GROUND_SURFACE",
+      "text": "no valid ground",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "CITYGML_MISSING_GROUND_SURFACE",
+      "text": "citygml missing ground surface",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same",
+      "note": "a warning in the tool"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/02_no_ground_surface",
+      "link": "label",
+      "variant": "ground-label-lost",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/02_no_ground_surface/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_AB-NO_GROUND_SURFACE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

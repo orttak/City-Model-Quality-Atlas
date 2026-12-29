@@ -1,0 +1,94 @@
+{
+  "type": "defect",
+  "id": "ucd:SC-core:CM-NOT_WELL_FORMED",
+  "id_status": "proposed",
+  "title": "Document not well-formed",
+  "definition": "The document is not well-formed XML.",
+  "category": {
+    "domain": "schema",
+    "kind": "schema",
+    "level": "feature"
+  },
+  "citygml_classes": [
+    "document"
+  ],
+  "variants": [
+    {
+      "id": "json-missing-brace",
+      "title": "CityJSON with a missing brace",
+      "description": "The CityJSON counterpart: the file is not valid JSON."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SC-core:CM-SCHEMA_INVALID",
+      "difference": "The XML cannot be parsed, or it parses but breaks the schema.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L01",
+      "text": "malformed XML",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    },
+    {
+      "source": "val3dity",
+      "code": "905",
+      "text": "INVALID_JSON",
+      "versions": "2.5.0 to 2.5.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "JSON instead of XML; withdrawn after 2.5.1"
+    },
+    {
+      "source": "val3dity",
+      "code": "901",
+      "text": "INVALID_INPUT_FILE",
+      "versions": "v0.9 to 2.7.0",
+      "kind": "tool_status",
+      "relation": "related",
+      "note": "a status of the tool: the file could not be read or parsed. A malformed file is one cause."
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "V3D/invalid_json_cityjson",
+      "link": "label",
+      "variant": "json-missing-brace",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/val3dity/invalid_json_cityjson/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SC-core_CM-NOT_WELL_FORMED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SC-core_CM-SCHEMA_INVALID.json",
+      "type": "application/json",
+      "title": "Document not schema-valid"
+    }
+  ]
+}

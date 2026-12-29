@@ -1,0 +1,241 @@
+{
+  "type": "defect",
+  "id": "GE_S_NON_MANIFOLD_EDGE",
+  "id_status": "ogc",
+  "title": "Non-manifold edge",
+  "definition": "An edge is used by more than two polygons.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "shell",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "decidable_from": "source",
+  "variants": [
+    {
+      "id": "internal-face",
+      "title": "Internal face",
+      "description": "A face inside the volume splits it; its edges have three polygons."
+    },
+    {
+      "id": "separate-corner",
+      "title": "Corner as a separate part",
+      "description": "One corner of the cube is a part of its own inside the same shell."
+    },
+    {
+      "id": "mislabelled-t-junction",
+      "title": "Labelled so, but a T-junction",
+      "description": "The file carries this label; the geometry is an open T-junction and every tool reports an open shell."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_NON_MANIFOLD_VERTEX",
+      "difference": "Vertex: parts meet in one point. Edge: more than two polygons use one edge. val3dity from 2.0.0 reports both as 303.",
+      "basis": "measured"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "QIE/i304_1 is not a non-manifold edge but an open T-junction; every tool reports NOT_CLOSED",
+      "basis": "measured",
+      "evidence": "D06 section 3"
+    },
+    {
+      "observation": "SO-0004-T0001 is labelled non-manifold edge; both validators report a non-planar polygon and stop there",
+      "basis": "measured",
+      "evidence": "matrix.csv"
+    },
+    {
+      "observation": "QIE/i304_2, V3D/304_1: CityDoctor adds GE_S_NOT_CLOSED to the non-manifold edge",
+      "basis": "measured"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isEdgeManifold",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Shellr3pair303",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "see previous row; i304_1 is in fact an open T-junction, not a non-manifold edge"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_NON_MANIFOLD_EDGE",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "see previous row; i304_1 is in fact an open T-junction, not a non-manifold edge"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_INTERIOR_FACE",
+      "versions": "2024-07-11 to 2024-07-12",
+      "kind": "check",
+      "relation": "related",
+      "note": "planned check for a polygon lying inside the solid; its body was a to-do note and it was withdrawn after one day"
+    },
+    {
+      "source": "citydoctor",
+      "code": "S_NON_MANIFOLD_EDGE",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_S_NON_MANIFOLD_EDGE",
+      "text": "own output only",
+      "versions": "0.4.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "see previous row; i304_1 is in fact an open T-junction, not a non-manifold edge"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS-OVERUSEDEDGE",
+      "text": "Edge used by more than two faces",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "SOLID_EDGE_CHECK_FAILED_MULTIPLE_EDGE",
+      "text": "solid edge check failed multiple edge",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "an edge is run several times and unequally often in both directions: over-used and mis-oriented at once"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "SOLID_EDGE_CHECK_INFO_BACK_FORTH_EDGE",
+      "text": "solid edge check info back forth edge",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "an edge is run several times, equally often in both directions; KIT rates it as a warning"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_S_NON_MANIFOLD_EDGE",
+      "text": "non manifold edge",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_S_NON_MANIFOLD_EDGE",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "303",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "broader",
+      "note": "see previous row; i304_1 is in fact an open T-junction, not a non-manifold edge"
+    },
+    {
+      "source": "val3dity",
+      "code": "304",
+      "text": "NON_MANIFOLD_EDGE",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same",
+      "note": "removed in 2.0.0, folded into 303"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001",
+      "link": "label",
+      "variant": "internal-face",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/i304_1",
+      "link": "label",
+      "variant": "mislabelled-t-junction",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i304_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/i304_2",
+      "link": "label",
+      "variant": "internal-face",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i304_2/fixture.json"
+    },
+    {
+      "fixture": "V3D/304_1",
+      "link": "label",
+      "variant": "internal-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/304_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/304_2",
+      "link": "label",
+      "variant": "separate-corner",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/val3dity/304_2/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NON_MANIFOLD_VERTEX.json",
+      "type": "application/json",
+      "title": "Non-manifold vertex"
+    }
+  ]
+}

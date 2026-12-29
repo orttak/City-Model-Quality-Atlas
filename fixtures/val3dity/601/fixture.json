@@ -1,0 +1,68 @@
+{
+  "type": "fixture",
+  "id": "V3D/601",
+  "role": "defect",
+  "description": "Building with two parts that overlap by 50 units.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE-bldg:BP-OVERLAP",
+      "variant": "large-overlap",
+      "link": "label",
+      "note": "label in the upstream test suite"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_specific/601.city.json",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_specific/601.city.json",
+    "sha256": "bc0790c0d68fe8c00c52ec0aeb8a9d0b389fc24fe9fbf23e091b932cd2e01bc4"
+  },
+  "availability": "included",
+  "expected": "val3dity test suite: 601",
+  "files": [
+    {
+      "path": "601.city.json",
+      "role": "geometry",
+      "sha256": "bc0790c0d68fe8c00c52ec0aeb8a9d0b389fc24fe9fbf23e091b932cd2e01bc4",
+      "bytes": 1732
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "Building parts overlap"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

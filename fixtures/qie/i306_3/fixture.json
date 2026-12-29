@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i306_3",
+  "role": "defect",
+  "description": "Unit cube with a face inside another face.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_SELF_INTERSECTION",
+      "variant": "face-in-face",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i306_3.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i306_3.gml",
+    "sha256": "a68ea8c187c86764c963aba81bdb5e641975bc4a33fac908e58ea51063dfcc27"
+  },
+  "availability": "reference_only",
+  "expected": "306 S_SELF_INTERSECTION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "305x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Shell intersects itself"
+    }
+  ]
+}

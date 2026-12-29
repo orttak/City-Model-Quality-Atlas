@@ -1,0 +1,42 @@
+name: Wrong or missing mapping
+description: A code stands for another defect than the Atlas says
+labels: [mapping]
+body:
+  - type: textarea
+    id: code
+    attributes:
+      label: Source, code and version
+      description: "For example val3dity 303 in 2.7.0"
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What the Atlas says now
+      description: "Target and relation, or 'not listed'"
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What it should say
+      description: "Target, relation and note"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: "Tool, exact version, parameters and the original report. Smallest file that shows it."
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Before sending
+      options:
+        - label: I searched the Atlas and the open issues.
+          required: true
+        - label: Nothing here is private, and I may share the attached files.
+          required: true
+        - label: This issue was written by an agent. The person it works for agreed to send it.

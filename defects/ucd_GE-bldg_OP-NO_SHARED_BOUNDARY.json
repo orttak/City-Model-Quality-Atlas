@@ -1,0 +1,62 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-bldg:OP-NO_SHARED_BOUNDARY",
+  "id_status": "proposed",
+  "title": "Opening without shared boundary",
+  "definition": "An opening (LoD4) shares no boundary line with the boundary surface that holds it.",
+  "category": {
+    "domain": "geometry",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "bldg:Window",
+    "bldg:Door",
+    "bldg:_BoundarySurface"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:GE-bldg:OP-OUTSIDE_SURFACE",
+      "difference": "The opening lies outside its surface, or it lies there but shares no boundary line (LoD4).",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L-bldg-07",
+      "text": "LoD4 opening boundary mismatch",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-bldg_OP-NO_SHARED_BOUNDARY.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE-bldg_OP-OUTSIDE_SURFACE.json",
+      "type": "application/json",
+      "title": "Opening outside its surface"
+    }
+  ]
+}

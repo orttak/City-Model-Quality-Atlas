@@ -1,0 +1,50 @@
+{
+  "type": "requirement",
+  "id": "CO-core:Core-006",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.1.6 (6)",
+  "module": "core",
+  "citygml_classes": [
+    "core:AddressPropertyType"
+  ],
+  "violated_when": "The property of type AddressPropertyType of any feature holds both an inline Address and a reference, or neither, or its reference points to something that is not a Address.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+      "relation": "related",
+      "note": "the requirement also fixes the type of the link target, for one property"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-core:Core-006",
+      "text": "address_XLink",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
+      "type": "application/json",
+      "title": "Reference to the wrong type"
+    }
+  ]
+}

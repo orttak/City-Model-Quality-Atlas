@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_G_OUTSIDE_ENVELOPE",
+  "id_status": "proposed",
+  "title": "Coordinate outside the envelope",
+  "definition": "A coordinate lies outside the extent stated in the envelope of the city model.",
+  "category": {
+    "domain": "geometry",
+    "kind": "reference",
+    "level": "geometry",
+    "iso19157_element": "DQ_DomainConsistency"
+  },
+  "citygml_classes": [
+    "gml:Envelope, any geometry"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L06",
+      "text": "out of bounds",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_G_OUTSIDE_ENVELOPE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

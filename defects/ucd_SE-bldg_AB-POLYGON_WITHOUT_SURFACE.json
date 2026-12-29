@@ -1,0 +1,177 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+  "id_status": "proposed",
+  "title": "Solid polygon without a boundary surface",
+  "definition": "A polygon of the solid of a building belongs to no boundary surface and to no opening.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon",
+    "bldg:_BoundarySurface"
+  ],
+  "variants": [
+    {
+      "id": "one-polygon",
+      "title": "One polygon unclassified",
+      "description": "A single polygon of the solid has no surface type."
+    },
+    {
+      "id": "whole-class",
+      "title": "All polygons of one class unclassified",
+      "description": "Every roof, ground or wall polygon has lost its surface."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-bldg:AB-NO_ROOF_SURFACE",
+      "difference": "Seen from the building (no surface of this class) or from the polygon (it has no surface). Lost labels cause both.",
+      "basis": "measured",
+      "evidence": "own/01_no_roof_surface"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-bldg:BU-004",
+      "relation": "breaks_part",
+      "note": "second part of the requirement: a solid refers to the polygons of the boundary surfaces"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "atlas-research",
+      "code": null,
+      "text": "semantic loss after merge",
+      "versions": "this project, report D06",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "side effect of a repair seen in D06, not a defect type of a source"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_POLYGON_WITHOUT_SURFACE",
+      "text": "Polygon of the solid belongs to no boundary surface",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_POLYGON_WITHOUT_SURFACE",
+      "text": "healing id",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_SE_POLYGON_WITHOUT_SURFACE",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "constructive element instead of boundary",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "another defect: a conversion keeps building elements (walls, slabs as bodies) instead of boundary surfaces. No identifier anywhere, no entry."
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-06",
+      "text": "surface partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same",
+      "note": "compared by gml:id, LoD2 and LoD3"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-08",
+      "text": "LoD4 building partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "LoD4; polygons of a BuildingInstallation are accepted too"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/01_no_roof_surface",
+      "link": "implied",
+      "variant": "whole-class",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/01_no_roof_surface/fixture.json"
+    },
+    {
+      "fixture": "own/02_no_ground_surface",
+      "link": "implied",
+      "variant": "whole-class",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/02_no_ground_surface/fixture.json"
+    },
+    {
+      "fixture": "own/03_no_wall_surface",
+      "link": "implied",
+      "variant": "whole-class",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/03_no_wall_surface/fixture.json"
+    },
+    {
+      "fixture": "own/04_one_wall_unclassified",
+      "link": "label",
+      "variant": "one-polygon",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/04_one_wall_unclassified/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-004.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-004 (OGC 12-019 (CityGML 2.0), 10.3.9 (4))"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_AB-NO_ROOF_SURFACE.json",
+      "type": "application/json",
+      "title": "No RoofSurface"
+    }
+  ]
+}

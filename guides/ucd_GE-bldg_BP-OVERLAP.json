@@ -1,0 +1,96 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:GE-bldg:BP-OVERLAP",
+  "defect": "ucd:GE-bldg:BP-OVERLAP",
+  "evidence_level": "worked_case",
+  "causes": [
+    {
+      "cause": "a roof exit was built as a second body placed into the building",
+      "basis": "upstream",
+      "evidence": "PLATEAU / AIGID article 2025 (D10)"
+    },
+    {
+      "cause": "a chimney or turret was modelled from the ground up",
+      "basis": "upstream",
+      "evidence": "CityGmlHealer EmbeddedAppendageMerge"
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "boolean between the parts: merge above an overlap ratio of 0.1, else subtract",
+      "tool": "AUTOr3pair 1.0.0 (BuildingPartr3pair601)",
+      "result": "surface types and materials are erased; a part can lose its geometry",
+      "basis": "upstream",
+      "evidence": "BuildingPartr3pair.cpp:158-159, 202"
+    },
+    {
+      "method": "same tool on its own MultiSolid files",
+      "tool": "AUTOr3pair 1.0.0",
+      "result": "18 of 113 files lost all surface types",
+      "basis": "measured",
+      "evidence": "D06 section 6"
+    },
+    {
+      "method": "cut the roof or delete the embedded part",
+      "tool": "CityGmlHealer 0.4.1 (EmbeddedAppendageMerge)",
+      "result": "deletes geometry; own/11: healing failed",
+      "basis": "measured"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "always: both known repairs erase surface types or geometry, and which part owns the shared volume is a modelling decision"
+  ],
+  "evidence_needed": [
+    "what stands in the overlap in reality (dormer, chimney, roof exit, stair tower): oblique image or orthophoto",
+    "source model: were the parts separate bodies there?"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Duplicate volume versus legitimate subdivision",
+      "action": "Restore documented partition or split matched solids",
+      "precondition": "Compare ownership and actual 3D intersection with part hierarchy",
+      "avoid": "Never merge by footprint alone or discard IDs",
+      "check_after": "Compare union, interior overlap, ownership, part count and attributes",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "register",
+        "lod",
+        "als",
+        "oblique"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair statistics exist for this defect. Read the basis of every statement."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "Building parts overlap"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

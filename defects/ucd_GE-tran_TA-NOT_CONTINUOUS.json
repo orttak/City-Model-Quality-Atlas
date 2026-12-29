@@ -1,0 +1,51 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-tran:TA-NOT_CONTINUOUS",
+  "id_status": "proposed",
+  "title": "Road surfaces not continuous",
+  "definition": "Surfaces that follow each other along a road do not share a boundary line.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "tran:Road",
+    "tran:TrafficArea",
+    "tran:AuxiliaryTrafficArea"
+  ],
+  "open_question": "PLATEAU L-tran-01 contradicts itself: the measure names a missing shared boundary line, the procedure counts pairs that neither touch nor lie apart, which is an overlap.",
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L-tran-01",
+      "text": "Neighbouring road surfaces do not share an edge, or overlap",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same",
+      "note": "measure and procedure of L-tran-01 disagree, see the catalogue entry; measure and procedure disagree"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-tran_TA-NOT_CONTINUOUS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

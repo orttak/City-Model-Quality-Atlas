@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i205_1",
+  "role": "defect",
+  "description": "Unit cube with a disconnected interior in the top face.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_INTERIOR_DISCONNECTED",
+      "variant": "unspecified",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i205_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i205_1.gml",
+    "sha256": "47f22b4607cc73253b5443e3146e09e28610b361b85be0f616555cdbcd75bba7"
+  },
+  "availability": "reference_only",
+  "expected": "205 P_INTERIOR_DISCONNECTED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "205x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_INTERIOR_DISCONNECTEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Polygon interior disconnected"
+    }
+  ]
+}

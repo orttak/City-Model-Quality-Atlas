@@ -1,0 +1,112 @@
+{
+  "type": "fixture",
+  "id": "V3D/305",
+  "role": "defect",
+  "description": "Cube and one face in the air.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "variant": "floating-face",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/305.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/305.poly",
+    "sha256": "3f8c5a3368c96da879a737b63401549c96aa10949cad3d7b440cdf4b203f4c8d"
+  },
+  "availability": "included",
+  "expected": "305 S_MULTIPLE_CONNECTED_COMPONENTS",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "305x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1 SE_POLYGON_WITHOUT_SURFACEx7",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "files": [
+    {
+      "path": "305.poly",
+      "role": "geometry",
+      "sha256": "3f8c5a3368c96da879a737b63401549c96aa10949cad3d7b440cdf4b203f4c8d",
+      "bytes": 302
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "0bd74954e2be29612d82a75686cb50f744e1b653a806c41e8769ffbfef4c92f6",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          5.0,
+          9.0,
+          4.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "305 MULTIPLE_CONNECTED_COMPONENTS": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_MULTIPLE_CONNECTED_COMPONENTS.json",
+      "type": "application/json",
+      "title": "Shell in several pieces"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

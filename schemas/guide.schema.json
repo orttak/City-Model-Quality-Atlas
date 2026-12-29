@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Repair knowledge for one defect",
+  "type": "object",
+  "required": [
+    "type",
+    "id",
+    "defect",
+    "evidence_level",
+    "limitations"
+  ],
+  "properties": {
+    "type": {
+      "const": "guide"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^guide:"
+    },
+    "defect": {
+      "$ref": "common.schema.json#/$defs/defect_id"
+    },
+    "evidence_level": {
+      "enum": [
+        "validated_for_a_narrow_case",
+        "measured",
+        "worked_case",
+        "proposals_only",
+        "none"
+      ],
+      "description": "validated_for_a_narrow_case = a repair restored a known building, within the stated limit. measured = repair tools were run on test files. worked_case = causes and limits recorded, no repair statistics. proposals_only = untested ideas. none = nothing known."
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "causes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "cause",
+          "basis"
+        ],
+        "properties": {
+          "cause": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "$ref": "common.schema.json#/$defs/basis"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "repair_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tool",
+          "defective_files",
+          "valid_in_both_validators_after",
+          "files_with_new_vertex_positions",
+          "files_with_changed_extent",
+          "ids_lost",
+          "surface_types_changed"
+        ],
+        "properties": {
+          "tool": {
+            "type": "string",
+            "minLength": 1
+          },
+          "defective_files": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "valid_in_both_validators_after": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "files_with_new_vertex_positions": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "files_with_changed_extent": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "ids_lost": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "surface_types_changed": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "known_building": {
+            "type": "object",
+            "required": [
+              "files",
+              "restored",
+              "valid_but_different",
+              "not_valid"
+            ],
+            "properties": {
+              "files": {
+                "type": "integer"
+              },
+              "restored": {
+                "type": "integer"
+              },
+              "valid_but_different": {
+                "type": "integer"
+              },
+              "not_valid": {
+                "type": "integer"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "repair_methods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "method",
+          "result",
+          "basis"
+        ],
+        "properties": {
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "$ref": "common.schema.json#/$defs/basis"
+          },
+          "tool": {
+            "type": "string",
+            "minLength": 1
+          },
+          "side_effects": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "validated_repairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "method",
+          "evidence",
+          "limit"
+        ],
+        "properties": {
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limit": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "do_not_auto_repair_when": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evidence_needed": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "untested_proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action"
+        ],
+        "properties": {
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alternatives": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Possible causes to tell apart first."
+          },
+          "precondition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "avoid": {
+            "type": "string",
+            "minLength": 1
+          },
+          "check_after": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_first": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "evidence_next": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "links": {
+      "$ref": "common.schema.json#/$defs/links"
+    }
+  },
+  "additionalProperties": false
+}

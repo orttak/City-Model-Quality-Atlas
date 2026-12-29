@@ -1,0 +1,120 @@
+{
+  "type": "fixture",
+  "id": "V3D/205",
+  "role": "defect",
+  "description": "Unit cube; the interior of the top face is disconnected.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_INTERIOR_DISCONNECTED",
+      "variant": "unspecified",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/205.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/205.poly",
+    "sha256": "8dbb2a4fe954f3d32f89b45f6076afd219b2679fdface4e764cd2aeec3959e14"
+  },
+  "availability": "included",
+  "expected": "205 P_INTERIOR_DISCONNECTED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "205x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_INTERIOR_DISCONNECTEDx1 SE_POLYGON_WITHOUT_SURFACEx7",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "location": {
+    "faces": [
+      0
+    ],
+    "basis": "report of val3dity 2.7.0 and CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "205.poly",
+      "role": "geometry",
+      "sha256": "8dbb2a4fe954f3d32f89b45f6076afd219b2679fdface4e764cd2aeec3959e14",
+      "bytes": 321
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "6bbd2aa206972bdeede0420698a879509636f07d98354e5494f35208b3e6006b",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        32
+      ],
+      "new_vertex_positions": 18,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.5818,
+          1.5841,
+          1.5679
+        ]
+      ],
+      "operations": {
+        "205 POLYGON_INTERIOR_DISCONNECTED": 1,
+        "303 NON_MANIFOLD_CASE": 50,
+        "1001 Global alpha wrap on points": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Polygon interior disconnected"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

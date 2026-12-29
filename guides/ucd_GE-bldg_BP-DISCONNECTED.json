@@ -1,0 +1,55 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:GE-bldg:BP-DISCONNECTED",
+  "defect": "ucd:GE-bldg:BP-DISCONNECTED",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Duplicate volume versus legitimate subdivision",
+      "action": "Restore documented partition or split matched solids",
+      "precondition": "Compare ownership and actual 3D intersection with part hierarchy",
+      "avoid": "Never merge by footprint alone or discard IDs",
+      "check_after": "Compare union, interior overlap, ownership, part count and attributes",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "register",
+        "lod",
+        "als",
+        "oblique"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE-bldg_BP-DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Building part not connected"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

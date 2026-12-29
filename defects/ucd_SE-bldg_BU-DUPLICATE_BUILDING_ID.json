@@ -1,0 +1,70 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:BU-DUPLICATE_BUILDING_ID",
+  "id_status": "proposed",
+  "title": "Duplicate building number",
+  "definition": "Two buildings carry the same building number (an attribute, not the gml:id).",
+  "category": {
+    "domain": "semantics",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_CompletenessCommission (twice, as PLATEAU)"
+  },
+  "citygml_classes": [
+    "bldg:Building"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:RI-gml:ID-DUPLICATE",
+      "difference": "The XML identifier, or the building number as an attribute.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "blank, duplicate or unsafe building name",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "related",
+      "note": "one input check bundles blank, duplicate and unsafe building names; shapefile input"
+    },
+    {
+      "source": "plateau",
+      "code": "C-bldg-01",
+      "text": "duplicate building number",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same",
+      "note": "attribute uro:buildingID"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_BU-DUPLICATE_BUILDING_ID.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_RI-gml_ID-DUPLICATE.json",
+      "type": "application/json",
+      "title": "Duplicate gml:id"
+    }
+  ]
+}

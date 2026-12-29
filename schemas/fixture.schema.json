@@ -1,0 +1,382 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Test geometry",
+  "type": "object",
+  "required": [
+    "type",
+    "id",
+    "role",
+    "description",
+    "demonstrates",
+    "source",
+    "licence",
+    "availability"
+  ],
+  "properties": {
+    "type": {
+      "const": "fixture"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[^/]+/.+$"
+    },
+    "role": {
+      "enum": [
+        "defect",
+        "boundary_case",
+        "control",
+        "unlabelled"
+      ],
+      "description": "control = free of the defect. unlabelled = no expected result upstream."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "demonstrates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "defect",
+          "link"
+        ],
+        "properties": {
+          "defect": {
+            "$ref": "common.schema.json#/$defs/defect_id"
+          },
+          "link": {
+            "enum": [
+              "label",
+              "described",
+              "boundary_case",
+              "implied",
+              "observed"
+            ],
+            "description": "label = expected result stated upstream. described = said in a comment or metadata upstream. boundary_case = close to the limit, tools may differ. implied = follows from the label. observed = seen in a validator report only."
+          },
+          "variant": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "source"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "derived_from": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "licence": {
+      "type": "object",
+      "required": [
+        "spdx"
+      ],
+      "properties": {
+        "spdx": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "holder": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "availability": {
+      "enum": [
+        "included",
+        "reference_only"
+      ],
+      "description": "reference_only = not copied; fetch it from source.url and compare the SHA-256."
+    },
+    "expected": {
+      "type": "string",
+      "minLength": 1
+    },
+    "validator_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tool",
+          "result"
+        ],
+        "properties": {
+          "tool": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "location": {
+      "type": "object",
+      "required": [
+        "basis"
+      ],
+      "properties": {
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "faces": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "shells": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "description": "Where the defect is. Faces count from 0 in file order, coordinates as in the file."
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "role",
+          "sha256",
+          "bytes"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "enum": [
+              "geometry",
+              "outer_shell",
+              "inner_shell"
+            ]
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "bytes": {
+            "type": "integer"
+          },
+          "source_path": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "repairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tool",
+          "path",
+          "sha256",
+          "verdict",
+          "after"
+        ],
+        "properties": {
+          "tool": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "verdict": {
+            "enum": [
+              "known_building_restored",
+              "valid_but_different",
+              "valid_correctness_unknown",
+              "not_valid"
+            ],
+            "description": "Valid means that both validators report nothing. It does not mean correct."
+          },
+          "after": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "polygons": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "before, after"
+          },
+          "new_vertex_positions": {
+            "type": "integer"
+          },
+          "extent": {
+            "type": "array",
+            "description": "size in x, y, z before, after"
+          },
+          "difference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operations": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "known_correct": {
+      "type": "string",
+      "minLength": 1
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "links": {
+      "$ref": "common.schema.json#/$defs/links"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "availability": {
+            "const": "included"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "files"
+        ]
+      },
+      "else": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "files"
+              ]
+            },
+            {
+              "required": [
+                "repairs"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "defect"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "demonstrates": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

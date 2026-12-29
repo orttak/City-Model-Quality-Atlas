@@ -1,0 +1,67 @@
+{
+  "type": "fixture",
+  "id": "V3D/302_2",
+  "role": "defect",
+  "description": "Unit cube as GML; one vertex of the top face is 0.01 off.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "variant": "vertex-gap",
+      "link": "label",
+      "note": "described in the metadata file of the upstream tests; no test uses the file"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/302_2.gml",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/302_2.gml",
+    "sha256": "5a99ef6f13d73dabd8a254a86f29caee8c1893a303d27682b98ebf6020dfcaec"
+  },
+  "availability": "included",
+  "files": [
+    {
+      "path": "302_2.gml",
+      "role": "geometry",
+      "sha256": "5a99ef6f13d73dabd8a254a86f29caee8c1893a303d27682b98ebf6020dfcaec",
+      "bytes": 5418
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

@@ -1,0 +1,1954 @@
+{
+  "title": "All defects",
+  "defects": [
+    {
+      "id": "GE_P_DUPLICATED_RINGS",
+      "title": "Duplicated rings in a polygon",
+      "definition": "Two rings of one polygon are identical.",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "3dcmquality hasDuplicatedRings",
+        "htw-hft-papers CS_SELFINTNATIVE",
+        "kit-gmltoolbox POLYGON_VOID_ERROR",
+        "ogc-qie GE_P_DUPLICATED_RINGS",
+        "plateau L13",
+        "val3dity 202"
+      ],
+      "fixtures": 2,
+      "scenes": 1,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_P_DUPLICATED_RINGS.json"
+    },
+    {
+      "id": "GE_P_HOLE_OUTSIDE",
+      "title": "Hole outside its polygon",
+      "definition": "An inner ring lies completely outside the outer ring.",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "3dcmquality hasHoleOutside",
+        "autor3pair Polyr3pair206",
+        "citydoctor GE_P_HOLE_OUTSIDE",
+        "citydoctor P_HOLE_OUTSIDE",
+        "kit-gmltoolbox POLYGON_VOID_ERROR",
+        "ogc-qie GE_P_HOLE_OUTSIDE",
+        "qualityade R_GE_P_HOLE_OUTSIDE",
+        "val3dity 206"
+      ],
+      "fixtures": 4,
+      "scenes": 3,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_P_HOLE_OUTSIDE.json"
+    },
+    {
+      "id": "GE_P_INNER_RINGS_NESTED",
+      "title": "Nested inner rings",
+      "definition": "An inner ring lies completely inside another inner ring.",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "3dcmquality hasInnerNestedRings",
+        "autor3pair Polyr3pair207",
+        "citydoctor GE_P_INNER_RINGS_NESTED",
+        "kit-gmltoolbox POLYGON_VOID_ERROR",
+        "ogc-qie GE_P_INNER_RINGS_NESTED",
+        "plateau L13",
+        "qualityade R_GE_P_INNER_RINGS_NESTED",
+        "val3dity 207"
+      ],
+      "fixtures": 4,
+      "scenes": 3,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_P_INNER_RINGS_NESTED.json"
+    },
+    {
+      "id": "GE_P_INTERIOR_DISCONNECTED",
+      "title": "Polygon interior disconnected",
+      "definition": "Rings touch so that the interior of the polygon falls into separate pieces.",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "3dcmquality hasInteriorDisconnected",
+        "autor3pair Polyr3pair201",
+        "citydoctor GE_P_INTERIOR_DISCONNECTED",
+        "kit-gmltoolbox POLYGON_VOID_ERROR",
+        "ogc-qie GE_P_INTERIOR_DISCONNECTED",
+        "plateau L13",
+        "qualityade R_GE_P_INTERIOR_DISCONNECTED",
+        "val3dity 205"
+      ],
+      "fixtures": 4,
+      "scenes": 3,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_P_INTERIOR_DISCONNECTED.json"
+    },
+    {
+      "id": "GE_P_INTERSECTION_RINGS",
+      "title": "Rings of a polygon intersect",
+      "definition": "Two rings of one polygon cross each other or touch along a line (outer with inner, or two inner rings).",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "3dcmquality hasIntersectedRings",
+        "autor3pair Polyr3pair201",
+        "citydoctor GE_P_INTERSECTING_RINGS",
+        "citydoctor GE_P_INTERSECTION_RINGS",
+        "kit-gmltoolbox POLYGON_VOID_ERROR",
+        "ogc-qie GE_P_INTERSECTION_RINGS",
+        "plateau L13",
+        "qualityade R_GE_P_INTERSECTING_RINGS",
+        "val3dity 201"
+      ],
+      "fixtures": 5,
+      "scenes": 4,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_P_INTERSECTION_RINGS.json"
+    },
+    {
+      "id": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+      "title": "Polygon not planar (distance to plane)",
+      "definition": "A point of a polygon lies farther from the fitted plane than the distance tolerance. The tolerance must be stated with the finding.",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "3dcmquality isCoplanar",
+        "autor3pair Polyr3pair203",
+        "citydoctor GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+        "citydoctor P_NON_PLANAR_POLYGON",
+        "citydoctor P_NON_PLANAR_POLYGON_CPP",
+        "citygmlhealer GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+        "citygmlhealer RE_S_PLANE_RELAXED",
+        "citygmlhealer RE_S_WALL_PLANE_SPLIT",
+        "htw-hft-papers CP-PLAN",
+        "htw-hft-papers CP_PLANNATIVE",
+        "kit-gmltoolbox POLYGON_NON_PLANAR",
+        "kit-gmltoolbox POLYGON_VOID_PLANARITY_ERROR",
+        "ogc-qie GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+        "plateau L11",
+        "plateau L12",
+        "qualityade GE_P_NON_PLANAR",
+        "qualityade R_GE_P_NON_PLANAR",
+        "val3dity 203"
+      ],
+      "fixtures": 9,
+      "scenes": 4,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE.json"
+    },
+    {
+      "id": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+      "title": "Polygon folded (deviating normals)",
+      "definition": "A polygon passes the distance test but is folded: the normals of its triangles deviate by more than the angle tolerance.",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "3dcmquality isNormalsDeviated",
+        "autor3pair Polyr3pair204",
+        "citydoctor GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+        "htw-hft-papers CP-PLAN",
+        "htw-hft-papers CP_PLANTRI",
+        "ogc-qie GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+        "qualityade GE_P_NON_PLANAR",
+        "qualityade R_GE_P_NON_PLANAR",
+        "val3dity 204"
+      ],
+      "fixtures": 4,
+      "scenes": 2,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION.json"
+    },
+    {
+      "id": "GE_P_ORIENTATION_RINGS_SAME",
+      "title": "Inner and outer ring with the same orientation",
+      "definition": "An inner ring has the same orientation as the outer ring.",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "3dcmquality isCcwise",
+        "autor3pair Polyr3pair208",
+        "citydoctor GE_P_ORIENTATION_RINGS_SAME",
+        "citydoctor P_SAME_ORIENTATION",
+        "kit-gmltoolbox POLYGON__VOID_ORIENTATION_ERROR",
+        "ogc-qie GE_P_ORIENTATION_RINGS_SAME",
+        "plateau L10",
+        "qualityade R_GE_P_ORIENTATION_RINGS_SAME",
+        "val3dity 208"
+      ],
+      "fixtures": 3,
+      "scenes": 2,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_P_ORIENTATION_RINGS_SAME.json"
+    },
+    {
+      "id": "GE_R_COLLAPSED_TO_LINE",
+      "title": "Ring collapsed to a line",
+      "definition": "All points of a ring lie on one line; the ring encloses no area.",
+      "domain": "geometry",
+      "level": "ring",
+      "citygml_classes": [
+        "gml:LinearRing"
+      ],
+      "codes": [
+        "3dcmquality isCollapsedtoLine",
+        "citydoctor GE_P_DEGENERATED_POLYGON",
+        "citydoctor GE_P_DEGENERATED_RING",
+        "citydoctor GE_R_COLLAPSED_TO_LINE",
+        "citydoctor GE_R_NULL_AREA",
+        "citydoctor R_GE_R_NULL_AREA",
+        "htw-hft-papers CP-NULLAREA",
+        "kit-gmltoolbox RING_ZERO_AREA",
+        "ogc-qie GE_R_COLLAPSED_TO_LINE",
+        "qualityade GE_R_SELF_INTERSECTION",
+        "val3dity 105",
+        "val3dity GE_R_COLLAPSED"
+      ],
+      "fixtures": 1,
+      "scenes": 0,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_R_COLLAPSED_TO_LINE.json"
+    },
+    {
+      "id": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "title": "Repeated neighbouring point in a ring",
+      "definition": "Two consecutive points of a ring are the same, or closer than the snapping tolerance.",
+      "domain": "geometry",
+      "level": "ring",
+      "citygml_classes": [
+        "gml:LinearRing"
+      ],
+      "codes": [
+        "3dcmquality consecutiveSamePoints",
+        "autor3pair Ringr3pair102",
+        "citydoctor GE_P_TINY_EDGE",
+        "citydoctor GE_R_CONSECUTIVE_POINTS_SAME",
+        "citydoctor R_CONSECUTIVE_POINTS_SAME",
+        "citygmlhealer RE_B_POINTS_DEDUPLICATED",
+        "htw-hft-papers CP-DUPPOINT",
+        "kit-gmltoolbox RING_DOUBLE_POINTS",
+        "ogc-qie GE_R_CONSECUTIVE_POINTS_SAME",
+        "plateau L07",
+        "plateau-61 TOPOLOGICAL_DUPLICATION_POINT_ERR",
+        "qualityade R_GE_R_CONSECUTIVE_POINTS_SAME",
+        "val3dity 102"
+      ],
+      "fixtures": 5,
+      "scenes": 4,
+      "repair_knowledge": "validated_for_a_narrow_case",
+      "href": "defects/GE_R_CONSECUTIVE_POINTS_SAME.json"
+    },
+    {
+      "id": "GE_R_NOT_CLOSED",
+      "title": "Ring not closed",
+      "definition": "The first and the last point of a ring are not the same.",
+      "domain": "geometry",
+      "level": "ring",
+      "citygml_classes": [
+        "gml:LinearRing"
+      ],
+      "codes": [
+        "3dcmquality isClosed",
+        "citydoctor GE_R_NOT_CLOSED",
+        "citydoctor R_NOT_CLOSED",
+        "citygmlhealer GE_PL_NOT_CLOSED",
+        "citygmlhealer GE_R_NOT_CLOSED",
+        "citygmlhealer RE_PL_CLOSURE_ADJUSTED",
+        "citygmlhealer RE_R_CLOSURE_ADJUSTED",
+        "htw-hft-papers CP-CLOSE",
+        "kit-gmltoolbox RING_NOT_CLOSED",
+        "ogc-qie GE_R_NOT_CLOSED",
+        "plateau L09",
+        "qualityade R_GE_R_NOT_CLOSED",
+        "val3dity 103"
+      ],
+      "fixtures": 4,
+      "scenes": 3,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_R_NOT_CLOSED.json"
+    },
+    {
+      "id": "GE_R_SELF_INTERSECTION",
+      "title": "Ring intersects itself",
+      "definition": "A ring crosses or touches itself, or uses a point twice that is not the closing point.",
+      "domain": "geometry",
+      "level": "ring",
+      "citygml_classes": [
+        "gml:LinearRing"
+      ],
+      "codes": [
+        "3dcmquality noSelfIntersection",
+        "autor3pair Ringr3pair104",
+        "citydoctor GE_R_SELF_INTERSECTION",
+        "citydoctor R_SELF_INTERSECTION",
+        "htw-hft-papers CP-DUPPOINT",
+        "htw-hft-papers CP-SELFINT",
+        "kit-gmltoolbox RING_SELF_OVERLAP",
+        "ogc-qie GE_R_SELF_INTERSECTION",
+        "plateau L09",
+        "plateau-61 TOPOLOGICAL_INVAILD_ERR",
+        "qualityade GE_R_SELF_INTERSECTION",
+        "qualityade R_GE_R_SELF_INTERSECTION",
+        "val3dity 104"
+      ],
+      "fixtures": 11,
+      "scenes": 9,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_R_SELF_INTERSECTION.json"
+    },
+    {
+      "id": "GE_R_TOO_FEW_POINTS",
+      "title": "Ring with too few points",
+      "definition": "A ring has fewer than three different points (the repeated closing point not counted).",
+      "domain": "geometry",
+      "level": "ring",
+      "citygml_classes": [
+        "gml:LinearRing"
+      ],
+      "codes": [
+        "3dcmquality tooFewPoints",
+        "autor3pair Ringr3pair101",
+        "citydoctor GE_R_TOO_FEW_POINTS",
+        "citydoctor R_TOO_FEW_POINTS",
+        "citygmlhealer GE_PL_TOO_FEW_POINTS",
+        "citygmlhealer GE_R_TOO_FEW_POINTS",
+        "htw-hft-papers CP-NUMPOINTS",
+        "kit-gmltoolbox RING_NOT_ENOUGH_POINTS",
+        "ogc-qie GE_R_TOO_FEW_POINTS",
+        "plateau L07",
+        "plateau-61 TOPOLOGICAL_SHORTAGE_POINT_ERR",
+        "qualityade R_GE_R_TOO_FEW_POINTS",
+        "val3dity 101"
+      ],
+      "fixtures": 3,
+      "scenes": 2,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_R_TOO_FEW_POINTS.json"
+    },
+    {
+      "id": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "title": "All polygons facing inward",
+      "definition": "All polygons of a shell are consistently oriented, but their normals point into the solid.",
+      "domain": "geometry",
+      "level": "shell",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "3dcmquality isCorrectOriented",
+        "autor3pair Solidr3pair405",
+        "citydoctor GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+        "citydoctor S_ALL_POLYGONS_WRONG_ORIENTATION",
+        "htw-hft-papers CS-FACEOUT",
+        "ogc-qie GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+        "plateau L14",
+        "qualityade R_GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+        "val3dity 308",
+        "val3dity 405",
+        "val3dity GE_SO_WRONG_ORIENTATION_SHELL"
+      ],
+      "fixtures": 3,
+      "scenes": 1,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json"
+    },
+    {
+      "id": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "title": "Shell in several pieces",
+      "definition": "The polygons of a shell form more than one connected piece.",
+      "domain": "geometry",
+      "level": "shell",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "3dcmquality areAll3AnglesConnected",
+        "autor3pair Shellr3pair305",
+        "citydoctor GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+        "citydoctor S_GEOMETRIC_SIMPLIFIER",
+        "citydoctor S_WRONG_DORMERS",
+        "citygmlhealer RE_S_SPLIT_COMPONENT",
+        "htw-hft-papers CS-CONCOMP",
+        "ogc-qie GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+        "plateau L18",
+        "qualityade R_GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+        "val3dity 305",
+        "val3dity GE_S_SEPARATE_PARTS"
+      ],
+      "fixtures": 7,
+      "scenes": 5,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_S_MULTIPLE_CONNECTED_COMPONENTS.json"
+    },
+    {
+      "id": "GE_S_NON_MANIFOLD_EDGE",
+      "title": "Non-manifold edge",
+      "definition": "An edge is used by more than two polygons.",
+      "domain": "geometry",
+      "level": "shell",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "3dcmquality isEdgeManifold",
+        "autor3pair Shellr3pair303",
+        "citydoctor GE_S_INTERIOR_FACE",
+        "citydoctor GE_S_NON_MANIFOLD_EDGE",
+        "citydoctor S_NON_MANIFOLD_EDGE",
+        "citygmlhealer GE_S_NON_MANIFOLD_EDGE",
+        "htw-hft-papers CS-OVERUSEDEDGE",
+        "kit-gmltoolbox SOLID_EDGE_CHECK_FAILED_MULTIPLE_EDGE",
+        "kit-gmltoolbox SOLID_EDGE_CHECK_INFO_BACK_FORTH_EDGE",
+        "ogc-qie GE_S_NON_MANIFOLD_EDGE",
+        "qualityade R_GE_S_NON_MANIFOLD_EDGE",
+        "val3dity 303",
+        "val3dity 304"
+      ],
+      "fixtures": 5,
+      "scenes": 3,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_S_NON_MANIFOLD_EDGE.json"
+    },
+    {
+      "id": "GE_S_NON_MANIFOLD_VERTEX",
+      "title": "Non-manifold vertex",
+      "definition": "The polygons around a vertex do not form one fan: two parts of the shell meet in a single point.",
+      "domain": "geometry",
+      "level": "shell",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "3dcmquality isVertexManifold",
+        "autor3pair Shellr3pair303",
+        "citydoctor GE_S_NON_MANIFOLD_VERTEX",
+        "htw-hft-papers CS-UMBRELLA",
+        "ogc-qie GE_S_NON_MANIFOLD_VERTEX",
+        "qualityade R_GE_S_NON_MANIFOLD_VERTEX",
+        "val3dity 303"
+      ],
+      "fixtures": 7,
+      "scenes": 4,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_S_NON_MANIFOLD_VERTEX.json"
+    },
+    {
+      "id": "GE_S_NOT_CLOSED",
+      "title": "Shell not closed",
+      "definition": "The shell has a hole: an edge is used by one polygon only.",
+      "domain": "geometry",
+      "level": "shell",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "3dcmquality isWatertight",
+        "autor3pair Shellr3pair302",
+        "citydoctor GE_S_NOT_CLOSED",
+        "citydoctor S_NOT_CLOSED",
+        "citydoctor S_NOT_CLOSED_CPP",
+        "citygmlhealer GE_S_NOT_CLOSED",
+        "citygmlhealer RE_B_HOLES_FILLED",
+        "citygmlhealer RE_S_HOLE_FILLED",
+        "htw-hft-papers CS-OUTEREDGE",
+        "kit-gmltoolbox SOLID_EDGE_CHECK_FAILED_MISSING_COUNTERPART",
+        "ogc-qie GE_S_NOT_CLOSED",
+        "plateau L14",
+        "qualityade R_GE_S_NOT_CLOSED",
+        "val3dity 302"
+      ],
+      "fixtures": 12,
+      "scenes": 7,
+      "repair_knowledge": "validated_for_a_narrow_case",
+      "href": "defects/GE_S_NOT_CLOSED.json"
+    },
+    {
+      "id": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "title": "Single polygon with wrong orientation",
+      "definition": "A polygon is oriented against its neighbours: a shared edge is run twice in the same direction.",
+      "domain": "geometry",
+      "level": "shell",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "3dcmquality isCorrectOriented",
+        "autor3pair Shellr3pair307",
+        "citydoctor GE_S_POLYGON_WRONG_ORIENTATION",
+        "citydoctor S_POLYGON_WRONG_ORIENTATION",
+        "citygmlhealer GE_S_POLYGON_WRONG_ORIENTATION",
+        "htw-hft-papers CS-FACEORIENT",
+        "kit-gmltoolbox SOLID_EDGE_CHECK_FAILED_DOUBLE_EDGE",
+        "ogc-qie GE_S_POLYGON_WRONG_ORIENTATION",
+        "plateau L14",
+        "qualityade R_GE_S_POLYGON_WRONG_ORIENTATION",
+        "val3dity 307"
+      ],
+      "fixtures": 3,
+      "scenes": 2,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_S_POLYGON_WRONG_ORIENTATION.json"
+    },
+    {
+      "id": "GE_S_SELF_INTERSECTION",
+      "title": "Shell intersects itself",
+      "definition": "Two polygons of a shell cross or overlap away from their shared edges.",
+      "domain": "geometry",
+      "level": "shell",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "3dcmquality hasSelfIntersections",
+        "autor3pair Shellr3pair306",
+        "citydoctor GE_S_SELF_INTERSECTION",
+        "htw-hft-papers CS-SELFINT",
+        "htw-hft-papers CS_SELFINTNATIVE",
+        "ogc-qie GE_S_SELF_INTERSECTION",
+        "plateau L14",
+        "qualityade R_GE_S_SELF_INTERSECTION",
+        "val3dity 306"
+      ],
+      "fixtures": 6,
+      "scenes": 2,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_S_SELF_INTERSECTION.json"
+    },
+    {
+      "id": "GE_S_TOO_FEW_POLYGONS",
+      "title": "Shell with too few polygons",
+      "definition": "A shell has fewer than four polygons.",
+      "domain": "geometry",
+      "level": "shell",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "3dcmquality tooFewPolygons",
+        "autor3pair Shellr3pair301",
+        "citydoctor GE_S_TOO_FEW_POLYGONS",
+        "htw-hft-papers CS-NUMFACES",
+        "ogc-qie GE_S_TOO_FEW_POLYGONS",
+        "qualityade R_GE_S_TOO_FEW_POLYGONS",
+        "val3dity 301"
+      ],
+      "fixtures": 5,
+      "scenes": 3,
+      "repair_knowledge": "measured",
+      "href": "defects/GE_S_TOO_FEW_POLYGONS.json"
+    },
+    {
+      "id": "SE-bldg:AB-AMH",
+      "title": "measuredHeight differs from the geometry",
+      "definition": "The attribute measuredHeight differs from the height of the geometry.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:_AbstractBuilding"
+      ],
+      "codes": [
+        "3dcmquality attributeHeightEqualsGeometry",
+        "ogc-qie SE-bldg:AB-AMH"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_AB-AMH.json"
+    },
+    {
+      "id": "SE-bldg:AB-ASA",
+      "title": "Storey heights do not match the geometry",
+      "definition": "The storey heights above ground do not add up to the height of the geometry.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:_AbstractBuilding"
+      ],
+      "codes": [
+        "3dcmquality storyHeightsEqualGeometry",
+        "ogc-qie SE-bldg:AB-ASA"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_AB-ASA.json"
+    },
+    {
+      "id": "SE-bldg:GS-FN",
+      "title": "GroundSurface does not face down",
+      "definition": "A GroundSurface does not face down (normal z not below zero).",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:GroundSurface"
+      ],
+      "codes": [
+        "3dcmquality groundSurfaceNormals",
+        "citydoctor R_SE_BS_IS_GROUND",
+        "citydoctor SEM_BS_NOT_GROUND",
+        "citydoctor SE_BS_NOT_GROUND",
+        "ogc-qie SE-bldg:GS-FN",
+        "plateau T-bldg-01"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_GS-FN.json"
+    },
+    {
+      "id": "SE-bldg:GS-PL",
+      "title": "GroundSurface mixes directions",
+      "definition": "A GroundSurface mixes directions: its connected polygons do not have similar normals.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:GroundSurface"
+      ],
+      "codes": [
+        "3dcmquality groundSurfacePolygonNormals",
+        "3dcmquality roofSurfacePolygonNormals",
+        "3dcmquality wallSurfacePolygonNormals",
+        "citydoctor R_SE_BS_GROUND_UNFRAGMENTED",
+        "citydoctor SE_BS_UNFRAGMENTED",
+        "ogc-qie SE-bldg:GS-PL"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_GS-PL.json"
+    },
+    {
+      "id": "SE-bldg:OCS-FN",
+      "title": "OuterCeilingSurface does not face down",
+      "definition": "An OuterCeilingSurface does not face down.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:OuterCeilingSurface"
+      ],
+      "codes": [
+        "3dcmquality outerCeilingSurfaceNormals",
+        "citydoctor R_SE_BS_IS_CEILING",
+        "citydoctor SEM_BS_NOT_CEILING",
+        "citydoctor SE_BS_NOT_CEILING",
+        "ogc-qie SE-bldg:OCS-FN",
+        "plateau T-bldg-01"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_OCS-FN.json"
+    },
+    {
+      "id": "SE-bldg:OFS-FN",
+      "title": "OuterFloorSurface does not face up",
+      "definition": "An OuterFloorSurface does not face up.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:OuterFloorSurface"
+      ],
+      "codes": [
+        "3dcmquality outerFloorSurfaceNormals",
+        "citydoctor R_SE_BS_IS_FLOOR",
+        "citydoctor SEM_BS_NOT_FLOOR",
+        "citydoctor SE_BS_NOT_FLOOR",
+        "ogc-qie SE-bldg:OFS-FN",
+        "plateau T-bldg-01"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_OFS-FN.json"
+    },
+    {
+      "id": "SE-bldg:RS-FN",
+      "title": "RoofSurface does not face up",
+      "definition": "A RoofSurface does not face up (normal z not above zero).",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:RoofSurface"
+      ],
+      "codes": [
+        "3dcmquality roofSurfaceNormals",
+        "citygmlhealer RE_S_SURFACE_TYPE_RECLASSIFIED",
+        "ogc-qie SE-bldg:RS-FN",
+        "plateau T-bldg-01"
+      ],
+      "fixtures": 2,
+      "scenes": 2,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_RS-FN.json"
+    },
+    {
+      "id": "SE-bldg:RS-PL",
+      "title": "RoofSurface mixes directions",
+      "definition": "A RoofSurface mixes directions: its connected polygons do not have similar normals.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:RoofSurface"
+      ],
+      "codes": [
+        "3dcmquality groundSurfacePolygonNormals",
+        "3dcmquality roofSurfacePolygonNormals",
+        "3dcmquality wallSurfacePolygonNormals",
+        "citydoctor R_SE_BS_ROOF_UNFRAGMENTED",
+        "citydoctor SEM_BS_UNFRAGMENTED",
+        "citydoctor SE_BS_UNFRAGMENTED",
+        "ogc-qie SE-bldg:RS-PL"
+      ],
+      "fixtures": 2,
+      "scenes": 2,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_RS-PL.json"
+    },
+    {
+      "id": "SE-bldg:WS-FN",
+      "title": "WallSurface is not vertical",
+      "definition": "A WallSurface is not vertical (normal z not near zero).",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:WallSurface"
+      ],
+      "codes": [
+        "3dcmquality wallSurfaceNormals",
+        "citydoctor R_SE_BS_IS_WALL",
+        "citydoctor SEM_BS_NOT_WALL",
+        "citydoctor SE_BS_NOT_WALL",
+        "ogc-qie SE-bldg:WS-FN",
+        "plateau T-bldg-01"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_WS-FN.json"
+    },
+    {
+      "id": "SE-bldg:WS-PL",
+      "title": "WallSurface mixes directions",
+      "definition": "A WallSurface mixes directions: its connected polygons do not have similar normals.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:WallSurface"
+      ],
+      "codes": [
+        "3dcmquality groundSurfacePolygonNormals",
+        "3dcmquality roofSurfacePolygonNormals",
+        "3dcmquality wallSurfacePolygonNormals",
+        "ogc-qie SE-bldg:WS-PL"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/SE-bldg_WS-PL.json"
+    },
+    {
+      "id": "ucd:GE-bldg:BP-DISCONNECTED",
+      "title": "Building part not connected",
+      "definition": "A part of a building shares no boundary face with any other part of that building.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:BuildingPart"
+      ],
+      "codes": [
+        "plateau L-bldg-02"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE-bldg_BP-DISCONNECTED.json"
+    },
+    {
+      "id": "ucd:GE-bldg:BP-OVERLAP",
+      "title": "Building parts overlap",
+      "definition": "The solids of two parts of one building overlap in their interior.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:BuildingPart"
+      ],
+      "codes": [
+        "autor3pair BuildingPartr3pair601",
+        "citygmlhealer GE_SO_BUILDINGPARTS_OVERLAP",
+        "citygmlhealer RE_B_EMBEDDED_APPENDAGE_MERGED",
+        "citygmlhealer RE_B_EMBEDDED_APPENDAGE_REMOVED",
+        "val3dity 601"
+      ],
+      "fixtures": 3,
+      "scenes": 2,
+      "repair_knowledge": "worked_case",
+      "href": "defects/ucd_GE-bldg_BP-OVERLAP.json"
+    },
+    {
+      "id": "ucd:GE-bldg:BU-OVERLAP",
+      "title": "Buildings overlap",
+      "definition": "The solids of two different buildings overlap.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:Building"
+      ],
+      "codes": [
+        "citydoctor ST_FEATURE_COLLISION",
+        "plateau L-bldg-01"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE-bldg_BU-OVERLAP.json"
+    },
+    {
+      "id": "ucd:GE-bldg:BU-TERRAIN_MISMATCH",
+      "title": "Building floats above or sinks into the terrain",
+      "definition": "A building floats above the terrain or sinks into it.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:Building",
+        "dem:ReliefFeature"
+      ],
+      "codes": [],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE-bldg_BU-TERRAIN_MISMATCH.json"
+    },
+    {
+      "id": "ucd:GE-bldg:OP-NO_SHARED_BOUNDARY",
+      "title": "Opening without shared boundary",
+      "definition": "An opening (LoD4) shares no boundary line with the boundary surface that holds it.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:Window",
+        "bldg:Door",
+        "bldg:_BoundarySurface"
+      ],
+      "codes": [
+        "plateau L-bldg-07"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE-bldg_OP-NO_SHARED_BOUNDARY.json"
+    },
+    {
+      "id": "ucd:GE-bldg:OP-OUTSIDE_SURFACE",
+      "title": "Opening outside its surface",
+      "definition": "An opening lies partly or wholly outside the boundary surface that holds it.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:Window",
+        "bldg:Door",
+        "bldg:_BoundarySurface"
+      ],
+      "codes": [
+        "plateau L-bldg-03"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "worked_case",
+      "href": "defects/ucd_GE-bldg_OP-OUTSIDE_SURFACE.json"
+    },
+    {
+      "id": "ucd:GE-bldg:RO-OUTSIDE_BUILDING",
+      "title": "Interior object outside the building",
+      "definition": "A room, an interior installation or a piece of furniture is not inside the geometry of its building.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:Room",
+        "bldg:IntBuildingInstallation",
+        "bldg:BuildingFurniture"
+      ],
+      "codes": [
+        "plateau L-bldg-12"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE-bldg_RO-OUTSIDE_BUILDING.json"
+    },
+    {
+      "id": "ucd:GE-core:CO-COLLISION",
+      "title": "City objects collide",
+      "definition": "The geometries of two different city objects of the same LoD intersect (land use and water bodies are not tested against).",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "any two city objects"
+      ],
+      "codes": [
+        "citydoctor R_TO_FEATURE_COLLISION",
+        "citydoctor ST_FEATURE_COLLISION",
+        "citydoctor TO_FEATURE_COLLISION"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "none",
+      "href": "defects/ucd_GE-core_CO-COLLISION.json"
+    },
+    {
+      "id": "ucd:GE-core:CO-DISLOCATED",
+      "title": "Object shifted from its true place",
+      "definition": "An object is shifted from its true place.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "any city object"
+      ],
+      "codes": [
+        "plateau P-dem-01",
+        "plateau P01",
+        "plateau P02",
+        "plateau P03",
+        "plateau P04",
+        "plateau P05",
+        "plateau P06",
+        "plateau P07",
+        "plateau P08"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE-core_CO-DISLOCATED.json"
+    },
+    {
+      "id": "ucd:GE-core:CO-UTILITY_CONNECTION_MISALIGNED",
+      "title": "Utility connection misaligned",
+      "definition": "The closed end of a utility line meets its neighbour bent beyond the angle tolerance (3 degrees by default) or sheared.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "utility line modelled as a city object with ClosureSurface ends (no class in CityGML 2.0)"
+      ],
+      "codes": [
+        "citydoctor R_TO_UTILITY_LINES_DISCONNECTED",
+        "citydoctor ST_UTILITY_CONNECTION_MISALIGNED",
+        "citydoctor TO_UTILITY_CONNECTION_MISALIGNED"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "none",
+      "href": "defects/ucd_GE-core_CO-UTILITY_CONNECTION_MISALIGNED.json"
+    },
+    {
+      "id": "ucd:GE-core:CO-UTILITY_FLOATING",
+      "title": "Utility line without connection",
+      "definition": "A utility line object has no neighbour within the search radius, or one of its closed ends connects to no other object.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "utility line modelled as a city object with ClosureSurface ends (no class in CityGML 2.0)"
+      ],
+      "codes": [
+        "citydoctor R_TO_UTILITY_LINES_DISCONNECTED",
+        "citydoctor ST_FLOATING_UTILITY",
+        "citydoctor TO_FLOATING_UTILITY"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "none",
+      "href": "defects/ucd_GE-core_CO-UTILITY_FLOATING.json"
+    },
+    {
+      "id": "ucd:GE-tran:TA-NOT_CONTINUOUS",
+      "title": "Road surfaces not continuous",
+      "definition": "Surfaces that follow each other along a road do not share a boundary line.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "tran:Road",
+        "tran:TrafficArea",
+        "tran:AuxiliaryTrafficArea"
+      ],
+      "codes": [
+        "plateau L-tran-01"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE-tran_TA-NOT_CONTINUOUS.json"
+    },
+    {
+      "id": "ucd:GE-tran:TA-OVERLAP",
+      "title": "Traffic areas overlap",
+      "definition": "Two traffic areas of one road overlap instead of sharing a boundary line or lying apart.",
+      "domain": "geometry",
+      "level": "feature",
+      "citygml_classes": [
+        "tran:TrafficArea",
+        "tran:AuxiliaryTrafficArea"
+      ],
+      "codes": [
+        "plateau L-tran-02",
+        "plateau-61 SUPERIMPOSE_ERR",
+        "plateau-61 WITHIN_ERR"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE-tran_TA-OVERLAP.json"
+    },
+    {
+      "id": "ucd:GE_CC_NOT_CONNECTED",
+      "title": "Composite curve not connected",
+      "definition": "A member curve does not start where the previous one ends.",
+      "domain": "geometry",
+      "level": "composite curve",
+      "citygml_classes": [
+        "gml:CompositeCurve"
+      ],
+      "codes": [
+        "plateau L17"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_CC_NOT_CONNECTED.json"
+    },
+    {
+      "id": "ucd:GE_CS_DISCONNECTED_SOLIDS",
+      "title": "Disconnected solid in a composite",
+      "definition": "A solid of a composite solid is not connected to the others.",
+      "domain": "geometry",
+      "level": "composite solid",
+      "citygml_classes": [
+        "gml:CompositeSolid"
+      ],
+      "codes": [
+        "autor3pair SolidIr3pair503",
+        "val3dity 503"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_CS_DISCONNECTED_SOLIDS.json"
+    },
+    {
+      "id": "ucd:GE_CS_DUPLICATED_SOLIDS",
+      "title": "Duplicated solids in a composite",
+      "definition": "Two solids of one composite solid are identical.",
+      "domain": "geometry",
+      "level": "composite solid",
+      "citygml_classes": [
+        "gml:CompositeSolid"
+      ],
+      "codes": [
+        "autor3pair SolidIr3pair502",
+        "val3dity 502"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_CS_DUPLICATED_SOLIDS.json"
+    },
+    {
+      "id": "ucd:GE_CS_INTERSECTION_SOLIDS",
+      "title": "Solids of a composite overlap",
+      "definition": "The interiors of two solids of one composite solid intersect.",
+      "domain": "geometry",
+      "level": "composite solid",
+      "citygml_classes": [
+        "gml:CompositeSolid"
+      ],
+      "codes": [
+        "autor3pair SolidIr3pair501",
+        "val3dity 501"
+      ],
+      "fixtures": 2,
+      "scenes": 2,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_CS_INTERSECTION_SOLIDS.json"
+    },
+    {
+      "id": "ucd:GE_G_EMPTY",
+      "title": "Empty geometry",
+      "definition": "A geometry element is present but holds no geometry: no points, no surfaces or no exterior ring.",
+      "domain": "geometry",
+      "level": "geometry",
+      "citygml_classes": [
+        "any gml geometry"
+      ],
+      "codes": [
+        "citygmlhealer GE_BP_NO_VALID_SURFACES",
+        "citygmlhealer GE_G_MISSING_EXTERIOR_POSLIST",
+        "citygmlhealer GE_P_MISSING_EXTERIOR_RING",
+        "citygmlhealer GE_S_NO_VALID_GEOMETRY",
+        "citygmlhealer GE_S_NO_VALID_POLYGONS",
+        "citygmlhealer GE_XML_INVALID_POSLIST",
+        "kit-gmltoolbox NO_GEOMETRY_SPECIFIED",
+        "val3dity 902",
+        "val3dity 906"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_G_EMPTY.json"
+    },
+    {
+      "id": "ucd:GE_G_OUTSIDE_ENVELOPE",
+      "title": "Coordinate outside the envelope",
+      "definition": "A coordinate lies outside the extent stated in the envelope of the city model.",
+      "domain": "geometry",
+      "level": "geometry",
+      "citygml_classes": [
+        "gml:Envelope, any geometry"
+      ],
+      "codes": [
+        "plateau L06"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_G_OUTSIDE_ENVELOPE.json"
+    },
+    {
+      "id": "ucd:GE_G_VERTEX_NOT_USED",
+      "title": "Unused vertex",
+      "definition": "A vertex of the vertex list is used by no surface.",
+      "domain": "geometry",
+      "level": "geometry",
+      "citygml_classes": [
+        "shared vertex list of CityJSON, OBJ or POLY input (no counterpart in CityGML)"
+      ],
+      "codes": [
+        "val3dity 309"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "none",
+      "href": "defects/ucd_GE_G_VERTEX_NOT_USED.json"
+    },
+    {
+      "id": "ucd:GE_LS_SELF_INTERSECTION",
+      "title": "Line intersects itself",
+      "definition": "A line crosses or touches itself away from its end points.",
+      "domain": "geometry",
+      "level": "line",
+      "citygml_classes": [
+        "gml:LineString"
+      ],
+      "codes": [
+        "plateau L08"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_LS_SELF_INTERSECTION.json"
+    },
+    {
+      "id": "ucd:GE_P_NULL_AREA",
+      "title": "Tiny or sliver polygon",
+      "definition": "A polygon has an area below the stated threshold (a tiny or sliver polygon) without all its points lying on one line.",
+      "domain": "geometry",
+      "level": "polygon",
+      "citygml_classes": [
+        "gml:Polygon"
+      ],
+      "codes": [
+        "htw-hft-papers CP-NULLAREA",
+        "kit-gmltoolbox RING_ZERO_AREA",
+        "plateau-61 MINUSCULE_POLYGON_ERR"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_P_NULL_AREA.json"
+    },
+    {
+      "id": "ucd:GE_SO_DUPLICATED_SHELLS",
+      "title": "Duplicated shells in a solid",
+      "definition": "Two shells of one solid are identical.",
+      "domain": "geometry",
+      "level": "solid",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "autor3pair Solidr3pair402",
+        "val3dity 402",
+        "val3dity GE_SO_DUPLICATED_SHELLS"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "measured",
+      "href": "defects/ucd_GE_SO_DUPLICATED_SHELLS.json"
+    },
+    {
+      "id": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+      "title": "Inner shell outside the solid",
+      "definition": "An inner shell lies completely outside the outer shell.",
+      "domain": "geometry",
+      "level": "solid",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "autor3pair Solidr3pair403",
+        "val3dity 403",
+        "val3dity GE_SO_INNER_SHELL_OUTSIDE",
+        "val3dity GE_SO_INNER_SHELL_OUTSIDE_OUTER"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "measured",
+      "href": "defects/ucd_GE_SO_INNER_SHELL_OUTSIDE.json"
+    },
+    {
+      "id": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+      "title": "Solid interior disconnected",
+      "definition": "The inner shells cut the interior of the solid into separate pieces.",
+      "domain": "geometry",
+      "level": "solid",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "autor3pair Solidr3pair404",
+        "plateau L14",
+        "val3dity 404",
+        "val3dity GE_SO_INTERIOR_DISCONNECTED"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "measured",
+      "href": "defects/ucd_GE_SO_INTERIOR_DISCONNECTED.json"
+    },
+    {
+      "id": "ucd:GE_SO_INTERSECTION_SHELLS",
+      "title": "Shells of a solid intersect",
+      "definition": "The interiors of two shells of one solid intersect (outer with inner, or two inner shells); shells that share part of a face count too.",
+      "domain": "geometry",
+      "level": "solid",
+      "citygml_classes": [
+        "gml:Solid"
+      ],
+      "codes": [
+        "autor3pair Solidr3pair401",
+        "val3dity 401",
+        "val3dity 402",
+        "val3dity GE_SO_INTERSECTION_SHELLS",
+        "val3dity GE_SO_SHELLS_FACE_ADJACENT"
+      ],
+      "fixtures": 7,
+      "scenes": 7,
+      "repair_knowledge": "measured",
+      "href": "defects/ucd_GE_SO_INTERSECTION_SHELLS.json"
+    },
+    {
+      "id": "ucd:GE_SU_PARTIAL_EDGE",
+      "title": "Neighbours share only part of an edge",
+      "definition": "Neighbouring polygons share only part of an edge, or touch or cross along a line that is not a common edge.",
+      "domain": "geometry",
+      "level": "surface aggregate",
+      "citygml_classes": [
+        "gml:MultiSurface",
+        "gml:CompositeSurface",
+        "gml:Solid"
+      ],
+      "codes": [
+        "kit-gmltoolbox MULTISURFACE_IRREGULAR_LINE_TOUCH_INTERSECT"
+      ],
+      "fixtures": 2,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_SU_PARTIAL_EDGE.json"
+    },
+    {
+      "id": "ucd:GE_SU_POINT_TOUCH",
+      "title": "T-junction: vertex on a neighbour's edge or face",
+      "definition": "A vertex of one polygon lies on an edge or inside a face of a neighbouring polygon without being a vertex there (T-junction).",
+      "domain": "geometry",
+      "level": "surface aggregate",
+      "citygml_classes": [
+        "gml:MultiSurface",
+        "gml:CompositeSurface",
+        "gml:Solid"
+      ],
+      "codes": [
+        "citygmlhealer RE_B_BOUNDARY_ALIGNED",
+        "kit-gmltoolbox MULTISURFACE_IRREGULAR_POINT_TOUCH"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_SU_POINT_TOUCH.json"
+    },
+    {
+      "id": "ucd:GE_SU_POLYGONS_OVERLAP",
+      "title": "Overlapping polygons in a surface aggregate",
+      "definition": "Two polygons of one surface aggregate that does not bound a solid overlap in area. On the shell of a solid the same condition is GE_S_SELF_INTERSECTION.",
+      "domain": "geometry",
+      "level": "surface aggregate",
+      "citygml_classes": [
+        "gml:CompositeSurface",
+        "gml:MultiSurface"
+      ],
+      "codes": [
+        "citygmlhealer RE_B_DUPLICATE_SURFACES_REMOVED",
+        "kit-gmltoolbox CITYGML_BOUNDARY_SURFACE_OVERLAPP",
+        "kit-gmltoolbox MULTISURFACE_IRREGULAR_SURFACE_OVERLAP",
+        "kit-gmltoolbox SURFACE_OVERLAP_ERROR",
+        "plateau L18"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_SU_POLYGONS_OVERLAP.json"
+    },
+    {
+      "id": "ucd:GE_TR_NOT_TRIANGLE",
+      "title": "Triangle without exactly three corners",
+      "definition": "A triangle is not given by exactly four coordinates with the first equal to the last.",
+      "domain": "geometry",
+      "level": "triangle",
+      "citygml_classes": [
+        "gml:Triangle"
+      ],
+      "codes": [
+        "plateau L15"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_TR_NOT_TRIANGLE.json"
+    },
+    {
+      "id": "ucd:GE_TS_CLOSED",
+      "title": "Closed boundary of a triangulated surface",
+      "definition": "The boundary of a triangulated surface is closed (PLATEAU L16, as written).",
+      "domain": "geometry",
+      "level": "triangulated surface",
+      "citygml_classes": [
+        "gml:TriangulatedSurface"
+      ],
+      "codes": [
+        "plateau L16"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_GE_TS_CLOSED.json"
+    },
+    {
+      "id": "ucd:RI-gml:ID-DUPLICATE",
+      "title": "Duplicate gml:id",
+      "definition": "Two objects of one data product share one gml:id.",
+      "domain": "referential integrity",
+      "level": "feature",
+      "citygml_classes": [
+        "gml:AbstractGML"
+      ],
+      "codes": [
+        "plateau C01"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_RI-gml_ID-DUPLICATE.json"
+    },
+    {
+      "id": "ucd:RI-gml:ID-MISSING",
+      "title": "gml:id missing",
+      "definition": "An object that needs a gml:id has none.",
+      "domain": "referential integrity",
+      "level": "feature",
+      "citygml_classes": [
+        "gml:AbstractGML"
+      ],
+      "codes": [
+        "citydoctor SEM_F_MISSING_ID",
+        "citygmlhealer RE_ATTRIBUTE_GENERATED_GML_ID",
+        "citygmlhealer SE_ATTRIBUTE_MISSING_GML_ID"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_RI-gml_ID-MISSING.json"
+    },
+    {
+      "id": "ucd:RI-gml:SRS-MISSING",
+      "title": "Reference system missing",
+      "definition": "No coordinate reference system, or no dimension, is given or inherited.",
+      "domain": "referential integrity",
+      "level": "feature",
+      "citygml_classes": [
+        "gml:Envelope, srsName"
+      ],
+      "codes": [],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_RI-gml_SRS-MISSING.json"
+    },
+    {
+      "id": "ucd:RI-gml:SRS-NOT_ALLOWED",
+      "title": "Reference system not allowed",
+      "definition": "The stated coordinate reference system is not the one the product specification allows.",
+      "domain": "referential integrity",
+      "level": "feature",
+      "citygml_classes": [
+        "gml:Envelope, srsName"
+      ],
+      "codes": [
+        "plateau L05"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_RI-gml_SRS-NOT_ALLOWED.json"
+    },
+    {
+      "id": "ucd:RI-tran:RD-SURFACES_NOT_REFERENCED",
+      "title": "Road does not reference its surfaces",
+      "definition": "A road does not refer to all surfaces of its traffic areas.",
+      "domain": "referential integrity",
+      "level": "feature",
+      "citygml_classes": [
+        "tran:Road"
+      ],
+      "codes": [
+        "plateau L-tran-03"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_RI-tran_RD-SURFACES_NOT_REFERENCED.json"
+    },
+    {
+      "id": "ucd:RI-xlink:HREF-NO_TARGET",
+      "title": "Reference without target",
+      "definition": "A reference points to an object that does not exist.",
+      "domain": "referential integrity",
+      "level": "feature",
+      "citygml_classes": [
+        "xlink:href"
+      ],
+      "codes": [
+        "cjval parents_children_consistency",
+        "cjval wrong_vertex_index",
+        "plateau T03"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "worked_case",
+      "href": "defects/ucd_RI-xlink_HREF-NO_TARGET.json"
+    },
+    {
+      "id": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+      "title": "Reference to the wrong type",
+      "definition": "A reference points to an object of a type the association does not allow.",
+      "domain": "referential integrity",
+      "level": "feature",
+      "citygml_classes": [
+        "xlink:href"
+      ],
+      "codes": [
+        "citygml-2.0 CO-bldg:BU-012",
+        "citygml-2.0 CO-bldg:BU-013",
+        "citygml-2.0 CO-bldg:BU-014",
+        "citygml-2.0 CO-bldg:BU-015",
+        "citygml-2.0 CO-bldg:BU-016",
+        "citygml-2.0 CO-bldg:BU-017",
+        "citygml-2.0 CO-bldg:BU-018",
+        "citygml-2.0 CO-bldg:BU-019",
+        "citygml-2.0 CO-bldg:BU-020",
+        "citygml-2.0 CO-bldg:BU-021",
+        "citygml-2.0 CO-bldg:BU-022",
+        "citygml-2.0 CO-bldg:BU-023",
+        "citygml-2.0 CO-bldg:BU-024",
+        "citygml-2.0 CO-bldg:BU-025",
+        "citygml-2.0 CO-bldg:BU-026",
+        "citygml-2.0 CO-bldg:BU-027",
+        "citygml-2.0 CO-bldg:BU-028",
+        "citygml-2.0 CO-core:Core-005",
+        "citygml-2.0 CO-core:Core-006",
+        "citygml-2.0 CO-core:Core-009",
+        "plateau T03"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json"
+    },
+    {
+      "id": "ucd:SC-core:CM-NOT_WELL_FORMED",
+      "title": "Document not well-formed",
+      "definition": "The document is not well-formed XML.",
+      "domain": "schema",
+      "level": "feature",
+      "citygml_classes": [
+        "document"
+      ],
+      "codes": [
+        "plateau L01",
+        "val3dity 901",
+        "val3dity 905"
+      ],
+      "fixtures": 1,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SC-core_CM-NOT_WELL_FORMED.json"
+    },
+    {
+      "id": "ucd:SC-core:CM-SCHEMA_INVALID",
+      "title": "Document not schema-valid",
+      "definition": "The document is not valid against the schema of CityGML and of the ADEs it uses.",
+      "domain": "schema",
+      "level": "feature",
+      "citygml_classes": [
+        "document"
+      ],
+      "codes": [
+        "citydoctor R_SC_SCHEMA_VALIDATION",
+        "citydoctor SC_SCHEMA_NOT_VALID",
+        "citydoctor SC_SCHEMA_VALIDATION",
+        "citygmlhealer GE_XML_INVALID_POSLIST",
+        "plateau L02"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SC-core_CM-SCHEMA_INVALID.json"
+    },
+    {
+      "id": "ucd:SE-bldg:AB-BOUNDARY_SURFACES_NO_SOLID",
+      "title": "Boundary surfaces do not form a closed solid",
+      "definition": "The boundary surfaces of a building together do not form a closed solid.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:_BoundarySurface"
+      ],
+      "codes": [
+        "kit-gmltoolbox CITYGML_BOUNDARY_SURFACES_NO_SOLID"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-bldg_AB-BOUNDARY_SURFACES_NO_SOLID.json"
+    },
+    {
+      "id": "ucd:SE-bldg:AB-NO_GROUND_SURFACE",
+      "title": "No GroundSurface",
+      "definition": "A building or building part has boundary surfaces but none is a GroundSurface. A rule of tools and delivery profiles, not of CityGML 2.0.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:_AbstractBuilding",
+        "bldg:GroundSurface"
+      ],
+      "codes": [
+        "citygmlhealer SE_BP_MISSING_GROUND_SURFACE",
+        "kit-gmltoolbox CITYGML_MISSING_GROUND_SURFACE"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-bldg_AB-NO_GROUND_SURFACE.json"
+    },
+    {
+      "id": "ucd:SE-bldg:AB-NO_ROOF_SURFACE",
+      "title": "No RoofSurface",
+      "definition": "A building or building part has boundary surfaces but none is a RoofSurface. A rule of tools and delivery profiles, not of CityGML 2.0.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:_AbstractBuilding",
+        "bldg:RoofSurface"
+      ],
+      "codes": [
+        "citygmlhealer SE_BP_MISSING_ROOF_SURFACE",
+        "kit-gmltoolbox CITYGML_MISSING_ROOF_SURFACE"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "worked_case",
+      "href": "defects/ucd_SE-bldg_AB-NO_ROOF_SURFACE.json"
+    },
+    {
+      "id": "ucd:SE-bldg:AB-NO_WALL_SURFACE",
+      "title": "No WallSurface",
+      "definition": "A building or building part has boundary surfaces but none is a WallSurface. A rule of tools and delivery profiles, not of CityGML 2.0.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:_AbstractBuilding",
+        "bldg:WallSurface"
+      ],
+      "codes": [
+        "citygmlhealer SE_BP_TOO_FEW_WALL_SURFACES",
+        "kit-gmltoolbox CITYGML_MISSING_WALL_SURFACE"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-bldg_AB-NO_WALL_SURFACE.json"
+    },
+    {
+      "id": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+      "title": "Solid polygon without a boundary surface",
+      "definition": "A polygon of the solid of a building belongs to no boundary surface and to no opening.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "gml:Polygon",
+        "bldg:_BoundarySurface"
+      ],
+      "codes": [
+        "citydoctor R_SE_POLYGON_WITHOUT_SURFACE",
+        "citydoctor SE_POLYGON_WITHOUT_SURFACE",
+        "plateau L-bldg-06",
+        "plateau L-bldg-08"
+      ],
+      "fixtures": 4,
+      "scenes": 4,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json"
+    },
+    {
+      "id": "ucd:SE-bldg:BS-NORMAL_SIDE",
+      "title": "Boundary surface faces the wrong side",
+      "definition": "A boundary surface faces the wrong side: an outer surface into the building, or a room surface out of the room.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:_BoundarySurface"
+      ],
+      "codes": [
+        "plateau L-bldg-10"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-bldg_BS-NORMAL_SIDE.json"
+    },
+    {
+      "id": "ucd:SE-bldg:BS-WRONG_TYPE",
+      "title": "Boundary surface with the wrong type",
+      "definition": "A boundary surface carries the wrong type (a wall stored as roof and the like), judged against the real building.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:_BoundarySurface"
+      ],
+      "codes": [
+        "citydoctor SE_BS_NOT_CEILING",
+        "citydoctor SE_BS_NOT_FLOOR",
+        "citydoctor SE_BS_NOT_GROUND",
+        "citydoctor SE_BS_NOT_WALL",
+        "citygmlhealer RE_S_SURFACE_TYPE_RECLASSIFIED",
+        "plateau T-bldg-01"
+      ],
+      "fixtures": 4,
+      "scenes": 4,
+      "repair_knowledge": "worked_case",
+      "href": "defects/ucd_SE-bldg_BS-WRONG_TYPE.json"
+    },
+    {
+      "id": "ucd:SE-bldg:BU-DUPLICATE_BUILDING_ID",
+      "title": "Duplicate building number",
+      "definition": "Two buildings carry the same building number (an attribute, not the gml:id).",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:Building"
+      ],
+      "codes": [
+        "plateau C-bldg-01"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-bldg_BU-DUPLICATE_BUILDING_ID.json"
+    },
+    {
+      "id": "ucd:SE-bldg:CLS-FRAGMENTED",
+      "title": "Fragmented ClosureSurface",
+      "definition": "The polygons of one ClosureSurface form more than one connected patch.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "bldg:ClosureSurface"
+      ],
+      "codes": [
+        "citydoctor R_SE_BS_FRAGMENTED_CLOSURE",
+        "citydoctor SE_BS_FRAGMENTED_CLOSURE"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "none",
+      "href": "defects/ucd_SE-bldg_CLS-FRAGMENTED.json"
+    },
+    {
+      "id": "ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE",
+      "title": "Room polygon without a boundary surface",
+      "definition": "A polygon of the solid of a room belongs to no boundary surface of that room and to no opening.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "gml:Polygon",
+        "bldg:Room",
+        "bldg:_BoundarySurface"
+      ],
+      "codes": [
+        "plateau L-bldg-09",
+        "plateau L-bldg-11"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-bldg_RO-POLYGON_WITHOUT_SURFACE.json"
+    },
+    {
+      "id": "ucd:SE-core:CM-UNIT_MISMATCH",
+      "title": "Unit mismatch",
+      "definition": "The declared unit and the real unit differ; numbers are far too large or too small.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "gml:Envelope, uom"
+      ],
+      "codes": [],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CM-UNIT_MISMATCH.json"
+    },
+    {
+      "id": "ucd:SE-core:CM-UNKNOWN_FEATURE_TYPE",
+      "title": "Unknown feature type",
+      "definition": "The city model holds a feature type that the application schema does not define.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "core:CityModel"
+      ],
+      "codes": [
+        "plateau L03"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CM-UNKNOWN_FEATURE_TYPE.json"
+    },
+    {
+      "id": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+      "title": "Implausible attribute value",
+      "definition": "A value is formally allowed but not plausible: negative height, storey below 2 m, use shares not adding to 1.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "any attribute"
+      ],
+      "codes": [],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CO-ATTRIBUTE_IMPLAUSIBLE.json"
+    },
+    {
+      "id": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+      "title": "Required attribute missing",
+      "definition": "A required attribute or property is absent.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "any feature"
+      ],
+      "codes": [
+        "citydoctor SE_ATTRIBUTE_MISSING",
+        "citydoctor SE_MISSING_LOD2_SOLID",
+        "citydoctor SE_MISSING_MAIN_BUILDING",
+        "plateau C05",
+        "plateau C06",
+        "plateau C07",
+        "plateau C08",
+        "plateau L-bldg-04",
+        "plateau L-bldg-05",
+        "qualityade R_SEM_ATTRIBUTES_EXISTING",
+        "qualityade R_SE_ATTRIBUTES_EXISTING",
+        "qualityade SEM_ATTRIBUTE_MISSING",
+        "val3dity 609"
+      ],
+      "fixtures": 1,
+      "scenes": 1,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CO-ATTRIBUTE_MISSING.json"
+    },
+    {
+      "id": "ucd:SE-core:CO-ATTRIBUTE_NOT_ALLOWED",
+      "title": "Forbidden attribute present",
+      "definition": "An attribute is present although it is forbidden.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "any feature"
+      ],
+      "codes": [
+        "citydoctor SE_ATTRIBUTE_INVALID",
+        "qualityade R_SE_ATTRIBUTES_VALID",
+        "qualityade SE_ATTRIBUTE_INVALID"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CO-ATTRIBUTE_NOT_ALLOWED.json"
+    },
+    {
+      "id": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+      "title": "Wrong attribute value",
+      "definition": "An attribute value differs from the true value or the reference value.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "any feature"
+      ],
+      "codes": [
+        "citydoctor SE_ATTRIBUTE_WRONG_VALUE",
+        "plateau T01",
+        "plateau T02",
+        "qualityade R_SEM_ATTRIBUTES_CORRECT",
+        "qualityade R_SE_ATTRIBUTES_CORRECT",
+        "qualityade SEM_ATTRIBUTE_WRONG_VALUE"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CO-ATTRIBUTE_WRONG_VALUE.json"
+    },
+    {
+      "id": "ucd:SE-core:CO-COMMISSION",
+      "title": "Surplus object in the model",
+      "definition": "The model holds an object that does not exist in the real world or in the reference data.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "any feature"
+      ],
+      "codes": [
+        "plateau C-bldg-02",
+        "plateau C-bldg-03",
+        "plateau C-bldg-04",
+        "plateau C02",
+        "plateau C03",
+        "plateau-61 EXCESS_ERR"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CO-COMMISSION.json"
+    },
+    {
+      "id": "ucd:SE-core:CO-GEOMETRY_TYPE_NOT_ALLOWED",
+      "title": "Geometry type not allowed",
+      "definition": "An object uses a geometry type that its application schema does not allow for that LoD.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "any feature"
+      ],
+      "codes": [
+        "plateau L-frn-01",
+        "plateau L-frn-02",
+        "plateau T-bldg-02"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CO-GEOMETRY_TYPE_NOT_ALLOWED.json"
+    },
+    {
+      "id": "ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+      "title": "Object type not allowed in this LoD",
+      "definition": "An object type is used in a LoD in which it is not allowed.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "any feature"
+      ],
+      "codes": [
+        "citygml-2.0 CO-bldg:BU-004",
+        "citygml-2.0 CO-bldg:BU-005",
+        "citygml-2.0 CO-bldg:BU-006",
+        "citygml-2.0 CO-bldg:BU-008",
+        "citygml-2.0 CO-bldg:BU-009",
+        "citygml-2.0 CO-bldg:BU-010",
+        "plateau C04"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json"
+    },
+    {
+      "id": "ucd:SE-core:CO-OMISSION",
+      "title": "Object missing in the model",
+      "definition": "An object of the real world or of the reference data is missing in the model.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "any feature"
+      ],
+      "codes": [
+        "plateau C-bldg-02",
+        "plateau C-bldg-03",
+        "plateau C-bldg-04",
+        "plateau C02",
+        "plateau C03",
+        "plateau-61 MISSING_MODEL_ERR"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-core_CO-OMISSION.json"
+    },
+    {
+      "id": "ucd:SE-gml:CT-NOT_IN_CODELIST",
+      "title": "Value not in the code list",
+      "definition": "A value is not in the code list it refers to.",
+      "domain": "semantics",
+      "level": "feature",
+      "citygml_classes": [
+        "gml:CodeType attribute"
+      ],
+      "codes": [
+        "plateau L04"
+      ],
+      "fixtures": 0,
+      "scenes": 0,
+      "repair_knowledge": "proposals_only",
+      "href": "defects/ucd_SE-gml_CT-NOT_IN_CODELIST.json"
+    }
+  ]
+}

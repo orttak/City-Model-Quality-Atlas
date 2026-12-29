@@ -1,0 +1,430 @@
+{
+  "type": "source",
+  "id": "kit-gmltoolbox",
+  "title": "KIT GML-Toolbox",
+  "version": "commit 388fe0141d (2023-11-02)",
+  "url": "https://github.com/KIT-IAI/GMLToolbox-src",
+  "licence": {
+    "spdx": "Apache-2.0",
+    "commercial_use": "yes",
+    "material_in_atlas": "codes"
+  },
+  "codes": [
+    {
+      "code": "RING_NOT_ENOUGH_POINTS",
+      "text": "ring not enough points",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "message: fewer than 3 points"
+        }
+      ]
+    },
+    {
+      "code": "RING_DOUBLE_POINTS",
+      "text": "ring double points",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "neighbouring points closer than the minimum point distance (Geometrie.cpp 12387); a warning in the tool"
+        }
+      ]
+    },
+    {
+      "code": "RING_NOT_CLOSED",
+      "text": "ring not closed",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "RING_SELF_OVERLAP",
+      "text": "ring self overlap",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "RING_ZERO_AREA",
+      "text": "Polygon with (almost) zero area",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "the 2D area of the ring is exactly zero, no tolerance (Geometrie.cpp 4004)"
+        },
+        {
+          "target": "ucd:GE_P_NULL_AREA",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "KIT has no area threshold; a sliver with a small area passes"
+        }
+      ]
+    },
+    {
+      "code": "POLYGON_VOID_ERROR",
+      "text": "polygon void error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "one code for every faulty inner ring (Geometrie.cpp 9845 to 9912): a hole must lie inside the outer ring and may touch it in one point; two holes must be apart and may touch in one point"
+        },
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "a hole equal to the outer ring or to another hole"
+        },
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "rings that touch in more than one point"
+        },
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "broader"
+        },
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "broader"
+        }
+      ]
+    },
+    {
+      "code": "POLYGON_NON_PLANAR",
+      "text": "polygon non planar",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "tolerance is the user parameter planarityLimit"
+        }
+      ]
+    },
+    {
+      "code": "POLYGON_VOID_PLANARITY_ERROR",
+      "text": "polygon void planarity error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "only the plane of an inner ring against the plane of the outer ring (Geometrie.cpp 9817)"
+        }
+      ]
+    },
+    {
+      "code": "POLYGON__VOID_ORIENTATION_ERROR",
+      "text": "polygon  void orientation error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the plane of an inner ring is not turned against the plane of the outer ring (Geometrie.cpp 9811)"
+        }
+      ]
+    },
+    {
+      "code": "SOLID_EDGE_CHECK_FAILED_MISSING_COUNTERPART",
+      "text": "solid edge check failed missing counterpart",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "an edge is run once (Topologie.cpp 2283)"
+        }
+      ]
+    },
+    {
+      "code": "SOLID_EDGE_CHECK_FAILED_MULTIPLE_EDGE",
+      "text": "solid edge check failed multiple edge",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "an edge is run several times and unequally often in both directions: over-used and mis-oriented at once"
+        }
+      ]
+    },
+    {
+      "code": "SOLID_EDGE_CHECK_INFO_BACK_FORTH_EDGE",
+      "text": "solid edge check info back forth edge",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "an edge is run several times, equally often in both directions; KIT rates it as a warning"
+        }
+      ]
+    },
+    {
+      "code": "SOLID_EDGE_CHECK_FAILED_DOUBLE_EDGE",
+      "text": "solid edge check failed double edge",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "an edge is run twice in the same direction (Topologie.cpp 2295)"
+        }
+      ]
+    },
+    {
+      "code": "MULTISURFACE_IRREGULAR_SURFACE_OVERLAP",
+      "text": "multisurface irregular surface overlap",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SU_POLYGONS_OVERLAP",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "SURFACE_OVERLAP_ERROR",
+      "text": "surface overlap error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SU_POLYGONS_OVERLAP",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "only the constant and its message exist in the source; no place that raises it was found"
+        }
+      ]
+    },
+    {
+      "code": "CITYGML_BOUNDARY_SURFACE_OVERLAPP",
+      "text": "citygml boundary surface overlapp",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SU_POLYGONS_OVERLAP",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "boundary surfaces of a building; the constant exists, no message and no place that raises it were found"
+        }
+      ]
+    },
+    {
+      "code": "MULTISURFACE_IRREGULAR_POINT_TOUCH",
+      "text": "vertex on neighbour",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SU_POINT_TOUCH",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "MULTISURFACE_IRREGULAR_LINE_TOUCH_INTERSECT",
+      "text": "partial edge",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SU_PARTIAL_EDGE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "NO_GEOMETRY_SPECIFIED",
+      "text": "no geometry specified",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CITYGML_MISSING_GROUND_SURFACE",
+      "text": "citygml missing ground surface",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-NO_GROUND_SURFACE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "a warning in the tool"
+        }
+      ]
+    },
+    {
+      "code": "CITYGML_MISSING_ROOF_SURFACE",
+      "text": "citygml missing roof surface",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-NO_ROOF_SURFACE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "a warning in the tool"
+        }
+      ]
+    },
+    {
+      "code": "CITYGML_MISSING_WALL_SURFACE",
+      "text": "citygml missing wall surface",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-NO_WALL_SURFACE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "a warning in the tool"
+        }
+      ]
+    },
+    {
+      "code": "CITYGML_BOUNDARY_SURFACES_NO_SOLID",
+      "text": "Boundary surfaces together do not form a closed solid",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-BOUNDARY_SURFACES_NO_SOLID",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "a warning in the tool"
+        }
+      ]
+    },
+    {
+      "text": "missing typed reference or simultaneous inline and href",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "summary record of the KIT rules CR-Building-012 to -018, -023, -024, which implement CO-bldg:BU-012 and following"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "nonconforming implicit geometry or placement",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "CO-core:Core-008",
+          "target_type": "requirement",
+          "relation": "related",
+          "note": "summary record of the KIT rules CR-Core-008 and CR-Core-009, which implement these requirements"
+        },
+        {
+          "target": "CO-core:Core-009",
+          "target_type": "requirement",
+          "relation": "related",
+          "note": "same"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "POLYGON_WRONG_ORIENTATION",
+      "text": "polygon wrong orientation",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "note": "fires only for 2D geometry (dim == 2): the outer ring of a flat polygon does not run counter-clockwise. Planning data, not a 3D city model.",
+      "maps_to": []
+    },
+    {
+      "code": "SURFACE_TOTAL_COVERAGE_ERROR",
+      "text": "surface total coverage error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "note": "a rule of planning data (XPlanGML): the planning area must be covered without gaps",
+      "maps_to": []
+    },
+    {
+      "code": "SOLID_EULER_CHECK_FAILED",
+      "text": "solid euler check failed",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "note": "a test method (Euler formula), not a defect; the tool itself warns that it holds for convex bodies only, and no place that raises it was found",
+      "maps_to": []
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

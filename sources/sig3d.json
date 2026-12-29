@@ -1,0 +1,82 @@
+{
+  "type": "source",
+  "id": "sig3d",
+  "title": "SIG3D Modeling Guide",
+  "version": "part 1 v0.7.x, part 2 v2.0.1",
+  "licence": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "commercial_use": "no",
+    "material_in_atlas": "nothing; rules cited in own words (licence of part 2 not recorded)"
+  },
+  "codes": [
+    {
+      "text": "point or line-only contact of members",
+      "versions": "Modeling Guide part 1 v0.7.x, part 2 v2.0.1",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CS_DISCONNECTED_SOLIDS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity 503 asks that the union of the solids is one volume (CompositeSolid.cpp 167 to 187); solids that meet only in a line or a point do not give one. With an overlap tolerance above zero the solids are widened first."
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "nested or ungrounded part",
+      "versions": "Modeling Guide part 1 v0.7.x, part 2 v2.0.1",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BP-DISCONNECTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the guide bundles three rules for a building part: it touches the others, stands on the ground, is not divided further. Only the first is this entry; the other two have no entry."
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "shared surface reference across buildings",
+      "versions": "Modeling Guide part 1 v0.7.x, part 2 v2.0.1",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "guide rule: a shared surface may be linked only inside one building. No code, no test, no entry."
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "missing spatial reference or dimension",
+      "versions": "Modeling Guide part 1 v0.7.x, part 2 v2.0.1",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:RI-gml:SRS-MISSING",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ],
+      "code": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

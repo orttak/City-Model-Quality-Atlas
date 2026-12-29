@@ -1,0 +1,475 @@
+{
+  "type": "source",
+  "id": "ogc-qie",
+  "title": "OGC CityGML Quality Interoperability Experiment",
+  "version": "OGC 16-064r1 (2016)",
+  "url": "https://docs.ogc.org/per/16-064r1.html",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "codes as identifiers; definitions written anew",
+    "note": "Licence terms not recorded."
+  },
+  "codes": [
+    {
+      "code": "GE_R_TOO_FEW_POINTS",
+      "text": "too few points",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "text": "consecutive points same",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_NOT_CLOSED",
+      "text": "not closed",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_SELF_INTERSECTION",
+      "text": "self intersection",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_COLLAPSED_TO_LINE",
+      "text": "collapsed to line",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_INTERSECTION_RINGS",
+      "text": "intersection rings",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_DUPLICATED_RINGS",
+      "text": "duplicated rings",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+      "text": "non planar polygon distance plane",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+      "text": "non planar polygon normals deviation",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_INTERIOR_DISCONNECTED",
+      "text": "interior disconnected",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_HOLE_OUTSIDE",
+      "text": "hole outside",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_INNER_RINGS_NESTED",
+      "text": "inner rings nested",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_ORIENTATION_RINGS_SAME",
+      "text": "orientation rings same",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_TOO_FEW_POLYGONS",
+      "text": "too few polygons",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_TOO_FEW_POLYGONS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_NOT_CLOSED",
+      "text": "not closed",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_NON_MANIFOLD_VERTEX",
+      "text": "non manifold vertex",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_NON_MANIFOLD_EDGE",
+      "text": "non manifold edge",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "text": "multiple connected components",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_SELF_INTERSECTION",
+      "text": "self intersection",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "text": "polygon wrong orientation",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "text": "all polygons wrong orientation",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:RS-FN",
+      "text": "nz > 0",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:RS-FN",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:WS-FN",
+      "text": "nz near zero",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-FN",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:GS-FN",
+      "text": "nz < 0",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:GS-FN",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:OFS-FN",
+      "text": "nz > 0",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OFS-FN",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:OCS-FN",
+      "text": "nz < 0",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OCS-FN",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:AB-AMH",
+      "text": "measuredHeight matches geometry",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:AB-AMH",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:AB-ASA",
+      "text": "sum storeyHeightsAboveGround matches geometric height",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:AB-ASA",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:WS-PL",
+      "text": "connected faces with similar normals",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-PL",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:RS-PL",
+      "text": "connected faces with similar normals",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:RS-PL",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "code": "SE-bldg:GS-PL",
+      "text": "connected faces with similar normals",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "SE-bldg:GS-PL",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the OGC code itself"
+        }
+      ]
+    },
+    {
+      "text": "unresolved XLink target",
+      "versions": "OGC 16-064r1",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "ucd:RI-xlink:HREF-NO_TARGET",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ],
+      "code": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

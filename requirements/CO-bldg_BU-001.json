@@ -1,0 +1,38 @@
+{
+  "type": "requirement",
+  "id": "CO-bldg:BU-001",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.3.9 (1)",
+  "module": "building",
+  "citygml_classes": [
+    "bldg:Building",
+    "bldg:BuildingPart"
+  ],
+  "violated_when": "The split into Building and BuildingParts does not follow the building: a building of one part is a Building alone; a building of several structural segments has BuildingParts, and only its main part sits in the Building itself.",
+  "wording": "own words, not the text of the standard",
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-001",
+      "text": "segments",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-core:CO-COLLISION",
+  "id_status": "proposed",
+  "title": "City objects collide",
+  "definition": "The geometries of two different city objects of the same LoD intersect (land use and water bodies are not tested against).",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "feature"
+  },
+  "citygml_classes": [
+    "any two city objects"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:GE-bldg:BU-OVERLAP",
+      "difference": "Buildings only, or any two city objects. Whether one code should serve both is open.",
+      "basis": "definition"
+    }
+  ],
+  "open_question": "Known from the development branch of CityDoctor only, not from a release. ucd:GE-bldg:BU-OVERLAP is its case for two buildings; whether one code should serve both is open.",
+  "codes_in_sources": [
+    {
+      "source": "citydoctor",
+      "code": "ST_FEATURE_COLLISION",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "relation": "same",
+      "note": "polygon pairs of two city objects intersect; tolerance is the minimum vertex distance"
+    },
+    {
+      "source": "citydoctor",
+      "code": "TO_FEATURE_COLLISION",
+      "versions": "branch dev_advanced_db_management, earlier name",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_TO_FEATURE_COLLISION",
+      "versions": "CityDoctor requirement id (Requirement.java, dev only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-core_CO-COLLISION.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE-bldg_BU-OVERLAP.json",
+      "type": "application/json",
+      "title": "Buildings overlap"
+    }
+  ]
+}

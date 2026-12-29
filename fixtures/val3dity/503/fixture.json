@@ -1,0 +1,68 @@
+{
+  "type": "fixture",
+  "id": "V3D/503",
+  "role": "defect",
+  "description": "Three cubes; one is not connected.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE_CS_DISCONNECTED_SOLIDS",
+      "variant": "detached-solid",
+      "link": "label",
+      "note": "label in the upstream test suite"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_specific/503.json",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_specific/503.json",
+    "sha256": "18448a556413167124494e080cce6072b5132c0ca4cc506fca8730db3c5dc7bc"
+  },
+  "availability": "included",
+  "expected": "val3dity test suite: 503",
+  "files": [
+    {
+      "path": "503.json",
+      "role": "geometry",
+      "sha256": "18448a556413167124494e080cce6072b5132c0ca4cc506fca8730db3c5dc7bc",
+      "bytes": 819
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE_CS_DISCONNECTED_SOLIDS.json",
+      "type": "application/json",
+      "title": "Disconnected solid in a composite"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

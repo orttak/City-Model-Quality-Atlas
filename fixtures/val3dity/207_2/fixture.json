@@ -1,0 +1,101 @@
+{
+  "type": "fixture",
+  "id": "V3D/207_2",
+  "role": "unlabelled",
+  "description": "Cube with doubly nested rings, holes written with hole points. No result stated upstream.",
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/207_2.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/207_2.poly",
+    "sha256": "938c22384ec88bf46c9f0f80046d81ac9731f5019807b68c2939ef787606c13b"
+  },
+  "availability": "included",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "208x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_ORIENTATION_RINGS_SAMEx1 SE_POLYGON_WITHOUT_SURFACEx8",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "files": [
+    {
+      "path": "207_2.poly",
+      "role": "geometry",
+      "sha256": "938c22384ec88bf46c9f0f80046d81ac9731f5019807b68c2939ef787606c13b",
+      "bytes": 480
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "b80dc09cd7c8e13291152f1f35edcb55e911124270636d236987766d398ee119",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        8,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "208 ORIENTATION_RINGS_SAME": 1,
+        "305 MULTIPLE_CONNECTED_COMPONENTS": 1,
+        "302 SHELL_NOT_CLOSED": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "demonstrates": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

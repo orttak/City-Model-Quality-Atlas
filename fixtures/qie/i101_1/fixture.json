@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i101_1",
+  "role": "defect",
+  "description": "Cube whose top face has two points.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_TOO_FEW_POINTS",
+      "variant": "two-point-ring",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i101_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i101_1.gml",
+    "sha256": "1816829e6d0bbf6a647896f6e846819181cdd1f4d5467e85133f314f4d932bbf"
+  },
+  "availability": "reference_only",
+  "expected": "101 R_TOO_FEW_POINTS",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "101x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_R_TOO_FEW_POINTSx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_TOO_FEW_POINTS.json",
+      "type": "application/json",
+      "title": "Ring with too few points"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:RI-tran:RD-SURFACES_NOT_REFERENCED",
+  "id_status": "proposed",
+  "title": "Road does not reference its surfaces",
+  "definition": "A road does not refer to all surfaces of its traffic areas.",
+  "category": {
+    "domain": "referential integrity",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_ThematicClassificationCorrectness (as PLATEAU)"
+  },
+  "citygml_classes": [
+    "tran:Road"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L-tran-03",
+      "text": "road surface reference",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_RI-tran_RD-SURFACES_NOT_REFERENCED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

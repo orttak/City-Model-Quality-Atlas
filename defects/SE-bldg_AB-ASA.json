@@ -1,0 +1,56 @@
+{
+  "type": "defect",
+  "id": "SE-bldg:AB-ASA",
+  "id_status": "ogc",
+  "title": "Storey heights do not match the geometry",
+  "definition": "The storey heights above ground do not add up to the height of the geometry.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_QuantitativeAttributeAccuracy"
+  },
+  "citygml_classes": [
+    "bldg:_AbstractBuilding"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "storyHeightsEqualGeometry",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "empty function"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "SE-bldg:AB-ASA",
+      "text": "sum storeyHeightsAboveGround matches geometric height",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/SE-bldg_AB-ASA.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

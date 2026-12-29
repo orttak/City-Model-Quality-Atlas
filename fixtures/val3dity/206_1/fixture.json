@@ -1,0 +1,118 @@
+{
+  "type": "fixture",
+  "id": "V3D/206_1",
+  "role": "defect",
+  "description": "Unit cube; the hole lies outside and touches the top face.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_HOLE_OUTSIDE",
+      "variant": "outside-touching",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/206_1.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/206_1.poly",
+    "sha256": "0fd7ba16a7c873df098df924586b227b252f67bd300b9a8bb1c67a71e7349af8"
+  },
+  "availability": "included",
+  "expected": "206 P_HOLE_OUTSIDE",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "206x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1 SE_POLYGON_WITHOUT_SURFACEx6",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "location": {
+    "faces": [
+      4
+    ],
+    "basis": "report of val3dity 2.7.0"
+  },
+  "files": [
+    {
+      "path": "206_1.poly",
+      "role": "geometry",
+      "sha256": "0fd7ba16a7c873df098df924586b227b252f67bd300b9a8bb1c67a71e7349af8",
+      "bytes": 331
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "a142ac3ba54c3fa578909707dc49e297187fd9c7a02266b6a26b19803576d8bf",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        6,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.8,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "206 INNER_RING_OUTSIDE": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_HOLE_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Hole outside its polygon"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

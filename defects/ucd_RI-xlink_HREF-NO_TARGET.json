@@ -1,0 +1,86 @@
+{
+  "type": "defect",
+  "id": "ucd:RI-xlink:HREF-NO_TARGET",
+  "id_status": "proposed",
+  "title": "Reference without target",
+  "definition": "A reference points to an object that does not exist.",
+  "category": {
+    "domain": "referential integrity",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "xlink:href"
+  ],
+  "decidable_from": "source",
+  "distinguish_from": [
+    {
+      "defect": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+      "difference": "The target does not exist, or it exists and has a type that is not allowed.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "cjval",
+      "code": "wrong_vertex_index",
+      "versions": "0.10.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "CityJSON: a vertex index without a vertex"
+    },
+    {
+      "source": "cjval",
+      "code": "parents_children_consistency",
+      "versions": "0.10.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "CityJSON: a parent or child id without an object"
+    },
+    {
+      "source": "ogc-qie",
+      "code": null,
+      "text": "unresolved XLink target",
+      "versions": "OGC 16-064r1",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "plateau",
+      "code": "T03",
+      "text": "reference type",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "T03 tests the type of the target, not its existence;"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_RI-xlink_HREF-NO_TARGET.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
+      "type": "application/json",
+      "title": "Reference to the wrong type"
+    }
+  ]
+}

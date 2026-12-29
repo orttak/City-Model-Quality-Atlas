@@ -1,0 +1,160 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-bldg:BP-OVERLAP",
+  "id_status": "proposed",
+  "title": "Building parts overlap",
+  "definition": "The solids of two parts of one building overlap in their interior.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "bldg:BuildingPart"
+  ],
+  "decidable_from": "observation",
+  "variants": [
+    {
+      "id": "large-overlap",
+      "title": "Large overlap",
+      "description": "Two parts share a large volume."
+    },
+    {
+      "id": "small-overlap",
+      "title": "Overlap below a tolerance",
+      "description": "Real parts overlap by less than 1 cm."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:GE_CS_INTERSECTION_SOLIDS",
+      "difference": "Members of one composite solid, or building parts with their own solids.",
+      "basis": "definition"
+    },
+    {
+      "defect": "ucd:GE-bldg:BU-OVERLAP",
+      "difference": "Two buildings, or two parts of one building.",
+      "basis": "definition"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "Parts overlapping by less than 1 cm are valid with overlap_tol 0.01",
+      "basis": "upstream",
+      "evidence": "AUTOr3pair data/README.md (OverlapTol)"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "aigid",
+      "code": null,
+      "text": "roof exit interpenetrates volume",
+      "versions": "article with three examples, as cited in D10",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "a case: a roof exit runs into the building body. The baseline pointed to val3dity 501."
+    },
+    {
+      "source": "autor3pair",
+      "code": "BuildingPartr3pair601",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "repair routine named after the val3dity code"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_SO_BUILDINGPARTS_OVERLAP",
+      "versions": "0.4.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "a sampled point test on its own healed output, not a volume intersection"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_B_EMBEDDED_APPENDAGE_MERGED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event; target as its comment in QualityResult.cs states"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_B_EMBEDDED_APPENDAGE_REMOVED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event; target as its comment in QualityResult.cs states"
+    },
+    {
+      "source": "val3dity",
+      "code": "601",
+      "text": "Parts of one building overlap",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/11_parts_overlap",
+      "link": "label",
+      "variant": "large-overlap",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/11_parts_overlap/fixture.json"
+    },
+    {
+      "fixture": "V3D/601",
+      "link": "label",
+      "variant": "large-overlap",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/val3dity/601/fixture.json"
+    },
+    {
+      "fixture": "V3D/601_1",
+      "link": "label",
+      "variant": "small-overlap",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/val3dity/601_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_CS_INTERSECTION_SOLIDS.json",
+      "type": "application/json",
+      "title": "Solids of a composite overlap"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE-bldg_BU-OVERLAP.json",
+      "type": "application/json",
+      "title": "Buildings overlap"
+    }
+  ]
+}

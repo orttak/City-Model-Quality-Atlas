@@ -1,0 +1,98 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+  "id_status": "proposed",
+  "title": "Solid interior disconnected",
+  "definition": "The inner shells cut the interior of the solid into separate pieces.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "solid",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "variants": [
+    {
+      "id": "blocker",
+      "title": "Cavity divides the volume",
+      "description": "The cavity cuts the interior into two parts."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "autor3pair",
+      "code": "Solidr3pair404",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "repair routine named after the val3dity code"
+    },
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "Solid with internal cavity, compatibility risk",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "a valid construct (solid with a cavity) named as a risk for software, not a defect"
+    },
+    {
+      "source": "plateau",
+      "code": "L14",
+      "text": "solid boundary integrity",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "L14 condition 4 (the boundary must not divide the solid) fits no single code: split interior, non-manifold edge and several components are all possible readings"
+    },
+    {
+      "source": "val3dity",
+      "code": "404",
+      "text": "disconnected solid interior",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "val3dity",
+      "code": "GE_SO_INTERIOR_DISCONNECTED",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same",
+      "note": "val3dity itself printed this OGC-style name; the proposed code repeats it"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "V3D/404",
+      "link": "label",
+      "variant": "blocker",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/404/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_SO_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

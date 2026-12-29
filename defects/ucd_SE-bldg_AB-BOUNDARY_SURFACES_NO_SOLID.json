@@ -1,0 +1,61 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:AB-BOUNDARY_SURFACES_NO_SOLID",
+  "id_status": "proposed",
+  "title": "Boundary surfaces do not form a closed solid",
+  "definition": "The boundary surfaces of a building together do not form a closed solid.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "bldg:_BoundarySurface"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "difference": "The shell of a gml:Solid is open, or the thematic boundary surfaces together do not close.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "kit-gmltoolbox",
+      "code": "CITYGML_BOUNDARY_SURFACES_NO_SOLID",
+      "text": "Boundary surfaces together do not form a closed solid",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same",
+      "note": "a warning in the tool"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_AB-BOUNDARY_SURFACES_NO_SOLID.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    }
+  ]
+}

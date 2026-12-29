@@ -1,0 +1,111 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+  "id_status": "proposed",
+  "title": "Wrong attribute value",
+  "definition": "An attribute value differs from the true value or the reference value.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_CompletenessOmission / DQ_NonQuantitativeAttributeCorrectness"
+  },
+  "citygml_classes": [
+    "any feature"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+      "difference": "Known to differ from a reference, or only unlikely without a reference.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citydoctor",
+      "code": "SE_ATTRIBUTE_WRONG_VALUE",
+      "text": "wrong value",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "attribute mistranslation",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "narrower",
+      "note": "a cause (conversion), not another defect"
+    },
+    {
+      "source": "plateau",
+      "code": "T01",
+      "text": "text attributes",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "non-quantitative attributes, against reference data"
+    },
+    {
+      "source": "plateau",
+      "code": "T02",
+      "text": "numeric attributes",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "quantitative attributes, against reference data"
+    },
+    {
+      "source": "qualityade",
+      "code": "SEM_ATTRIBUTE_WRONG_VALUE",
+      "versions": "QualityADE 0.1 only",
+      "kind": "code",
+      "relation": "same",
+      "note": "older spelling; SE_ATTRIBUTE_WRONG_VALUE from 0.1.1"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_SE_ATTRIBUTES_CORRECT",
+      "versions": "QualityADE requirement id, 0.1.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_SEM_ATTRIBUTES_CORRECT",
+      "versions": "QualityADE requirement id, 0.1 only (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CO-ATTRIBUTE_WRONG_VALUE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_IMPLAUSIBLE.json",
+      "type": "application/json",
+      "title": "Implausible attribute value"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_SU_POINT_TOUCH",
+  "id_status": "proposed",
+  "title": "T-junction: vertex on a neighbour's edge or face",
+  "definition": "A vertex of one polygon lies on an edge or inside a face of a neighbouring polygon without being a vertex there (T-junction).",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "surface aggregate",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:MultiSurface",
+    "gml:CompositeSurface",
+    "gml:Solid"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "difference": "At a T-junction no surface is missing; only one neighbour lacks the vertex. CityDoctor reports it as an open shell.",
+      "basis": "measured",
+      "evidence": "QIE/i304_1; QIE/v012"
+    },
+    {
+      "defect": "ucd:GE_SU_PARTIAL_EDGE",
+      "difference": "A vertex on a neighbour's edge or face, or an edge shared only in part.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygmlhealer",
+      "code": "RE_B_BOUNDARY_ALIGNED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event: collinear vertices are inserted on a boundary so that it matches its neighbour"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "MULTISURFACE_IRREGULAR_POINT_TOUCH",
+      "text": "vertex on neighbour",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_SU_POINT_TOUCH.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_SU_PARTIAL_EDGE.json",
+      "type": "application/json",
+      "title": "Neighbours share only part of an edge"
+    }
+  ]
+}

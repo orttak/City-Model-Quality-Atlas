@@ -1,0 +1,87 @@
+{
+  "type": "defect",
+  "id": "SE-bldg:OCS-FN",
+  "id_status": "ogc",
+  "title": "OuterCeilingSurface does not face down",
+  "definition": "An OuterCeilingSurface does not face down.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ThematicClassificationCorrectness"
+  },
+  "citygml_classes": [
+    "bldg:OuterCeilingSurface"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "outerCeilingSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "not tested"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_NOT_CEILING",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "also for interior CeilingSurface; not tested here"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SEM_BS_NOT_CEILING",
+      "versions": "history, older spelling of SE_BS_NOT_CEILING",
+      "kind": "check",
+      "relation": "same_conditional"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_SE_BS_IS_CEILING",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "SE-bldg:OCS-FN",
+      "text": "nz < 0",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "T-bldg-01",
+      "text": "boundary classification",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/SE-bldg_OCS-FN.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

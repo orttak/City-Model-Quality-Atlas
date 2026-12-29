@@ -1,0 +1,166 @@
+{
+  "type": "defect",
+  "id": "GE_P_ORIENTATION_RINGS_SAME",
+  "id_status": "ogc",
+  "title": "Inner and outer ring with the same orientation",
+  "definition": "An inner ring has the same orientation as the outer ring.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "polygon",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon"
+  ],
+  "variants": [
+    {
+      "id": "hole-same-winding",
+      "title": "Hole wound like the outline",
+      "description": "The hole has the point order of the outer ring."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "difference": "Hole against outline inside one polygon, or one polygon against its neighbours.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isCcwise",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no difference: fires on all 13 valid files"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Polyr3pair208",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_ORIENTATION_RINGS_SAME",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citydoctor",
+      "code": "P_SAME_ORIENTATION",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "POLYGON__VOID_ORIENTATION_ERROR",
+      "text": "polygon  void orientation error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same",
+      "note": "the plane of an inner ring is not turned against the plane of the outer ring (Geometrie.cpp 9811)"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_P_ORIENTATION_RINGS_SAME",
+      "text": "orientation rings same",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L10",
+      "text": "ring winding",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L10 also fixes the absolute direction: outer ring counter-clockwise, inner ring clockwise"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_P_ORIENTATION_RINGS_SAME",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "208",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0006-T0001",
+      "link": "label",
+      "variant": "hole-same-winding",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0006-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/i208_1",
+      "link": "label",
+      "variant": "hole-same-winding",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i208_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/208",
+      "link": "label",
+      "variant": "hole-same-winding",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/208/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_P_ORIENTATION_RINGS_SAME.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_POLYGON_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "Single polygon with wrong orientation"
+    }
+  ]
+}

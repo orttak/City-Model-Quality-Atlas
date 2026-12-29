@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i204_1",
+  "role": "defect",
+  "description": "Cube with an almost vertical 1 mm fold in the top face.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+      "variant": "small-fold",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i204_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i204_1.gml",
+    "sha256": "e4c0b004c53b7eab56f68a746fd426c0710e5918efc3275db017c0a8dc7031de"
+  },
+  "availability": "reference_only",
+  "expected": "204 P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "204x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "valid",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION.json",
+      "type": "application/json",
+      "title": "Polygon folded (deviating normals)"
+    }
+  ]
+}

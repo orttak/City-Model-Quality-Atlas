@@ -1,0 +1,49 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_TS_CLOSED",
+  "id_status": "proposed",
+  "title": "Closed boundary of a triangulated surface",
+  "definition": "The boundary of a triangulated surface is closed (PLATEAU L16, as written).",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "triangulated surface",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:TriangulatedSurface"
+  ],
+  "open_question": "The source sentence says the error is a closed boundary. The baseline read it only as TIN rule broken. Nobody checked what the PLATEAU checker tests.",
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L16",
+      "text": "triangulation boundary",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same",
+      "note": "source sentence may be inverted, see the catalogue entry; source sentence may be inverted"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_TS_CLOSED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

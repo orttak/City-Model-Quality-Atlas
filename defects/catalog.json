@@ -1,0 +1,572 @@
+{
+  "type": "Catalog",
+  "id": "defects",
+  "title": "Defects",
+  "description": "Defect concepts: what can be wrong, independent of any tool.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_DUPLICATED_RINGS.json",
+      "type": "application/json",
+      "title": "Duplicated rings in a polygon"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_HOLE_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Hole outside its polygon"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_INNER_RINGS_NESTED.json",
+      "type": "application/json",
+      "title": "Nested inner rings"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Polygon interior disconnected"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_INTERSECTION_RINGS.json",
+      "type": "application/json",
+      "title": "Rings of a polygon intersect"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE.json",
+      "type": "application/json",
+      "title": "Polygon not planar (distance to plane)"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION.json",
+      "type": "application/json",
+      "title": "Polygon folded (deviating normals)"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_P_ORIENTATION_RINGS_SAME.json",
+      "type": "application/json",
+      "title": "Inner and outer ring with the same orientation"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_COLLAPSED_TO_LINE.json",
+      "type": "application/json",
+      "title": "Ring collapsed to a line"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_CONSECUTIVE_POINTS_SAME.json",
+      "type": "application/json",
+      "title": "Repeated neighbouring point in a ring"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Ring not closed"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_R_TOO_FEW_POINTS.json",
+      "type": "application/json",
+      "title": "Ring with too few points"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "All polygons facing inward"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_MULTIPLE_CONNECTED_COMPONENTS.json",
+      "type": "application/json",
+      "title": "Shell in several pieces"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "Non-manifold edge"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_NON_MANIFOLD_VERTEX.json",
+      "type": "application/json",
+      "title": "Non-manifold vertex"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_POLYGON_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "Single polygon with wrong orientation"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Shell intersects itself"
+    },
+    {
+      "rel": "item",
+      "href": "./GE_S_TOO_FEW_POLYGONS.json",
+      "type": "application/json",
+      "title": "Shell with too few polygons"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_AB-AMH.json",
+      "type": "application/json",
+      "title": "measuredHeight differs from the geometry"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_AB-ASA.json",
+      "type": "application/json",
+      "title": "Storey heights do not match the geometry"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_GS-FN.json",
+      "type": "application/json",
+      "title": "GroundSurface does not face down"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_GS-PL.json",
+      "type": "application/json",
+      "title": "GroundSurface mixes directions"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_OCS-FN.json",
+      "type": "application/json",
+      "title": "OuterCeilingSurface does not face down"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_OFS-FN.json",
+      "type": "application/json",
+      "title": "OuterFloorSurface does not face up"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_RS-FN.json",
+      "type": "application/json",
+      "title": "RoofSurface does not face up"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_RS-PL.json",
+      "type": "application/json",
+      "title": "RoofSurface mixes directions"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_WS-FN.json",
+      "type": "application/json",
+      "title": "WallSurface is not vertical"
+    },
+    {
+      "rel": "item",
+      "href": "./SE-bldg_WS-PL.json",
+      "type": "application/json",
+      "title": "WallSurface mixes directions"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_BP-DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Building part not connected"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "Building parts overlap"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_BU-OVERLAP.json",
+      "type": "application/json",
+      "title": "Buildings overlap"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_BU-TERRAIN_MISMATCH.json",
+      "type": "application/json",
+      "title": "Building floats above or sinks into the terrain"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_OP-NO_SHARED_BOUNDARY.json",
+      "type": "application/json",
+      "title": "Opening without shared boundary"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_OP-OUTSIDE_SURFACE.json",
+      "type": "application/json",
+      "title": "Opening outside its surface"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-bldg_RO-OUTSIDE_BUILDING.json",
+      "type": "application/json",
+      "title": "Interior object outside the building"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-core_CO-COLLISION.json",
+      "type": "application/json",
+      "title": "City objects collide"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-core_CO-DISLOCATED.json",
+      "type": "application/json",
+      "title": "Object shifted from its true place"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-core_CO-UTILITY_CONNECTION_MISALIGNED.json",
+      "type": "application/json",
+      "title": "Utility connection misaligned"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-core_CO-UTILITY_FLOATING.json",
+      "type": "application/json",
+      "title": "Utility line without connection"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-tran_TA-NOT_CONTINUOUS.json",
+      "type": "application/json",
+      "title": "Road surfaces not continuous"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE-tran_TA-OVERLAP.json",
+      "type": "application/json",
+      "title": "Traffic areas overlap"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_CC_NOT_CONNECTED.json",
+      "type": "application/json",
+      "title": "Composite curve not connected"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_CS_DISCONNECTED_SOLIDS.json",
+      "type": "application/json",
+      "title": "Disconnected solid in a composite"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_CS_DUPLICATED_SOLIDS.json",
+      "type": "application/json",
+      "title": "Duplicated solids in a composite"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_CS_INTERSECTION_SOLIDS.json",
+      "type": "application/json",
+      "title": "Solids of a composite overlap"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_G_EMPTY.json",
+      "type": "application/json",
+      "title": "Empty geometry"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_G_OUTSIDE_ENVELOPE.json",
+      "type": "application/json",
+      "title": "Coordinate outside the envelope"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_G_VERTEX_NOT_USED.json",
+      "type": "application/json",
+      "title": "Unused vertex"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_LS_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Line intersects itself"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_P_NULL_AREA.json",
+      "type": "application/json",
+      "title": "Tiny or sliver polygon"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SO_DUPLICATED_SHELLS.json",
+      "type": "application/json",
+      "title": "Duplicated shells in a solid"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SO_INNER_SHELL_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Inner shell outside the solid"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SO_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Solid interior disconnected"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SO_INTERSECTION_SHELLS.json",
+      "type": "application/json",
+      "title": "Shells of a solid intersect"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SU_PARTIAL_EDGE.json",
+      "type": "application/json",
+      "title": "Neighbours share only part of an edge"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SU_POINT_TOUCH.json",
+      "type": "application/json",
+      "title": "T-junction: vertex on a neighbour's edge or face"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_SU_POLYGONS_OVERLAP.json",
+      "type": "application/json",
+      "title": "Overlapping polygons in a surface aggregate"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_TR_NOT_TRIANGLE.json",
+      "type": "application/json",
+      "title": "Triangle without exactly three corners"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_GE_TS_CLOSED.json",
+      "type": "application/json",
+      "title": "Closed boundary of a triangulated surface"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-gml_ID-DUPLICATE.json",
+      "type": "application/json",
+      "title": "Duplicate gml:id"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-gml_ID-MISSING.json",
+      "type": "application/json",
+      "title": "gml:id missing"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-gml_SRS-MISSING.json",
+      "type": "application/json",
+      "title": "Reference system missing"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-gml_SRS-NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "Reference system not allowed"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-tran_RD-SURFACES_NOT_REFERENCED.json",
+      "type": "application/json",
+      "title": "Road does not reference its surfaces"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-xlink_HREF-NO_TARGET.json",
+      "type": "application/json",
+      "title": "Reference without target"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
+      "type": "application/json",
+      "title": "Reference to the wrong type"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SC-core_CM-NOT_WELL_FORMED.json",
+      "type": "application/json",
+      "title": "Document not well-formed"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SC-core_CM-SCHEMA_INVALID.json",
+      "type": "application/json",
+      "title": "Document not schema-valid"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-BOUNDARY_SURFACES_NO_SOLID.json",
+      "type": "application/json",
+      "title": "Boundary surfaces do not form a closed solid"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-NO_GROUND_SURFACE.json",
+      "type": "application/json",
+      "title": "No GroundSurface"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-NO_ROOF_SURFACE.json",
+      "type": "application/json",
+      "title": "No RoofSurface"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-NO_WALL_SURFACE.json",
+      "type": "application/json",
+      "title": "No WallSurface"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Solid polygon without a boundary surface"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_BS-NORMAL_SIDE.json",
+      "type": "application/json",
+      "title": "Boundary surface faces the wrong side"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_BU-DUPLICATE_BUILDING_ID.json",
+      "type": "application/json",
+      "title": "Duplicate building number"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_CLS-FRAGMENTED.json",
+      "type": "application/json",
+      "title": "Fragmented ClosureSurface"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-bldg_RO-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Room polygon without a boundary surface"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CM-UNIT_MISMATCH.json",
+      "type": "application/json",
+      "title": "Unit mismatch"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CM-UNKNOWN_FEATURE_TYPE.json",
+      "type": "application/json",
+      "title": "Unknown feature type"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_IMPLAUSIBLE.json",
+      "type": "application/json",
+      "title": "Implausible attribute value"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_MISSING.json",
+      "type": "application/json",
+      "title": "Required attribute missing"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "Forbidden attribute present"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_WRONG_VALUE.json",
+      "type": "application/json",
+      "title": "Wrong attribute value"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-COMMISSION.json",
+      "type": "application/json",
+      "title": "Surplus object in the model"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-GEOMETRY_TYPE_NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "Geometry type not allowed"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
+      "type": "application/json",
+      "title": "Object type not allowed in this LoD"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-core_CO-OMISSION.json",
+      "type": "application/json",
+      "title": "Object missing in the model"
+    },
+    {
+      "rel": "item",
+      "href": "./ucd_SE-gml_CT-NOT_IN_CODELIST.json",
+      "type": "application/json",
+      "title": "Value not in the code list"
+    }
+  ]
+}

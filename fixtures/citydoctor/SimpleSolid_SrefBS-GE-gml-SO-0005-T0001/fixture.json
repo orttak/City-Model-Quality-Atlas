@@ -1,0 +1,142 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001",
+  "role": "defect",
+  "description": "Two gabled houses in one solid.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "variant": "separate-volumes",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001.gml",
+    "sha256": "fcf549d56d6f7fb26d005227cf49d3882f93145746286ee589be753d8b5cf62f"
+  },
+  "availability": "included",
+  "expected": "305 S_MULTIPLE_CONNECTED_COMPONENTS",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "305x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_MULTIPLE_CONNECTED_COMPONENTSx1 SE_BS_UNFRAGMENTEDx2",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS-GE-gml-SO-0005-T0001.gml",
+      "role": "geometry",
+      "sha256": "fcf549d56d6f7fb26d005227cf49d3882f93145746286ee589be753d8b5cf62f",
+      "bytes": 12279
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "6b7c52451285014260a792e622c369db9bef7826cdd52250a1df78f0f90e81ce",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        14,
+        14
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          7.0,
+          5.0,
+          4.5
+        ],
+        [
+          7.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "operations": {
+        "Semantic repairs Validate and set all semantics": 1,
+        "305 MULTIPLE_CONNECTED_COMPONENTS": 1
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "path": "repaired/citygmlhealer-0.4.1.gml",
+      "sha256": "d184ddd290407bfa30f482deb09d5c6859ec6468c21c8e38b1a9b80c67a47589",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        14,
+        14
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          7.0,
+          5.0,
+          4.5
+        ],
+        [
+          7.0,
+          5.0,
+          4.5
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "The correct result is two houses of 56.25 m3 each. The repairs were compared by total volume only."
+  ],
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_MULTIPLE_CONNECTED_COMPONENTS.json",
+      "type": "application/json",
+      "title": "Shell in several pieces"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

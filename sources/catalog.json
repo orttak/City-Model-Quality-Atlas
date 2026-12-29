@@ -1,0 +1,140 @@
+{
+  "type": "Catalog",
+  "id": "sources",
+  "title": "Sources",
+  "description": "Tools, standards and papers, each with its own codes and their mapping to defects or requirements.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "item",
+      "href": "./3dcmquality.json",
+      "type": "application/json",
+      "title": "3DCMQuality (Akin et al. 2026)"
+    },
+    {
+      "rel": "item",
+      "href": "./aigid.json",
+      "type": "application/json",
+      "title": "AIGID article with three examples"
+    },
+    {
+      "rel": "item",
+      "href": "./atlas-research.json",
+      "type": "application/json",
+      "title": "Own observations of the research D01 to D16"
+    },
+    {
+      "rel": "item",
+      "href": "./autor3pair.json",
+      "type": "application/json",
+      "title": "AUTOr3pair"
+    },
+    {
+      "rel": "item",
+      "href": "./bonn-axioms.json",
+      "type": "application/json",
+      "title": "Groeger and Pluemer, consistency axioms"
+    },
+    {
+      "rel": "item",
+      "href": "./city-energy-analyst.json",
+      "type": "application/json",
+      "title": "City Energy Analyst"
+    },
+    {
+      "rel": "item",
+      "href": "./citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "item",
+      "href": "./citygml-2.0.json",
+      "type": "application/json",
+      "title": "OGC CityGML 2.0 Encoding Standard"
+    },
+    {
+      "rel": "item",
+      "href": "./citygmlhealer.json",
+      "type": "application/json",
+      "title": "CityGmlHealer"
+    },
+    {
+      "rel": "item",
+      "href": "./cjval.json",
+      "type": "application/json",
+      "title": "cjval"
+    },
+    {
+      "rel": "item",
+      "href": "./htw-hft-papers.json",
+      "type": "application/json",
+      "title": "Alam et al. 2013; Wagner et al. 2015"
+    },
+    {
+      "rel": "item",
+      "href": "./kit-gmltoolbox.json",
+      "type": "application/json",
+      "title": "KIT GML-Toolbox"
+    },
+    {
+      "rel": "item",
+      "href": "./nus-papers.json",
+      "type": "application/json",
+      "title": "Biljecki and Tauscher 2019; Lei et al. 2023"
+    },
+    {
+      "rel": "item",
+      "href": "./ogc-qie.json",
+      "type": "application/json",
+      "title": "OGC CityGML Quality Interoperability Experiment"
+    },
+    {
+      "rel": "item",
+      "href": "./plateau-61.json",
+      "type": "application/json",
+      "title": "PLATEAU Technical Report 61"
+    },
+    {
+      "rel": "item",
+      "href": "./plateau.json",
+      "type": "application/json",
+      "title": "PLATEAU Standard Product Specification"
+    },
+    {
+      "rel": "item",
+      "href": "./qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "item",
+      "href": "./qualityade.json",
+      "type": "application/json",
+      "title": "QualityADE"
+    },
+    {
+      "rel": "item",
+      "href": "./sig3d.json",
+      "type": "application/json",
+      "title": "SIG3D Modeling Guide"
+    },
+    {
+      "rel": "item",
+      "href": "./val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    }
+  ]
+}

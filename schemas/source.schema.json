@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source: a tool, standard or paper with its own codes",
+  "type": "object",
+  "required": [
+    "type",
+    "id",
+    "title",
+    "version",
+    "licence",
+    "codes"
+  ],
+  "properties": {
+    "type": {
+      "const": "source"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9.-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "licence": {
+      "type": "object",
+      "required": [
+        "commercial_use",
+        "material_in_atlas"
+      ],
+      "properties": {
+        "commercial_use": {
+          "enum": [
+            "yes",
+            "no",
+            "unclear"
+          ]
+        },
+        "material_in_atlas": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spdx": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "codes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "versions",
+          "kind",
+          "maps_to"
+        ],
+        "properties": {
+          "code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "versions": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Versions for which the mapping was looked at. Other versions are not covered."
+          },
+          "kind": {
+            "$ref": "common.schema.json#/$defs/kind"
+          },
+          "maps_to": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "target",
+                "target_type",
+                "relation"
+              ],
+              "properties": {
+                "target": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "target_type": {
+                  "enum": [
+                    "defect",
+                    "requirement"
+                  ]
+                },
+                "relation": {
+                  "$ref": "common.schema.json#/$defs/relation"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "links": {
+      "$ref": "common.schema.json#/$defs/links"
+    }
+  },
+  "additionalProperties": false
+}

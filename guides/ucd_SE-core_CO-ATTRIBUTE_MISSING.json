@@ -1,0 +1,72 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:SE-core:CO-ATTRIBUTE_MISSING",
+  "defect": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Profile mismatch versus absent or mistranslated property",
+      "action": "Restore documented value or mapping",
+      "precondition": "Identify codelist authority, units and requiredness",
+      "avoid": "No guessed use, missing value or invented default",
+      "check_after": "Check domain, cardinality, original meaning and affected links",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "register",
+        "bim",
+        "lod"
+      ]
+    },
+    {
+      "alternatives": "Gap, duplicated sheet or intentional open representation",
+      "action": "Restore matched face or subdivide shared edges",
+      "precondition": "Trace incident faces and missing references before comparing physical surface",
+      "avoid": "No inferred cap for open MultiSurface or ambiguous gap",
+      "check_after": "Check edge incidence, vertex fans, intersections, connectedness and volume",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "photo",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CO-ATTRIBUTE_MISSING.json",
+      "type": "application/json",
+      "title": "Required attribute missing"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i103_1",
+  "role": "defect",
+  "description": "Cube whose first polygon is not closed.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_NOT_CLOSED",
+      "variant": "closing-point-missing",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i103_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i103_1.gml",
+    "sha256": "b67f1fc0a84c1e32d4f149f3214d9073f00f37ed959494c5a5a5c44004b87509"
+  },
+  "availability": "reference_only",
+  "expected": "103 R_NOT_CLOSED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_R_NOT_CLOSEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Ring not closed"
+    }
+  ]
+}

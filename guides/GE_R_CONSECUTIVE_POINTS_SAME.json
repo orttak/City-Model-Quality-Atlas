@@ -1,0 +1,131 @@
+{
+  "type": "guide",
+  "id": "guide:GE_R_CONSECUTIVE_POINTS_SAME",
+  "defect": "GE_R_CONSECUTIVE_POINTS_SAME",
+  "evidence_level": "validated_for_a_narrow_case",
+  "causes": [
+    {
+      "cause": "a round pillar drawn as a circle gives many points less than 1 cm apart",
+      "basis": "upstream",
+      "evidence": "PLATEAU / AIGID article 2025 (D10)"
+    },
+    {
+      "cause": "coordinates rounded on export",
+      "basis": "assumed"
+    }
+  ],
+  "repair_results": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 4,
+      "valid_in_both_validators_after": 4,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured",
+      "known_building": {
+        "files": 2,
+        "restored": 2,
+        "valid_but_different": 0,
+        "not_valid": 0
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "defective_files": 2,
+      "valid_in_both_validators_after": 2,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": 2,
+      "surface_types_changed": 2,
+      "known_building": {
+        "files": 2,
+        "restored": 2,
+        "valid_but_different": 0,
+        "not_valid": 0
+      }
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "drop the repeated point",
+      "tool": "AUTOr3pair 1.0.0 (Ringr3pair102)",
+      "result": "4/4 valid in both validators; true building restored 2/2; no new vertex position",
+      "basis": "measured",
+      "evidence": "D13_repair_by_class.csv"
+    },
+    {
+      "method": "whole-building healing",
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "2/2 valid in both; true building restored 2/2",
+      "side_effects": "3 of 21 ids lost, one RoofSurface object added",
+      "basis": "measured"
+    }
+  ],
+  "validated_repairs": [
+    {
+      "method": "drop the repeated point",
+      "evidence": "true building restored in 2 of 2 files, one operation each",
+      "limit": "2 files, one building; geometry only: the same run rewrote all surface types, and types were not compared"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "the distance lies between the tolerances of the tools (0.0001 to 0.01 m): say which tolerance was used",
+    "the point is shared with a neighbouring polygon: check that the shell is still closed afterwards"
+  ],
+  "evidence_needed": [
+    "none outside the file"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Sampling artefact versus genuine edge or missing fragment",
+      "action": "Restore source vertices or split on an evidenced break",
+      "precondition": "Compare exact local coordinates and authoring tolerances with source",
+      "avoid": "Do not collapse a narrow feature or invent a closing edge",
+      "check_after": "Check vertex lineage, ring simplicity, face area, adjacency and displacement",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "tls",
+        "photo"
+      ]
+    }
+  ],
+  "limitations": [
+    "\"Valid after\" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean that the result matches the real building.",
+    "All figures come from small test files. The known building is one gabled house (the SimpleSolid series). Nothing was measured on real city data.",
+    "AUTOr3pair rewrote the surface types in every run; types and ids were not compared afterwards."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/GE_R_CONSECUTIVE_POINTS_SAME.json",
+      "type": "application/json",
+      "title": "Repeated neighbouring point in a ring"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

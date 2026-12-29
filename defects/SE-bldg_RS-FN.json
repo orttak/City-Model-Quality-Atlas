@@ -1,0 +1,119 @@
+{
+  "type": "defect",
+  "id": "SE-bldg:RS-FN",
+  "id_status": "ogc",
+  "title": "RoofSurface does not face up",
+  "definition": "A RoofSurface does not face up (normal z not above zero).",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ThematicClassificationCorrectness"
+  },
+  "citygml_classes": [
+    "bldg:RoofSurface"
+  ],
+  "variants": [
+    {
+      "id": "vertical",
+      "title": "Vertical RoofSurface",
+      "description": "Vertical RoofSurface."
+    },
+    {
+      "id": "facing-down",
+      "title": "RoofSurface facing down",
+      "description": "RoofSurface facing down."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-bldg:BS-WRONG_TYPE",
+      "difference": "A direction check finds a wrong type only if the direction does not fit it. A vertical piece of roof can be real.",
+      "basis": "measured",
+      "evidence": "own/06_wall_called_roof"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "roofSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_S_SURFACE_TYPE_RECLASSIFIED",
+      "text": "roof to wall",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event: a surface tagged as roof but vertical is retyped as wall"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "SE-bldg:RS-FN",
+      "text": "nz > 0",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "T-bldg-01",
+      "text": "boundary classification",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "the direction is only a proxy for the type;"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/06_wall_called_roof",
+      "link": "implied",
+      "variant": "vertical",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/06_wall_called_roof/fixture.json"
+    },
+    {
+      "fixture": "own/07_ground_called_roof",
+      "link": "implied",
+      "variant": "facing-down",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/07_ground_called_roof/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/SE-bldg_RS-FN.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    }
+  ]
+}

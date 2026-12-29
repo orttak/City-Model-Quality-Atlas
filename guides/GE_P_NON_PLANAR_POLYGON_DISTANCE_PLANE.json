@@ -1,0 +1,145 @@
+{
+  "type": "guide",
+  "id": "guide:GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+  "defect": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+  "evidence_level": "measured",
+  "causes": [
+    {
+      "cause": "manual digitising",
+      "basis": "upstream",
+      "evidence": "Soon and Khoo 2017 (raw/K)"
+    },
+    {
+      "cause": "one vertex moved by snapping or rounding",
+      "basis": "assumed"
+    },
+    {
+      "cause": "the real surface is not flat and was stored as one polygon",
+      "basis": "assumed"
+    }
+  ],
+  "repair_results": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 3,
+      "valid_in_both_validators_after": 3,
+      "files_with_new_vertex_positions": 1,
+      "files_with_changed_extent": 1,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured"
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "triangulate (deviation above 2 x tolerance) or project the outliers onto the plane",
+      "tool": "AUTOr3pair 1.0.0 (Polyr3pair203)",
+      "result": "3/3 valid in both validators",
+      "side_effects": "V3D/203_1 fell back to a wrapped hull: 10 -> 28 polygons, extent 1.0 -> 1.58 m",
+      "basis": "measured",
+      "evidence": "repair_result.csv"
+    },
+    {
+      "method": "same tool on a tolerance case",
+      "tool": "AUTOr3pair 1.0.0",
+      "result": "PO-0002-T0001: true building restored (outlier moved back)",
+      "basis": "measured"
+    },
+    {
+      "method": "same tool, normals variant",
+      "tool": "AUTOr3pair 1.0.0 (Polyr3pair204)",
+      "result": "PO-0002-T0002: valid in both, volume 66.00 m3; the correct shape is not known",
+      "basis": "measured"
+    },
+    {
+      "method": "whole-building healing",
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "PO-0002-T0001 and -T0002 stay invalid",
+      "basis": "measured"
+    },
+    {
+      "method": "project onto a plane, differently for ground, wall and roof, or triangulate",
+      "tool": "Alam et al. 2013",
+      "result": "not measured",
+      "basis": "upstream"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "it is not known which vertex is wrong: triangulating keeps every coordinate, projecting moves measured points",
+    "the vertex is shared with neighbours: moving it can open the shell or bend the neighbours",
+    "the repair adds vertex positions or changes the extent"
+  ],
+  "evidence_needed": [
+    "the true height of the suspect vertex: LiDAR or DSM roof plane, or the source model",
+    "whether the surface is flat in reality: oblique image"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Sampling artefact versus genuine edge or missing fragment",
+      "action": "Restore source vertices or split on an evidenced break",
+      "precondition": "Compare exact local coordinates and authoring tolerances with source",
+      "avoid": "Do not collapse a narrow feature or invent a closing edge",
+      "check_after": "Check vertex lineage, ring simplicity, face area, adjacency and displacement",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "tls",
+        "photo"
+      ]
+    },
+    {
+      "alternatives": "Duplicate opening versus real hole or courtyard",
+      "action": "Restore nesting or partition from traced boundaries",
+      "precondition": "Trace hole owner and intended opening in original",
+      "avoid": "Never fill or drop a possible real opening by size alone",
+      "check_after": "Compare hole count, area, nesting and opening links",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "lod",
+        "true",
+        "oblique",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "\"Valid after\" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean that the result matches the real building.",
+    "All figures come from small test files. The known building is one gabled house (the SimpleSolid series). Nothing was measured on real city data.",
+    "AUTOr3pair rewrote the surface types in every run; types and ids were not compared afterwards."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE.json",
+      "type": "application/json",
+      "title": "Polygon not planar (distance to plane)"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "type": "defect",
+  "id": "SE-bldg:RS-PL",
+  "id_status": "ogc",
+  "title": "RoofSurface mixes directions",
+  "definition": "A RoofSurface mixes directions: its connected polygons do not have similar normals.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "bldg:RoofSurface"
+  ],
+  "variants": [
+    {
+      "id": "gable-roof-one-surface",
+      "title": "Gable roof stored as one surface",
+      "description": "Both slopes of a correct gable roof share one RoofSurface. The files hold no other defect; CityDoctor reports them (a false alarm in the reading of this project)."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "roofSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "computed, rule never fires"
+    },
+    {
+      "source": "3dcmquality",
+      "code": "wallSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "computed, rule never fires"
+    },
+    {
+      "source": "3dcmquality",
+      "code": "groundSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "computed, rule never fires"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_UNFRAGMENTED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "roof only; also fires on a clean saddle roof stored as one surface"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SEM_BS_UNFRAGMENTED",
+      "versions": "history, older spelling of SE_BS_UNFRAGMENTED",
+      "kind": "check",
+      "relation": "same_conditional"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_SE_BS_ROOF_UNFRAGMENTED",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "SE-bldg:RS-PL",
+      "text": "connected faces with similar normals",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS",
+      "link": "observed",
+      "variant": "gable-roof-one-surface",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS/fixture.json"
+    },
+    {
+      "fixture": "own/00_base",
+      "link": "observed",
+      "variant": "gable-roof-one-surface",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/00_base/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/SE-bldg_RS-PL.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

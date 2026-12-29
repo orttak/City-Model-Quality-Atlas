@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i303_2",
+  "role": "defect",
+  "description": "Cube with a dangling face, first in the list.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NON_MANIFOLD_VERTEX",
+      "variant": "dangling-face",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i303_2.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i303_2.gml",
+    "sha256": "e501cd6be24f4878f348d3facb6521d77b92ac8a60d639bc57681856207111db"
+  },
+  "availability": "reference_only",
+  "expected": "303 S_NON_MANIFOLD_VERTEX",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "303x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NON_MANIFOLD_VERTEX.json",
+      "type": "application/json",
+      "title": "Non-manifold vertex"
+    }
+  ]
+}

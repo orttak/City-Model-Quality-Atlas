@@ -1,0 +1,89 @@
+{
+  "type": "guide",
+  "id": "guide:GE_P_INNER_RINGS_NESTED",
+  "defect": "GE_P_INNER_RINGS_NESTED",
+  "evidence_level": "measured",
+  "repair_results": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 4,
+      "valid_in_both_validators_after": 4,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured",
+      "known_building": {
+        "files": 1,
+        "restored": 1,
+        "valid_but_different": 0,
+        "not_valid": 0
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "defective_files": 1,
+      "valid_in_both_validators_after": 0,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": 0,
+      "surface_types_changed": 0,
+      "known_building": {
+        "files": 1,
+        "restored": 0,
+        "valid_but_different": 0,
+        "not_valid": 1
+      }
+    }
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Duplicate opening versus real hole or courtyard",
+      "action": "Restore nesting or partition from traced boundaries",
+      "precondition": "Trace hole owner and intended opening in original",
+      "avoid": "Never fill or drop a possible real opening by size alone",
+      "check_after": "Compare hole count, area, nesting and opening links",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "lod",
+        "true",
+        "oblique",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "\"Valid after\" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean that the result matches the real building.",
+    "All figures come from small test files. The known building is one gabled house (the SimpleSolid series). Nothing was measured on real city data.",
+    "AUTOr3pair rewrote the surface types in every run; types and ids were not compared afterwards."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/GE_P_INNER_RINGS_NESTED.json",
+      "type": "application/json",
+      "title": "Nested inner rings"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

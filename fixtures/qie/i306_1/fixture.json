@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i306_1",
+  "role": "defect",
+  "description": "House whose tip reaches below the ground.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_SELF_INTERSECTION",
+      "variant": "faces-cross",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i306_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i306_1.gml",
+    "sha256": "7414a9d524c886f6b51bd587a3b472a50c3aa75d457436396958f16f40e501b8"
+  },
+  "availability": "reference_only",
+  "expected": "306 S_SELF_INTERSECTION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "306x6",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_SELF_INTERSECTIONx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Shell intersects itself"
+    }
+  ]
+}

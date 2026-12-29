@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_TR_NOT_TRIANGLE",
+  "id_status": "proposed",
+  "title": "Triangle without exactly three corners",
+  "definition": "A triangle is not given by exactly four coordinates with the first equal to the last.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "triangle",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Triangle"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L15",
+      "text": "triangle closure or count",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_TR_NOT_TRIANGLE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

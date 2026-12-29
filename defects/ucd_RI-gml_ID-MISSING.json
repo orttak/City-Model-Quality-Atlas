@@ -1,0 +1,90 @@
+{
+  "type": "defect",
+  "id": "ucd:RI-gml:ID-MISSING",
+  "id_status": "proposed",
+  "title": "gml:id missing",
+  "definition": "An object that needs a gml:id has none.",
+  "category": {
+    "domain": "referential integrity",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_CompletenessCommission (twice, as PLATEAU)"
+  },
+  "citygml_classes": [
+    "gml:AbstractGML"
+  ],
+  "variants": [
+    {
+      "id": "building-without-id",
+      "title": "Building without gml:id",
+      "description": "Building without gml:id."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "atlas-research",
+      "code": null,
+      "text": "invalid or missing ID after rewrite",
+      "versions": "this project, report D06",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "side effect of a repair seen in D06, not a defect type of a source"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SEM_F_MISSING_ID",
+      "versions": "2020-11-30 to 2021-03-12",
+      "kind": "check",
+      "relation": "same",
+      "note": "withdrawn"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "SE_ATTRIBUTE_MISSING_GML_ID",
+      "text": "missing ID",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "same",
+      "note": "a warning in the tool, not a validity error"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_ATTRIBUTE_GENERATED_GML_ID",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event; target as its comment in QualityResult.cs states"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/09_building_id_missing",
+      "link": "label",
+      "variant": "building-without-id",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/09_building_id_missing/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_RI-gml_ID-MISSING.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

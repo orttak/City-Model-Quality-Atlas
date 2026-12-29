@@ -1,0 +1,56 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:GE_LS_SELF_INTERSECTION",
+  "defect": "ucd:GE_LS_SELF_INTERSECTION",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Sampling artefact versus genuine edge or missing fragment",
+      "action": "Restore source vertices or split on an evidenced break",
+      "precondition": "Compare exact local coordinates and authoring tolerances with source",
+      "avoid": "Do not collapse a narrow feature or invent a closing edge",
+      "check_after": "Check vertex lineage, ring simplicity, face area, adjacency and displacement",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "tls",
+        "photo"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE_LS_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Line intersects itself"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

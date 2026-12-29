@@ -1,0 +1,56 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:RI-gml:SRS-MISSING",
+  "defect": "ucd:RI-gml:SRS-MISSING",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Wrong axes, units, origin or actual displacement",
+      "action": "Reapply documented transform from original",
+      "precondition": "Test transform against distributed withheld control",
+      "avoid": "No visual best-fit correction or invented CRS",
+      "check_after": "Check held-out XYZ residuals, envelope and inverse transform",
+      "evidence_first": [
+        "meta",
+        "source"
+      ],
+      "evidence_next": [
+        "register",
+        "true",
+        "ortho",
+        "als",
+        "tls",
+        "dtm"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-gml_SRS-MISSING.json",
+      "type": "application/json",
+      "title": "Reference system missing"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "type": "Catalog",
+  "id": "requirements",
+  "title": "Requirements",
+  "description": "Requirements of the CityGML 2.0 standard on buildings and the core module.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-001.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-001 (OGC 12-019 (CityGML 2.0), 10.3.9 (1))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-002.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-002 (OGC 12-019 (CityGML 2.0), 10.3.9 (2))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-003.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-003 (OGC 12-019 (CityGML 2.0), 10.3.9 (3))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-004.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-004 (OGC 12-019 (CityGML 2.0), 10.3.9 (4))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-005.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-005 (OGC 12-019 (CityGML 2.0), 10.3.9 (5))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-006.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-006 (OGC 12-019 (CityGML 2.0), 10.3.9 (6))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-007.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-007 (OGC 12-019 (CityGML 2.0), 10.3.9 (7))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-008.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-008 (OGC 12-019 (CityGML 2.0), 10.3.9 (8))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-009.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-009 (OGC 12-019 (CityGML 2.0), 10.3.9 (9))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-010.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-010 (OGC 12-019 (CityGML 2.0), 10.3.9 (10))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-011.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-011 (OGC 12-019 (CityGML 2.0), 10.3.9 (11))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-012.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-012 (OGC 12-019 (CityGML 2.0), 10.3.9 (12))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-013.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-013 (OGC 12-019 (CityGML 2.0), 10.3.9 (13))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-014.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-014 (OGC 12-019 (CityGML 2.0), 10.3.9 (14))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-015.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-015 (OGC 12-019 (CityGML 2.0), 10.3.9 (15))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-016.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-016 (OGC 12-019 (CityGML 2.0), 10.3.9 (16))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-017.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-017 (OGC 12-019 (CityGML 2.0), 10.3.9 (17))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-018.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-018 (OGC 12-019 (CityGML 2.0), 10.3.9 (18))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-019.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-019 (OGC 12-019 (CityGML 2.0), 10.3.9 (19))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-020.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-020 (OGC 12-019 (CityGML 2.0), 10.3.9 (20))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-021.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-021 (OGC 12-019 (CityGML 2.0), 10.3.9 (21))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-022.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-022 (OGC 12-019 (CityGML 2.0), 10.3.9 (22))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-023.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-023 (OGC 12-019 (CityGML 2.0), 10.3.9 (23))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-024.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-024 (OGC 12-019 (CityGML 2.0), 10.3.9 (24))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-025.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-025 (OGC 12-019 (CityGML 2.0), 10.3.9 (25))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-026.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-026 (OGC 12-019 (CityGML 2.0), 10.3.9 (26))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-027.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-027 (OGC 12-019 (CityGML 2.0), 10.3.9 (27))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-bldg_BU-028.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-028 (OGC 12-019 (CityGML 2.0), 10.3.9 (28))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-001.json",
+      "type": "application/json",
+      "title": "CO-core:Core-001 (OGC 12-019 (CityGML 2.0), 10.1.6 (1))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-002.json",
+      "type": "application/json",
+      "title": "CO-core:Core-002 (OGC 12-019 (CityGML 2.0), 10.1.6 (2))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-003.json",
+      "type": "application/json",
+      "title": "CO-core:Core-003 (OGC 12-019 (CityGML 2.0), 10.1.6 (3))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-004.json",
+      "type": "application/json",
+      "title": "CO-core:Core-004 (OGC 12-019 (CityGML 2.0), 10.1.6 (4))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-005.json",
+      "type": "application/json",
+      "title": "CO-core:Core-005 (OGC 12-019 (CityGML 2.0), 10.1.6 (5))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-006.json",
+      "type": "application/json",
+      "title": "CO-core:Core-006 (OGC 12-019 (CityGML 2.0), 10.1.6 (6))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-007.json",
+      "type": "application/json",
+      "title": "CO-core:Core-007 (OGC 12-019 (CityGML 2.0), 8.3.3 (1))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-008.json",
+      "type": "application/json",
+      "title": "CO-core:Core-008 (OGC 12-019 (CityGML 2.0), 8.3.3 (2))"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-core_Core-009.json",
+      "type": "application/json",
+      "title": "CO-core:Core-009 (OGC 12-019 (CityGML 2.0), 8.3.3 (3))"
+    }
+  ]
+}

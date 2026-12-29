@@ -1,0 +1,65 @@
+{
+  "type": "fixture",
+  "id": "QIE/v012",
+  "role": "control",
+  "description": "Cube with a T-junction. Labelled valid upstream; val3dity agrees, CityDoctor reports an open shell.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE_SU_PARTIAL_EDGE",
+      "variant": "t-junction-extra-vertex",
+      "link": "observed",
+      "note": "labelled valid upstream; val3dity accepts it, CityDoctor reports GE_S_NOT_CLOSED"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/v012.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/v012.gml",
+    "sha256": "675374b2372c7e6d7448b15d09555a9b8e70db37567347965f186271b4d746c2"
+  },
+  "availability": "reference_only",
+  "expected": "valid",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE_SU_PARTIAL_EDGE.json",
+      "type": "application/json",
+      "title": "Neighbours share only part of an edge"
+    }
+  ]
+}

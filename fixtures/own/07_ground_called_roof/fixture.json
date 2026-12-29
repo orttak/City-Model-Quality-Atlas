@@ -1,0 +1,93 @@
+{
+  "type": "fixture",
+  "id": "own/07_ground_called_roof",
+  "role": "defect",
+  "description": "House whose ground is stored as RoofSurface.",
+  "demonstrates": [
+    {
+      "defect": "SE-bldg:RS-FN",
+      "variant": "facing-down",
+      "link": "implied",
+      "note": "the mislabelled roof faces down"
+    },
+    {
+      "defect": "ucd:SE-bldg:BS-WRONG_TYPE",
+      "variant": "ground-as-roof",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "atlas-research",
+    "derived_from": "HFT/SimpleSolid_SrefBS",
+    "note": "One change made to the CityDoctor file SimpleSolid_SrefBS.gml."
+  },
+  "availability": "included",
+  "validator_results": [
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_BS_UNFRAGMENTED x1"
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "GE_BP_HEALING_FAILED x1, GE_B_INVALID_BUILDING_PARTS x1, SE_BP_MISSING_GROUND_SURFACE x1, SE_BUILDING_NO_VALID_BUILDING_PARTS x1, SE_CITYMODEL_NO_VALID_BUILDINGS x1"
+    }
+  ],
+  "location": {
+    "faces": [
+      0
+    ],
+    "basis": "difference to the base file"
+  },
+  "files": [
+    {
+      "path": "07_ground_called_roof.gml",
+      "role": "geometry",
+      "sha256": "6a2a4f669363fa32f8dfc5a5c0c2fd6f2d90482f6150ab2bb3247151a0ac933e",
+      "bytes": 6966
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart (base file); change by the CityGML Quality Atlas",
+    "note": "Derived from an LGPL file, so the licence of that file applies."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/atlas-research.json",
+      "type": "application/json",
+      "title": "Own observations of the research D01 to D16"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/SE-bldg_RS-FN.json",
+      "type": "application/json",
+      "title": "RoofSurface does not face up"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

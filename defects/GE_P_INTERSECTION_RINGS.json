@@ -1,0 +1,227 @@
+{
+  "type": "defect",
+  "id": "GE_P_INTERSECTION_RINGS",
+  "id_status": "ogc",
+  "title": "Rings of a polygon intersect",
+  "definition": "Two rings of one polygon cross each other or touch along a line (outer with inner, or two inner rings).",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "polygon",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon"
+  ],
+  "variants": [
+    {
+      "id": "inner-crosses-outer",
+      "title": "Inner ring crosses the outer ring",
+      "description": "A hole is partly inside and partly outside its polygon."
+    },
+    {
+      "id": "inner-rings-cross",
+      "title": "Two inner rings cross",
+      "description": "Two holes of one polygon overlap in part."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_R_SELF_INTERSECTION",
+      "difference": "One ring against itself, or two rings of one polygon against each other.",
+      "basis": "definition"
+    },
+    {
+      "defect": "GE_P_HOLE_OUTSIDE",
+      "difference": "Crossing: the hole is partly inside. Outside: no part of it is inside. CityDoctor reports a hole that is partly outside as intersecting rings.",
+      "basis": "measured"
+    },
+    {
+      "defect": "GE_P_INTERIOR_DISCONNECTED",
+      "difference": "Rings that cross, or rings that only touch but split the face.",
+      "basis": "definition"
+    },
+    {
+      "defect": "GE_P_DUPLICATED_RINGS",
+      "difference": "val3dity 2.7.0 reports a duplicated ring as intersecting rings (2.2.0: duplicated rings); the class depends on the bundled GEOS version.",
+      "basis": "measured",
+      "evidence": "V3D/202"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "hasIntersectedRings",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no: holes are never compared with the outer ring"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Polyr3pair201",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "QIE spells INTERSECTION, tools spell INTERSECTING; val3dity class comes from the GEOS message text; CityDoctor ignores crossings within 1 % of a segment end"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_INTERSECTING_RINGS",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "QIE spells INTERSECTION, tools spell INTERSECTING; val3dity class comes from the GEOS message text; CityDoctor ignores crossings within 1 % of a segment end"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_INTERSECTION_RINGS",
+      "versions": "history, older spelling",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "the OGC spelling; today GE_P_INTERSECTING_RINGS"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "QIE spells INTERSECTION, tools spell INTERSECTING; val3dity class comes from the GEOS message text; CityDoctor ignores crossings within 1 % of a segment end"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "POLYGON_VOID_ERROR",
+      "text": "polygon void error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "broader",
+      "note": "one code for every faulty inner ring (Geometrie.cpp 9845 to 9912): a hole must lie inside the outer ring and may touch it in one point; two holes must be apart and may touch in one point"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_P_INTERSECTION_RINGS",
+      "text": "intersection rings",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L13",
+      "text": "interior rings",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L13 condition 1: inner ring crosses the outer ring; condition 3: inner rings overlap"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_P_INTERSECTING_RINGS",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "201",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "QIE spells INTERSECTION, tools spell INTERSECTING; val3dity class comes from the GEOS message text; CityDoctor ignores crossings within 1 % of a segment end"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0001",
+      "link": "label",
+      "variant": "inner-crosses-outer",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0001-T0001/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0003",
+      "link": "label",
+      "variant": "inner-rings-cross",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0001-T0003/fixture.json"
+    },
+    {
+      "fixture": "QIE/i201_1",
+      "link": "label",
+      "variant": "inner-rings-cross",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i201_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/201",
+      "link": "label",
+      "variant": "inner-rings-cross",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/201/fixture.json"
+    },
+    {
+      "fixture": "V3D/201_1",
+      "link": "label",
+      "variant": "inner-crosses-outer",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/201_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_P_INTERSECTION_RINGS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_HOLE_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Hole outside its polygon"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Polygon interior disconnected"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_DUPLICATED_RINGS.json",
+      "type": "application/json",
+      "title": "Duplicated rings in a polygon"
+    }
+  ]
+}

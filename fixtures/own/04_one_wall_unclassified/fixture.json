@@ -1,0 +1,81 @@
+{
+  "type": "fixture",
+  "id": "own/04_one_wall_unclassified",
+  "role": "defect",
+  "description": "House with one unclassified wall polygon.",
+  "demonstrates": [
+    {
+      "defect": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+      "variant": "one-polygon",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "atlas-research",
+    "derived_from": "HFT/SimpleSolid_SrefBS",
+    "note": "One change made to the CityDoctor file SimpleSolid_SrefBS.gml."
+  },
+  "availability": "included",
+  "validator_results": [
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_BS_UNFRAGMENTED x1, SE_POLYGON_WITHOUT_SURFACE x1"
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "nothing reported"
+    }
+  ],
+  "location": {
+    "faces": [
+      1
+    ],
+    "basis": "difference to the base file"
+  },
+  "files": [
+    {
+      "path": "04_one_wall_unclassified.gml",
+      "role": "geometry",
+      "sha256": "1803f6c85ae9a247b7b8423872eb6025909553d21bba5d09cd01675a5f66841e",
+      "bytes": 6653
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart (base file); change by the CityGML Quality Atlas",
+    "note": "Derived from an LGPL file, so the licence of that file applies."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/atlas-research.json",
+      "type": "application/json",
+      "title": "Own observations of the research D01 to D16"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Solid polygon without a boundary surface"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

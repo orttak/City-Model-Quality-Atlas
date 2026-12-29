@@ -1,0 +1,62 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:RI-xlink:HREF-NO_TARGET",
+  "defect": "ucd:RI-xlink:HREF-NO_TARGET",
+  "evidence_level": "worked_case",
+  "causes": [
+    {
+      "cause": "a file was cut into tiles and the target stayed in another tile",
+      "basis": "assumed"
+    },
+    {
+      "cause": "a repair gave objects new ids",
+      "basis": "measured",
+      "evidence": "CityGmlHealer drops 3 to 6 of about 21 ids per repaired file (D06 section 6)"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "always: deleting the reference or inventing a target hides the loss"
+  ],
+  "evidence_needed": [
+    "the file or tile that held the target, or the source database",
+    "a test nobody has run: one file with one dangling xlink through val3dity 2.2.0, CityDoctor and the Healer. It may come back as GE_S_NOT_CLOSED"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "wrong base URI, missing document, stale ID or incompatible type",
+      "action": "restore source href or recover dependency",
+      "precondition": "unique evidenced target in correct document",
+      "avoid": "Never guess a target or erase an unresolved external link",
+      "check_after": "Parse, check unique typed targets, inbound links and round trip"
+    }
+  ],
+  "limitations": [
+    "No repair statistics exist for this defect. Read the basis of every statement."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-xlink_HREF-NO_TARGET.json",
+      "type": "application/json",
+      "title": "Reference without target"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

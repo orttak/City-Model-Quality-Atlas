@@ -1,0 +1,223 @@
+{
+  "type": "defect",
+  "id": "GE_R_NOT_CLOSED",
+  "id_status": "ogc",
+  "title": "Ring not closed",
+  "definition": "The first and the last point of a ring are not the same.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "ring",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:LinearRing"
+  ],
+  "decidable_from": "file",
+  "variants": [
+    {
+      "id": "closing-point-missing",
+      "title": "Closing point missing",
+      "description": "The ring lists all corners but does not repeat the first one at the end."
+    },
+    {
+      "id": "closed-within-tolerance",
+      "title": "Closed only within a tolerance",
+      "description": "First and last point differ by less than a snapping tolerance."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "difference": "Ring: the outline of one polygon has no closing point. Shell: the polygons together leave a hole. CityJSON cannot express an open ring.",
+      "basis": "definition"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "Conversion to CityJSON removes the defect: val3dity 2.7.0 calls QIE/i103_1 and LR-0003-T0001 valid",
+      "basis": "measured",
+      "evidence": "matrix.csv; D06 section 1"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isClosed",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "not testable: CityJSON cannot hold this error; false alarm on v007"
+    },
+    {
+      "source": "autor3pair",
+      "code": null,
+      "versions": "1.0.0",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "cannot be expressed in CityJSON, so val3dity 2.7.0 cannot find it there; CityDoctor compares exactly, Healer with a point threshold"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_R_NOT_CLOSED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same",
+      "note": "cannot be expressed in CityJSON, so val3dity 2.7.0 cannot find it there; CityDoctor compares exactly, Healer with a point threshold"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_NOT_CLOSED",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_PL_NOT_CLOSED",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "relation": "same",
+      "note": "older name; PL stands for posList"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_R_NOT_CLOSED",
+      "versions": "0.4.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "cannot be expressed in CityJSON, so val3dity 2.7.0 cannot find it there; CityDoctor compares exactly, Healer with a point threshold"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_PL_CLOSURE_ADJUSTED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event; target as its comment in QualityResult.cs states"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_R_CLOSURE_ADJUSTED",
+      "versions": "history before 0.4.1, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "older name of RE_PL_CLOSURE_ADJUSTED, read from its name"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CP-CLOSE",
+      "text": "Ring not closed",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "RING_NOT_CLOSED",
+      "text": "ring not closed",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_R_NOT_CLOSED",
+      "text": "not closed",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L09",
+      "text": "ring closure",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L09 bundles: not closed, self-crossing, self-touching, repeated point"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_R_NOT_CLOSED",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "103",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "cannot be expressed in CityJSON, so val3dity 2.7.0 cannot find it there; CityDoctor compares exactly, Healer with a point threshold"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002",
+      "link": "label",
+      "variant": "closing-point-missing",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0001",
+      "link": "label",
+      "variant": "closing-point-missing",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0003-T0001/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0002",
+      "link": "boundary_case",
+      "variant": "closed-within-tolerance",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0003-T0002/fixture.json"
+    },
+    {
+      "fixture": "QIE/i103_1",
+      "link": "label",
+      "variant": "closing-point-missing",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i103_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_R_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    }
+  ]
+}

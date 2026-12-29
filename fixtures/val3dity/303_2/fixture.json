@@ -1,0 +1,120 @@
+{
+  "type": "fixture",
+  "id": "V3D/303_2",
+  "role": "defect",
+  "description": "Cube with a tunnel that touches the side faces.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NON_MANIFOLD_VERTEX",
+      "variant": "hole-touches-side",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/303_2.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/303_2.poly",
+    "sha256": "32e86f3e7c4a43407dbd84cc6c98018c302e8ab80110fd22ad555fdef8b339a9"
+  },
+  "availability": "included",
+  "expected": "303 S_NON_MANIFOLD_VERTEX",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "303x2",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_INTERIOR_DISCONNECTEDx2 SE_POLYGON_WITHOUT_SURFACEx9",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "location": {
+    "faces": [
+      6,
+      8
+    ],
+    "basis": "report of val3dity 2.7.0"
+  },
+  "files": [
+    {
+      "path": "303_2.poly",
+      "role": "geometry",
+      "sha256": "32e86f3e7c4a43407dbd84cc6c98018c302e8ab80110fd22ad555fdef8b339a9",
+      "bytes": 456
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "f99b6212b8f25a2eb5cbd53204466bf2fc63b786fe9d64032dce7f7878c1345a",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        9,
+        34
+      ],
+      "new_vertex_positions": 19,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.5747,
+          1.575,
+          1.5966
+        ]
+      ],
+      "operations": {
+        "303 NON_MANIFOLD_CASE": 50,
+        "1001 Global alpha wrap on points": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NON_MANIFOLD_VERTEX.json",
+      "type": "application/json",
+      "title": "Non-manifold vertex"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

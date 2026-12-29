@@ -1,0 +1,242 @@
+{
+  "type": "defect",
+  "id": "GE_S_SELF_INTERSECTION",
+  "id_status": "ogc",
+  "title": "Shell intersects itself",
+  "definition": "Two polygons of a shell cross or overlap away from their shared edges.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "shell",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "variants": [
+    {
+      "id": "faces-cross",
+      "title": "Faces cross",
+      "description": "A part of the shell cuts through another part."
+    },
+    {
+      "id": "tip-touches-face",
+      "title": "A tip touches a face",
+      "description": "A vertex touches a face from inside without crossing it."
+    },
+    {
+      "id": "face-in-face",
+      "title": "A face lies on another face",
+      "description": "Two polygons overlap in one plane."
+    },
+    {
+      "id": "hole-touches-side",
+      "title": "A tunnel touches the side",
+      "description": "A torus whose hole touches the side surfaces."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_R_SELF_INTERSECTION",
+      "difference": "One ring in its own plane, or polygons of a shell in space.",
+      "basis": "definition"
+    },
+    {
+      "defect": "ucd:GE_SO_INTERSECTION_SHELLS",
+      "difference": "Polygons of one shell, or two shells of one solid.",
+      "basis": "definition"
+    },
+    {
+      "defect": "ucd:GE_SU_POLYGONS_OVERLAP",
+      "difference": "The same overlap on the shell of a solid, or in a surface aggregate that bounds no solid.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "hasSelfIntersections",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "aigid",
+      "code": null,
+      "text": "duplicate walls from stepped extrusion",
+      "versions": "article with three examples, as cited in D10",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "a case: doubled walls after a stepped extrusion"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Shellr3pair306",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "a roof tip touching the floor: val3dity invalid, CityDoctor valid"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_SELF_INTERSECTION",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "a roof tip touching the floor: val3dity invalid, CityDoctor valid"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "a roof tip touching the floor: val3dity invalid, CityDoctor valid"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS-SELFINT",
+      "text": "Solid self-intersection",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS_SELFINTNATIVE",
+      "versions": "CityDoctor 1 code, OGC 16-064r1 table 1",
+      "kind": "code",
+      "relation": "broader",
+      "note": "comment 2 of table 1: it covers several kinds of intersection of polygons within one solid and was to be split later"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_S_SELF_INTERSECTION",
+      "text": "self intersection",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L14",
+      "text": "solid boundary integrity",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L14 conditions 1 and 5"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_S_SELF_INTERSECTION",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "306",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "a roof tip touching the floor: val3dity invalid, CityDoctor valid"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "QIE/i306_1",
+      "link": "label",
+      "variant": "faces-cross",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i306_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/i306_2",
+      "link": "label",
+      "variant": "tip-touches-face",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i306_2/fixture.json"
+    },
+    {
+      "fixture": "QIE/i306_3",
+      "link": "label",
+      "variant": "face-in-face",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i306_3/fixture.json"
+    },
+    {
+      "fixture": "QIE/i306_4",
+      "link": "label",
+      "variant": "hole-touches-side",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i306_4/fixture.json"
+    },
+    {
+      "fixture": "V3D/306",
+      "link": "label",
+      "variant": "faces-cross",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/306/fixture.json"
+    },
+    {
+      "fixture": "V3D/306_1",
+      "link": "label",
+      "variant": "tip-touches-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/306_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_S_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_SO_INTERSECTION_SHELLS.json",
+      "type": "application/json",
+      "title": "Shells of a solid intersect"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_SU_POLYGONS_OVERLAP.json",
+      "type": "application/json",
+      "title": "Overlapping polygons in a surface aggregate"
+    }
+  ]
+}

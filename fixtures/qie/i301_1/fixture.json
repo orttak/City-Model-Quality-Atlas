@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i301_1",
+  "role": "defect",
+  "description": "Volume with three faces.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_TOO_FEW_POLYGONS",
+      "variant": "three-faces",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i301_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i301_1.gml",
+    "sha256": "fc65ac650b57bc9e7e2f99abc12d88cb9fc3765e324e45f8ea7cc310ebc0a05a"
+  },
+  "availability": "reference_only",
+  "expected": "301 S_TOO_FEW_POLYGONS",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "301x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_TOO_FEW_POLYGONSx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_TOO_FEW_POLYGONS.json",
+      "type": "application/json",
+      "title": "Shell with too few polygons"
+    }
+  ]
+}

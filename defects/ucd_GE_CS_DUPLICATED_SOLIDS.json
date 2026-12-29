@@ -1,0 +1,72 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_CS_DUPLICATED_SOLIDS",
+  "id_status": "proposed",
+  "title": "Duplicated solids in a composite",
+  "definition": "Two solids of one composite solid are identical.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "composite solid",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:CompositeSolid"
+  ],
+  "variants": [
+    {
+      "id": "same-solid-twice",
+      "title": "The same solid twice",
+      "description": "Two members are identical."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "autor3pair",
+      "code": "SolidIr3pair502",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "repair routine named after the val3dity code"
+    },
+    {
+      "source": "val3dity",
+      "code": "502",
+      "text": "duplicate solids",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "V3D/502",
+      "link": "label",
+      "variant": "same-solid-twice",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/val3dity/502/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_CS_DUPLICATED_SOLIDS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

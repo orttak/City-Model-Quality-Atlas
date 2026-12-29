@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE",
+  "defect": "ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Room hierarchy error versus permitted internal subspace",
+      "action": "Restore indoor hierarchy and matched boundaries",
+      "precondition": "Trace indoor containment, local placements and classified faces",
+      "avoid": "Exterior image cannot justify editing internal space",
+      "check_after": "Check containment, normal roles and room connectivity",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "tls",
+        "lod"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_RO-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Room polygon without a boundary surface"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

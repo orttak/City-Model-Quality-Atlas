@@ -1,0 +1,117 @@
+{
+  "type": "defect",
+  "id": "SE-bldg:GS-FN",
+  "id_status": "ogc",
+  "title": "GroundSurface does not face down",
+  "definition": "A GroundSurface does not face down (normal z not below zero).",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ThematicClassificationCorrectness"
+  },
+  "citygml_classes": [
+    "bldg:GroundSurface"
+  ],
+  "variants": [
+    {
+      "id": "vertical",
+      "title": "Vertical GroundSurface",
+      "description": "Vertical GroundSurface."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-bldg:BS-WRONG_TYPE",
+      "difference": "As for the roof: the direction is a hint, the true type needs evidence.",
+      "basis": "upstream"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "groundSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_NOT_GROUND",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "normal z not below zero"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SEM_BS_NOT_GROUND",
+      "versions": "history, older spelling of SE_BS_NOT_GROUND",
+      "kind": "check",
+      "relation": "same_conditional"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_SE_BS_IS_GROUND",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "SE-bldg:GS-FN",
+      "text": "nz < 0",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "T-bldg-01",
+      "text": "boundary classification",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/08_wall_called_ground",
+      "link": "implied",
+      "variant": "vertical",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/08_wall_called_ground/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/SE-bldg_GS-FN.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    }
+  ]
+}

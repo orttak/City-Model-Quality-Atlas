@@ -1,0 +1,108 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:AB-NO_ROOF_SURFACE",
+  "id_status": "proposed",
+  "title": "No RoofSurface",
+  "definition": "A building or building part has boundary surfaces but none is a RoofSurface. A rule of tools and delivery profiles, not of CityGML 2.0.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "bldg:_AbstractBuilding",
+    "bldg:RoofSurface"
+  ],
+  "decidable_from": "observation",
+  "variants": [
+    {
+      "id": "roof-label-lost",
+      "title": "Roof polygons without label",
+      "description": "The roof polygons are in the solid, but no RoofSurface holds them."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+      "difference": "Seen from the building (no surface of this class) or from the polygon (it has no surface). Lost labels cause both.",
+      "basis": "measured",
+      "evidence": "own/01_no_roof_surface"
+    },
+    {
+      "defect": "ucd:SE-bldg:BS-WRONG_TYPE",
+      "difference": "If the roof is stored as wall, the building has no RoofSurface, but every polygon has a label.",
+      "basis": "measured",
+      "evidence": "own/05_roof_called_wall"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "No two tools give the same code for this defect",
+      "basis": "measured",
+      "evidence": "sem_codes/result.csv"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygmlhealer",
+      "code": "SE_BP_MISSING_ROOF_SURFACE",
+      "text": "no valid roof",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "CITYGML_MISSING_ROOF_SURFACE",
+      "text": "citygml missing roof surface",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same",
+      "note": "a warning in the tool"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/01_no_roof_surface",
+      "link": "label",
+      "variant": "roof-label-lost",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/01_no_roof_surface/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_AB-NO_ROOF_SURFACE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Solid polygon without a boundary surface"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    }
+  ]
+}

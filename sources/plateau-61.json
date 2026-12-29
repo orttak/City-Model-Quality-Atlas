@@ -1,0 +1,173 @@
+{
+  "type": "source",
+  "id": "plateau-61",
+  "title": "PLATEAU Technical Report 61",
+  "version": "table 3-15 (Japanese)",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "check names as identifiers",
+    "note": "Licence terms not recorded."
+  },
+  "codes": [
+    {
+      "code": "TOPOLOGICAL_SHORTAGE_POINT_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a sub-code of the topology check of the road generator; the report states no count"
+        }
+      ]
+    },
+    {
+      "code": "TOPOLOGICAL_DUPLICATION_POINT_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a sub-code of the topology check of the road generator; the report states no distance and not whether only neighbours count"
+        }
+      ]
+    },
+    {
+      "code": "TOPOLOGICAL_INVAILD_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "a generated road face crosses or touches itself (2D)"
+        }
+      ]
+    },
+    {
+      "code": "MINUSCULE_POLYGON_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_P_NULL_AREA",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "area below the parameter MinArea (square metres)"
+        }
+      ]
+    },
+    {
+      "code": "SUPERIMPOSE_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-tran:TA-OVERLAP",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "two intersection polygons of the carriageway overlap"
+        }
+      ]
+    },
+    {
+      "code": "WITHIN_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-tran:TA-OVERLAP",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "one intersection polygon of the carriageway lies inside another"
+        }
+      ]
+    },
+    {
+      "code": "MISSING_MODEL_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-OMISSION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the generated road model misses part of the source road polygon; measured as area, not as objects. A check of one road polygon generator."
+        }
+      ]
+    },
+    {
+      "code": "EXCESS_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-COMMISSION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a generated road face sticks out of the source road polygon; measured as area, not as objects"
+        }
+      ]
+    },
+    {
+      "code": "ANGLE_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "note": "an acute interior angle (0 to 45 degrees) in a generated road face: a shape rule of one road polygon generator",
+      "maps_to": []
+    },
+    {
+      "code": "INTERSECTION_MISMATCH_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "note": "rule of one road polygon generator: an intersection polygon holds no junction point",
+      "maps_to": []
+    },
+    {
+      "code": "INTERSECTION_SAME_POINT_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "note": "rule of one road polygon generator: several coinciding junction points in one intersection polygon",
+      "maps_to": []
+    },
+    {
+      "code": "INTERSECTION_DIFFERENT_POINT_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "note": "rule of one road polygon generator: several different junction points in one intersection polygon",
+      "maps_to": []
+    },
+    {
+      "code": "ROAD_DIVISION_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "note": "rule of one road polygon generator: the number of dividing lines of an intersection differs from the number of its branches",
+      "maps_to": []
+    },
+    {
+      "code": "INTERSECTION_DISTANCE_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "note": "rule of one road polygon generator: the centre of an intersection polygon lies farther from the junction point than the parameter MaxDistance",
+      "maps_to": []
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

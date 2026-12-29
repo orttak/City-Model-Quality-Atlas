@@ -1,0 +1,93 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:SE-bldg:BS-WRONG_TYPE",
+  "defect": "ucd:SE-bldg:BS-WRONG_TYPE",
+  "evidence_level": "worked_case",
+  "causes": [
+    {
+      "cause": "types assigned by the direction of the normal during reconstruction",
+      "basis": "assumed"
+    },
+    {
+      "cause": "conversion from BIM with another surface concept",
+      "basis": "upstream",
+      "evidence": "Biljecki and Tauscher 2019 (raw/K)"
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "relabel by the angle of the normal",
+      "tool": "AUTOr3pair 1.0.0 (SemanticsValidate)",
+      "result": "not measured; would overwrite other surface types",
+      "basis": "upstream"
+    },
+    {
+      "method": "a near-vertical RoofSurface becomes a WallSurface (|normal z| < 0.5)",
+      "tool": "CityGmlHealer 0.4.1 (stage 1)",
+      "result": "Dresden study: buildings with semantic errors 35 before, 644 after healing",
+      "basis": "upstream",
+      "evidence": "raw/D section 7.2"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "always by direction alone: up is roof or terrace, down is ground or outer ceiling, vertical is wall, closure or a steep roof"
+  ],
+  "evidence_needed": [
+    "orthophoto: roof against terrace",
+    "oblique image: mansard, dormer cheek, steep roof against wall",
+    "source model or cadastre: ground against outer ceiling (passage, overhang)"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Missing face versus label loss or real atypical construction",
+      "action": "Restore evidenced label or original geometry independently",
+      "precondition": "Trace face labels and roles, test roof plane and eave hypothesis at target epoch",
+      "avoid": "Normal alone cannot settle class, avoid new geometry for missing label",
+      "check_after": "Compare face-to-label mapping, openings, shell and independent roof residuals",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "true",
+        "air",
+        "photo",
+        "dsm",
+        "street"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair statistics exist for this defect. Read the basis of every statement."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

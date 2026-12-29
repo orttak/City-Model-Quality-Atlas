@@ -1,0 +1,128 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-core:CO-DISLOCATED",
+  "id_status": "proposed",
+  "title": "Object shifted from its true place",
+  "definition": "An object is shifted from its true place.",
+  "category": {
+    "domain": "geometry",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_AbsoluteExternalPositionalAccuracy"
+  },
+  "citygml_classes": [
+    "any city object"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "displacement",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "same"
+    },
+    {
+      "source": "plateau",
+      "code": "P01",
+      "text": "position control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure (standard deviation of position against a check survey), not a defect type"
+    },
+    {
+      "source": "plateau",
+      "code": "P02",
+      "text": "height control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure (height against levelling), not a defect type"
+    },
+    {
+      "source": "plateau",
+      "code": "P05",
+      "text": "position control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure, not a defect type"
+    },
+    {
+      "source": "plateau",
+      "code": "P06",
+      "text": "height control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure, not a defect type"
+    },
+    {
+      "source": "plateau",
+      "code": "P07",
+      "text": "position control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure, not a defect type"
+    },
+    {
+      "source": "plateau",
+      "code": "P08",
+      "text": "height control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure, not a defect type"
+    },
+    {
+      "source": "plateau",
+      "code": "P03",
+      "text": "source coordinate error",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure (against the coordinates of the source data), not a defect type"
+    },
+    {
+      "source": "plateau",
+      "code": "P04",
+      "text": "source XY error",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure (against the digitised source map), not a defect type"
+    },
+    {
+      "source": "plateau",
+      "code": "P-dem-01",
+      "text": "terrain elevation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "a measure for dem:ReliefFeature, not a defect type"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-core_CO-DISLOCATED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

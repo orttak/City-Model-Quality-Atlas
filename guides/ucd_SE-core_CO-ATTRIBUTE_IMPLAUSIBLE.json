@@ -1,0 +1,72 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+  "defect": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Profile mismatch versus absent or mistranslated property",
+      "action": "Restore documented value or mapping",
+      "precondition": "Identify codelist authority, units and requiredness",
+      "avoid": "No guessed use, missing value or invented default",
+      "check_after": "Check domain, cardinality, original meaning and affected links",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "register",
+        "bim",
+        "lod"
+      ]
+    },
+    {
+      "alternatives": "Unit, datum, definition or terrain mismatch",
+      "action": "Restore measured attribute or documented transform",
+      "precondition": "Compare same height definition at same date against control",
+      "avoid": "No Z shift until reference surfaces and datums match",
+      "check_after": "Compare independent residuals, extrema and ground clearance",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "als",
+        "dsm",
+        "dtm",
+        "bim",
+        "register",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CO-ATTRIBUTE_IMPLAUSIBLE.json",
+      "type": "application/json",
+      "title": "Implausible attribute value"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

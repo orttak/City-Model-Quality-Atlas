@@ -1,0 +1,75 @@
+{
+  "type": "fixture",
+  "id": "own/09_building_id_missing",
+  "role": "defect",
+  "description": "House whose building has no gml:id.",
+  "demonstrates": [
+    {
+      "defect": "ucd:RI-gml:ID-MISSING",
+      "variant": "building-without-id",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "atlas-research",
+    "derived_from": "HFT/SimpleSolid_SrefBS",
+    "note": "One change made to the CityDoctor file SimpleSolid_SrefBS.gml."
+  },
+  "availability": "included",
+  "validator_results": [
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_BS_UNFRAGMENTED x1"
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "SE_ATTRIBUTE_MISSING_GML_ID x1"
+    }
+  ],
+  "files": [
+    {
+      "path": "09_building_id_missing.gml",
+      "role": "geometry",
+      "sha256": "5f72151f32b9330dc19209f32d56fd49805ebd39f1f694c856c1b51ce1eb7d31",
+      "bytes": 6948
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart (base file); change by the CityGML Quality Atlas",
+    "note": "Derived from an LGPL file, so the licence of that file applies."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/atlas-research.json",
+      "type": "application/json",
+      "title": "Own observations of the research D01 to D16"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_RI-gml_ID-MISSING.json",
+      "type": "application/json",
+      "title": "gml:id missing"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

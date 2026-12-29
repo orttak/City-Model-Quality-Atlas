@@ -1,0 +1,97 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_SU_POLYGONS_OVERLAP",
+  "id_status": "proposed",
+  "title": "Overlapping polygons in a surface aggregate",
+  "definition": "Two polygons of one surface aggregate that does not bound a solid overlap in area. On the shell of a solid the same condition is GE_S_SELF_INTERSECTION.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "surface aggregate",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:CompositeSurface",
+    "gml:MultiSurface"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_SELF_INTERSECTION",
+      "difference": "The same overlap on the shell of a solid, or in a surface aggregate that bounds no solid.",
+      "basis": "definition"
+    }
+  ],
+  "open_question": "PLATEAU L18 also holds a second condition (a polygon touches no other); that one is read here as GE_S_MULTIPLE_CONNECTED_COMPONENTS on a free composite surface. Whether OGC shell codes may be used outside a solid is the owner's call.",
+  "codes_in_sources": [
+    {
+      "source": "citygmlhealer",
+      "code": "RE_B_DUPLICATE_SURFACES_REMOVED",
+      "versions": "history before 0.4.1, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event, read from its name; also in doc/DevelopmentLog.md"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "MULTISURFACE_IRREGULAR_SURFACE_OVERLAP",
+      "text": "multisurface irregular surface overlap",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "SURFACE_OVERLAP_ERROR",
+      "text": "surface overlap error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "only the constant and its message exist in the source; no place that raises it was found"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "CITYGML_BOUNDARY_SURFACE_OVERLAPP",
+      "text": "citygml boundary surface overlapp",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "boundary surfaces of a building; the constant exists, no message and no place that raises it were found"
+    },
+    {
+      "source": "plateau",
+      "code": "L18",
+      "text": "Polygons of a composite surface overlap or do not touch",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "first condition of L18: a polygon overlaps another of the same composite surface; first condition of L18"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_SU_POLYGONS_OVERLAP.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Shell intersects itself"
+    }
+  ]
+}

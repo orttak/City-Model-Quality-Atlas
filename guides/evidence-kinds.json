@@ -1,0 +1,158 @@
+{
+  "type": "evidence_kinds",
+  "id": "evidence-kinds",
+  "title": "Kinds of evidence outside the model",
+  "basis": "proposed, not tested",
+  "kinds": [
+    {
+      "id": "source",
+      "title": "Original CityGML or CityJSON",
+      "answers": "Was a link, label or face lost in export?",
+      "suitable_when": "Contemporaneous matched ID and version, compare pre-transform coordinates and face paths",
+      "limits": "Cannot establish as-built truth, usually same lineage",
+      "where_to_look": "repository history, manifests, ETL input"
+    },
+    {
+      "id": "lod",
+      "title": "Other LoD or dated model",
+      "answers": "Did the part exist at that epoch?",
+      "suitable_when": "Match persistent identity, generalisation level, capture date and local frame",
+      "limits": "Generalisation can omit details and share the same source",
+      "where_to_look": "parent model, archived deliveries"
+    },
+    {
+      "id": "bim",
+      "title": "IFC or BIM",
+      "answers": "Which part, opening or storey was designed?",
+      "suitable_when": "GlobalId crosswalk, placement chain, unit, survey tie and revision",
+      "limits": "Design, construction and survey may differ, verify as-built status",
+      "where_to_look": "IFC files, mapping logs, CDE index"
+    },
+    {
+      "id": "register",
+      "title": "Cadastre or building register",
+      "answers": "Is the parcel, use, ID or footprint authoritative for this date?",
+      "suitable_when": "Validity interval, parcel linkage, legal boundary definition and map scale",
+      "limits": "Legal extent cannot prove roof or internal volume",
+      "where_to_look": "registry extract, feature service, spatial database"
+    },
+    {
+      "id": "sat",
+      "title": "Satellite",
+      "answers": "Was a large structure visible or changed?",
+      "suitable_when": "Native footprint pixels sufficient to separate alternatives, cloud-free target epoch, sensor geometry",
+      "limits": "Single view cannot prove height or facade details, off-nadir displacement",
+      "where_to_look": "STAC Item, image footprint and scene metadata"
+    },
+    {
+      "id": "air",
+      "title": "Aerial photos",
+      "answers": "Is a roof break or missing wing visible?",
+      "suitable_when": "Original image scale, flight time and exterior orientation, stereo overlap for depth",
+      "limits": "Tree cover, shadows, single image depth ambiguity",
+      "where_to_look": "flight strips, stereo pairs, camera logs"
+    },
+    {
+      "id": "ortho",
+      "title": "Orthophoto",
+      "answers": "Is a plan outline plausible?",
+      "suitable_when": "Check ground rectification, native GSD, mosaic seam dates and building lean",
+      "limits": "Roof displacement can mimic offsets, no independent Z",
+      "where_to_look": "raster catalog, WCS, GeoTIFF metadata"
+    },
+    {
+      "id": "true",
+      "title": "True orthophoto",
+      "answers": "Does the visible roof edge agree in XY?",
+      "suitable_when": "Check DSM epoch, actual view coverage and seam quality against control",
+      "limits": "Occlusion fill and shared DSM can manufacture apparent agreement",
+      "where_to_look": "orthomosaic lineage and source tiles"
+    },
+    {
+      "id": "oblique",
+      "title": "Oblique imagery",
+      "answers": "Where does a roof meet a wall or opening?",
+      "suitable_when": "Calibrated views, projected control residual, effective facade pixels and usable angles",
+      "limits": "Occlusion at eaves, perspective, one ray lacks depth",
+      "where_to_look": "oriented imagery index, flight poses"
+    },
+    {
+      "id": "street",
+      "title": "Street imagery",
+      "answers": "Which bay, entry or window is visible?",
+      "suitable_when": "Verify actual facade by projection, camera intrinsics and pose, capture date and readable detail",
+      "limits": "Vehicle GPS alone can select the wrong building, no unseen back or roof inference",
+      "where_to_look": "panorama index, texture provenance, capture track"
+    },
+    {
+      "id": "als",
+      "title": "Airborne LiDAR",
+      "answers": "Is there a roof plane, ridge or elevation step?",
+      "suitable_when": "Classified returns with local spacing resolving the feature, strip alignment and Z control",
+      "limits": "Sparse facade returns and no returns under occlusion, shared flight bias",
+      "where_to_look": "LAS/LAZ, COPC, tile footprints and survey report"
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile mapping cloud",
+      "answers": "Does a facade or recess have measurable depth?",
+      "suitable_when": "Trajectory and boresight, local sampling across both edges, registration controls",
+      "limits": "Cars, vegetation and drift, same rig images correlated",
+      "where_to_look": "trajectory, E57/LAZ and block index"
+    },
+    {
+      "id": "tls",
+      "title": "Terrestrial laser scanning",
+      "answers": "Does a joint or opening exist in 3D?",
+      "suitable_when": "Station network adjustment, incidence and spacing near edge, independent control",
+      "limits": "Glass, grazing incidence and hidden faces, no whole-building inference",
+      "where_to_look": "scan stations and registration report"
+    },
+    {
+      "id": "photo",
+      "title": "Photogrammetric cloud",
+      "answers": "Do multiple views support a 3D surface?",
+      "suitable_when": "Baseline, image overlap, match confidence and independent check points",
+      "limits": "Smooth surfaces, glass and interpolation, dependent on parent photos",
+      "where_to_look": "dense matching project and camera bundle"
+    },
+    {
+      "id": "dsm",
+      "title": "DSM",
+      "answers": "Does a top elevation disagree?",
+      "suitable_when": "Cell footprint and height error resolve target step, check interpolation and acquisition",
+      "limits": "Can include vegetation, one Z per cell, correlated with generating cloud",
+      "where_to_look": "surface raster catalog and processing lineage"
+    },
+    {
+      "id": "dtm",
+      "title": "DTM",
+      "answers": "Is base height plausible relative to ground?",
+      "suitable_when": "Bare earth classification, nearby ground coverage, vertical datum and breaklines",
+      "limits": "Interpolated ground under buildings, basements or bridges can be intentional",
+      "where_to_look": "terrain service, classified ground returns"
+    },
+    {
+      "id": "meta",
+      "title": "Survey and acquisition metadata",
+      "answers": "Are frames, dates, units and sources comparable?",
+      "suitable_when": "Per-object epoch, axes, units, transforms, vertical datum, uncertainty and lineage",
+      "limits": "Declarations may be wrong, cannot prove shape alone",
+      "where_to_look": "sidecars, STAC assets, logs, survey control"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    }
+  ]
+}

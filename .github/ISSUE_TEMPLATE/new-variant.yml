@@ -1,0 +1,42 @@
+name: New defect variant
+description: A form of a known defect that the Atlas does not list
+labels: [variant]
+body:
+  - type: textarea
+    id: defect
+    attributes:
+      label: Closest defect id
+      description: "For example GE_S_NOT_CLOSED"
+    validations:
+      required: true
+  - type: textarea
+    id: variant
+    attributes:
+      label: What is different
+      description: "How it differs from the variants already listed, in one or two sentences"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: "Tool, exact version, parameters and the original report. Smallest file that shows it."
+    validations:
+      required: true
+  - type: textarea
+    id: repair
+    attributes:
+      label: What happened when it was repaired
+      description: "Leave empty if not tried"
+    validations:
+      required: false
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Before sending
+      options:
+        - label: I searched the Atlas and the open issues.
+          required: true
+        - label: Nothing here is private, and I may share the attached files.
+          required: true
+        - label: This issue was written by an agent. The person it works for agreed to send it.

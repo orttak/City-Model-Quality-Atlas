@@ -1,0 +1,56 @@
+{
+  "type": "guide",
+  "id": "guide:SE-bldg:AB-AMH",
+  "defect": "SE-bldg:AB-AMH",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Unit, datum, definition or terrain mismatch",
+      "action": "Restore measured attribute or documented transform",
+      "precondition": "Compare same height definition at same date against control",
+      "avoid": "No Z shift until reference surfaces and datums match",
+      "check_after": "Compare independent residuals, extrema and ground clearance",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "als",
+        "dsm",
+        "dtm",
+        "bim",
+        "register",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/SE-bldg_AB-AMH.json",
+      "type": "application/json",
+      "title": "measuredHeight differs from the geometry"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

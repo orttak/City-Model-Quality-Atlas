@@ -1,0 +1,88 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_SU_PARTIAL_EDGE",
+  "id_status": "proposed",
+  "title": "Neighbours share only part of an edge",
+  "definition": "Neighbouring polygons share only part of an edge, or touch or cross along a line that is not a common edge.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "surface aggregate",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:MultiSurface",
+    "gml:CompositeSurface",
+    "gml:Solid"
+  ],
+  "variants": [
+    {
+      "id": "t-junction-extra-vertex",
+      "title": "Extra vertex on a common edge",
+      "description": "Only one of two neighbours has the vertex."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:GE_SU_POINT_TOUCH",
+      "difference": "A vertex on a neighbour's edge or face, or an edge shared only in part.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "kit-gmltoolbox",
+      "code": "MULTISURFACE_IRREGULAR_LINE_TOUCH_INTERSECT",
+      "text": "partial edge",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "QIE/i304_1",
+      "link": "observed",
+      "variant": "t-junction-extra-vertex",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i304_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/v012",
+      "link": "observed",
+      "variant": "t-junction-extra-vertex",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/v012/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_SU_PARTIAL_EDGE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_SU_POINT_TOUCH.json",
+      "type": "application/json",
+      "title": "T-junction: vertex on a neighbour's edge or face"
+    }
+  ]
+}

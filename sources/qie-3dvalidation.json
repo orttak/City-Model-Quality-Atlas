@@ -1,0 +1,27 @@
+{
+  "type": "source",
+  "id": "qie-3dvalidation",
+  "title": "Unit tests of the OGC QIE, experiment 2",
+  "version": "commit 71cd42a106",
+  "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "nothing; files are referenced by commit and SHA-256",
+    "note": "No licence stated in the repository."
+  },
+  "codes": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

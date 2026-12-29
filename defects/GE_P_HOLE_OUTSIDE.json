@@ -1,0 +1,183 @@
+{
+  "type": "defect",
+  "id": "GE_P_HOLE_OUTSIDE",
+  "id_status": "ogc",
+  "title": "Hole outside its polygon",
+  "definition": "An inner ring lies completely outside the outer ring.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "polygon",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon"
+  ],
+  "variants": [
+    {
+      "id": "fully-outside",
+      "title": "Hole completely outside",
+      "description": "The hole does not touch its polygon."
+    },
+    {
+      "id": "outside-touching",
+      "title": "Hole outside, touching the outline",
+      "description": "The hole lies outside but shares a point with the outer ring."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_P_INTERSECTION_RINGS",
+      "difference": "Crossing: the hole is partly inside. Outside: no part of it is inside. CityDoctor reports a hole that is partly outside as intersecting rings.",
+      "basis": "measured"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "hasHoleOutside",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no: no rule, and the value was never true"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Polyr3pair206",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "CityDoctor needs every vertex of the hole outside; partly outside holes go to INTERSECTING_RINGS"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_HOLE_OUTSIDE",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "CityDoctor needs every vertex of the hole outside; partly outside holes go to INTERSECTING_RINGS"
+    },
+    {
+      "source": "citydoctor",
+      "code": "P_HOLE_OUTSIDE",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "CityDoctor needs every vertex of the hole outside; partly outside holes go to INTERSECTING_RINGS"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "POLYGON_VOID_ERROR",
+      "text": "polygon void error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "broader"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_P_HOLE_OUTSIDE",
+      "text": "hole outside",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_P_HOLE_OUTSIDE",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "206",
+      "text": "HOLE_OUTSIDE",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "relation": "same",
+      "note": "renamed INNER_RING_OUTSIDE in v1.1"
+    },
+    {
+      "source": "val3dity",
+      "code": "206",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "CityDoctor needs every vertex of the hole outside; partly outside holes go to INTERSECTING_RINGS"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0004-T0001",
+      "link": "label",
+      "variant": "fully-outside",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0004-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/i206_1",
+      "link": "label",
+      "variant": "fully-outside",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i206_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/206",
+      "link": "label",
+      "variant": "fully-outside",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/206/fixture.json"
+    },
+    {
+      "fixture": "V3D/206_1",
+      "link": "label",
+      "variant": "outside-touching",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/206_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_P_HOLE_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_INTERSECTION_RINGS.json",
+      "type": "application/json",
+      "title": "Rings of a polygon intersect"
+    }
+  ]
+}

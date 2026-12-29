@@ -1,0 +1,37 @@
+{
+  "type": "requirement",
+  "id": "CO-core:Core-007",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "8.3.3 (1)",
+  "module": "core",
+  "citygml_classes": [
+    "core:ImplicitRepresentationPropertyType"
+  ],
+  "violated_when": "An implicit geometry of a feature is given by a property that is not of the type ImplicitRepresentationPropertyType.",
+  "wording": "own words, not the text of the standard",
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-core:Core-007",
+      "text": "implicit_extension",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    }
+  ]
+}

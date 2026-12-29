@@ -1,0 +1,135 @@
+{
+  "type": "fixture",
+  "id": "V3D/104_1",
+  "role": "defect",
+  "description": "Unit cube; two of three triangles of the top face are bundled into one ring.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_SELF_INTERSECTION",
+      "variant": "merged-triangles",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/104_1.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/104_1.poly",
+    "sha256": "b493909a7d8134f8ccf88f36e6b75a8e79acbd7b2a65b3899717ac381527917d"
+  },
+  "availability": "included",
+  "expected": "104 R_SELF_INTERSECTION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "104x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_R_SELF_INTERSECTIONx1 SE_POLYGON_WITHOUT_SURFACEx8",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "location": {
+    "faces": [
+      0
+    ],
+    "edges": [
+      [
+        [
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    ],
+    "basis": "report of val3dity 2.7.0 and CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "104_1.poly",
+      "role": "geometry",
+      "sha256": "b493909a7d8134f8ccf88f36e6b75a8e79acbd7b2a65b3899717ac381527917d",
+      "bytes": 307
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "7bd87f144897ce5327baf26483fecc7275cdf4c733623ead4f98511c1d52fa12",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        8,
+        28
+      ],
+      "new_vertex_positions": 16,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.5746,
+          1.5721,
+          1.5906
+        ]
+      ],
+      "operations": {
+        "104 RING_SELF_INTERSECTION": 1,
+        "307 POLYGON_WRONG_ORIENTATION": 1,
+        "303 NON_MANIFOLD_CASE": 49,
+        "1001 Global alpha wrap on points": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

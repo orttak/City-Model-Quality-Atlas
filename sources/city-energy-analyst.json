@@ -1,0 +1,182 @@
+{
+  "type": "source",
+  "id": "city-energy-analyst",
+  "title": "City Energy Analyst",
+  "version": "commit 32cd05d4c6",
+  "url": "https://github.com/architecture-building-systems/CityEnergyAnalyst",
+  "licence": {
+    "spdx": "MIT",
+    "commercial_use": "yes",
+    "material_in_atlas": "input checks in own words"
+  },
+  "codes": [
+    {
+      "text": "non-polygon, empty or invalid footprint",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "one input check bundles non-polygon, empty and invalid footprints; shapefile input"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "overlap in plan and height",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BU-OVERLAP",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "footprints with heights (2.5D), not solids"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "terrain extent misses footprint",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BU-TERRAIN_MISMATCH",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "another condition: the terrain raster does not cover the footprint"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "blank, duplicate or unsafe building name",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:BU-DUPLICATE_BUILDING_ID",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "one input check bundles blank, duplicate and unsafe building names; shapefile input"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "missing envelope properties",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "input rule of a simulation tool"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "negative height",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "one example rule"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "implausible storey",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "one example rule"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "use fractions disagree",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "one example rule"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "basement floor count and depth conflict",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "input rule of a simulation tool; shapefile input"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "void deck exceeds floor or height limits",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "input rule of a simulation tool; shapefile input"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "floor count, minimum levels or surroundings height",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "input rule of a simulation tool; shapefile input"
+        }
+      ],
+      "code": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

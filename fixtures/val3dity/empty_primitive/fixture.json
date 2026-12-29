@@ -1,0 +1,68 @@
+{
+  "type": "fixture",
+  "id": "V3D/empty_primitive",
+  "role": "defect",
+  "description": "Composite solid in which one solid is empty.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE_G_EMPTY",
+      "variant": "empty-solid",
+      "link": "label",
+      "note": "label in the upstream test suite"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_empty/empty_primitive.json",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_empty/empty_primitive.json",
+    "sha256": "67be8fae30d86f5c87f438350b35a06f33228454a66d042c737a8306d372d9f7"
+  },
+  "availability": "included",
+  "expected": "val3dity test suite: 902",
+  "files": [
+    {
+      "path": "empty_primitive.json",
+      "role": "geometry",
+      "sha256": "67be8fae30d86f5c87f438350b35a06f33228454a66d042c737a8306d372d9f7",
+      "bytes": 708
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE_G_EMPTY.json",
+      "type": "application/json",
+      "title": "Empty geometry"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

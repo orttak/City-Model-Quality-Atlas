@@ -1,0 +1,117 @@
+{
+  "type": "defect",
+  "id": "SE-bldg:WS-FN",
+  "id_status": "ogc",
+  "title": "WallSurface is not vertical",
+  "definition": "A WallSurface is not vertical (normal z not near zero).",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ThematicClassificationCorrectness"
+  },
+  "citygml_classes": [
+    "bldg:WallSurface"
+  ],
+  "variants": [
+    {
+      "id": "sloped",
+      "title": "Sloped WallSurface",
+      "description": "Sloped WallSurface."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-bldg:BS-WRONG_TYPE",
+      "difference": "As for the roof: the direction is a hint, the true type needs evidence.",
+      "basis": "upstream"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "wallSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_NOT_WALL",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "limits 45 and 135 degrees; not raised for a roof labelled wall in the test"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SEM_BS_NOT_WALL",
+      "versions": "history, older spelling of SE_BS_NOT_WALL",
+      "kind": "check",
+      "relation": "same_conditional"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_SE_BS_IS_WALL",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "SE-bldg:WS-FN",
+      "text": "nz near zero",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "T-bldg-01",
+      "text": "boundary classification",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/05_roof_called_wall",
+      "link": "implied",
+      "variant": "sloped",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/05_roof_called_wall/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/SE-bldg_WS-FN.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    }
+  ]
+}

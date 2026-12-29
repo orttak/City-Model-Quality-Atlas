@@ -1,0 +1,100 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-bldg:OP-OUTSIDE_SURFACE",
+  "id_status": "proposed",
+  "title": "Opening outside its surface",
+  "definition": "An opening lies partly or wholly outside the boundary surface that holds it.",
+  "category": {
+    "domain": "geometry",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "bldg:Window",
+    "bldg:Door",
+    "bldg:_BoundarySurface"
+  ],
+  "decidable_from": "observation",
+  "variants": [
+    {
+      "id": "window-off-wall",
+      "title": "Window away from its wall",
+      "description": "The window lies outside the wall that holds it."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:GE-bldg:OP-NO_SHARED_BOUNDARY",
+      "difference": "The opening lies outside its surface, or it lies there but shares no boundary line (LoD4).",
+      "basis": "definition"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-bldg:BU-008",
+      "relation": "related",
+      "note": "the requirement asks that an opening in a surface is also a hole of that surface"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "No tool of this research detects the defect",
+      "basis": "measured",
+      "evidence": "sem_codes/result.csv"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L-bldg-03",
+      "text": "opening outside host",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/13_window_outside_wall",
+      "link": "label",
+      "variant": "window-off-wall",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/13_window_outside_wall/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-bldg_OP-OUTSIDE_SURFACE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-008.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-008 (OGC 12-019 (CityGML 2.0), 10.3.9 (8))"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE-bldg_OP-NO_SHARED_BOUNDARY.json",
+      "type": "application/json",
+      "title": "Opening without shared boundary"
+    }
+  ]
+}

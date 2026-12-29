@@ -1,0 +1,50 @@
+{
+  "type": "requirement",
+  "id": "CO-bldg:BU-005",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.3.9 (5)",
+  "module": "building",
+  "citygml_classes": [
+    "bldg:lodXMultiCurve"
+  ],
+  "violated_when": "Curve parts of the building shell (lodXMultiCurve) are used for a building that has LoD1 only.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+      "relation": "breaks_part",
+      "note": "no curve parts of the shell when the building has LoD1 only"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-005",
+      "text": "shell_curves",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
+      "type": "application/json",
+      "title": "Object type not allowed in this LoD"
+    }
+  ]
+}

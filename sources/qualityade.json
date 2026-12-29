@@ -1,0 +1,508 @@
+{
+  "type": "source",
+  "id": "qualityade",
+  "title": "QualityADE",
+  "version": "schema versions 0.1 to 2.0.0, commit 6169879a73",
+  "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/qualityade",
+  "licence": {
+    "spdx": "Apache-2.0",
+    "commercial_use": "yes",
+    "material_in_atlas": "codes"
+  },
+  "codes": [
+    {
+      "code": "R_GE_R_TOO_FEW_POINTS",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_R_CONSECUTIVE_POINTS_SAME",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_R_NOT_CLOSED",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_SELF_INTERSECTION",
+      "text": "type EDGE_INTERSECTION",
+      "versions": "QualityADE 1.0.0 and 2.0.0",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "sub-type: two edges of the ring cross"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_SELF_INTERSECTION",
+      "text": "type VERTEX_TOUCHES_EDGE",
+      "versions": "QualityADE 1.0.0 and 2.0.0",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "sub-type: a point of the ring lies on another edge"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_SELF_INTERSECTION",
+      "text": "type DUPLICATE_POINT",
+      "versions": "QualityADE 1.0.0 and 2.0.0",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "sub-type: a point is used twice and the two are not neighbours"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_SELF_INTERSECTION",
+      "text": "type EDGE_INTERSECTS_EDGE",
+      "versions": "QualityADE 0.1 to 0.1.3",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "older name of the sub-type EDGE_INTERSECTION"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_SELF_INTERSECTION",
+      "text": "type POINT_TOUCHES_EDGE",
+      "versions": "QualityADE 0.1 to 0.1.3",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "older name of the sub-type VERTEX_TOUCHES_EDGE"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_R_SELF_INTERSECTION",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_SELF_INTERSECTION",
+      "text": "type DEGENERATED_RING",
+      "versions": "QualityADE 1.0.0 and 2.0.0 (schema in citygml4j-quality-ade 3.2.0, 4.0.0, 4.1.0; the published 2.0.0 schema is identical)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "CityDoctor reports a collapsed ring under its self-intersection code. The tolerance of this test is 0 by default, so it is switched off."
+        }
+      ]
+    },
+    {
+      "code": "R_GE_P_INTERSECTING_RINGS",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_NON_PLANAR",
+      "versions": "QualityADE 0.1 to 0.1.3 (repository commit 6169879a73)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "one code for both planarity defects; split into two codes in 0.1.4"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_P_NON_PLANAR",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_NON_PLANAR",
+      "text": "normals",
+      "versions": "QualityADE 0.1 to 0.1.3 (repository commit 6169879a73)",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "one code for both planarity defects; split into two codes in 0.1.4"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_P_NON_PLANAR",
+      "text": "normals",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_P_INTERIOR_DISCONNECTED",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_P_HOLE_OUTSIDE",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_P_INNER_RINGS_NESTED",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_P_ORIENTATION_RINGS_SAME",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_S_TOO_FEW_POLYGONS",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_S_TOO_FEW_POLYGONS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_S_NOT_CLOSED",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_S_NON_MANIFOLD_VERTEX",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_S_NON_MANIFOLD_EDGE",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_S_SELF_INTERSECTION",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_S_POLYGON_WRONG_ORIENTATION",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "versions": "QualityADE requirement id, 0.1.4 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SEM_ATTRIBUTE_MISSING",
+      "versions": "QualityADE 0.1 only",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "older spelling; SE_ATTRIBUTE_MISSING from 0.1.1"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_ATTRIBUTES_EXISTING",
+      "versions": "QualityADE requirement id, 0.1.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_SEM_ATTRIBUTES_EXISTING",
+      "versions": "QualityADE requirement id, 0.1 only (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SEM_ATTRIBUTE_WRONG_VALUE",
+      "versions": "QualityADE 0.1 only",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "older spelling; SE_ATTRIBUTE_WRONG_VALUE from 0.1.1"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_ATTRIBUTES_CORRECT",
+      "versions": "QualityADE requirement id, 0.1.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "R_SEM_ATTRIBUTES_CORRECT",
+      "versions": "QualityADE requirement id, 0.1 only (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the requirement whose violation is this error"
+        }
+      ]
+    },
+    {
+      "code": "SE_ATTRIBUTE_INVALID",
+      "text": "QualityADE",
+      "versions": "QualityADE from 1.0.0",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_NOT_ALLOWED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "added to the schema in 1.0.0 together with the requirement R_SE_ATTRIBUTES_VALID"
+        }
+      ]
+    },
+    {
+      "code": "R_SE_ATTRIBUTES_VALID",
+      "versions": "QualityADE 1.0.0 and 2.0.0, requirement id not in CityDoctor's own list",
+      "kind": "requirement_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_NOT_ALLOWED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a requirement id, not an error code: the requirement behind SE_ATTRIBUTE_INVALID"
+        }
+      ]
+    },
+    {
+      "text": "SE_[A-Z0-9_]+ in the element SemanticError",
+      "versions": "QualityADE 2.0.0, open list",
+      "kind": "code",
+      "note": "a carrier for semantic codes outside the closed list; the validation plan gives the meaning. This is how SE_BS codes can be written since 2.0.0.",
+      "code": null,
+      "maps_to": []
+    },
+    {
+      "text": "ST_[A-Z0-9_]+ in the element SpatialTopologyError",
+      "versions": "QualityADE 2.0.0, open list",
+      "kind": "code",
+      "note": "a carrier for spatial topology codes such as ST_FEATURE_COLLISION; the validation plan gives the meaning",
+      "code": null,
+      "maps_to": []
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "type": "source",
+  "id": "atlas-research",
+  "title": "Own observations of the research D01 to D16",
+  "version": "2026-12-28",
+  "licence": {
+    "spdx": "MIT",
+    "commercial_use": "yes",
+    "material_in_atlas": "own work"
+  },
+  "codes": [
+    {
+      "text": "semantic loss after merge",
+      "versions": "this project, report D06",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "side effect of a repair seen in D06, not a defect type of a source"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "CityJSON label index misassociation or missing values",
+      "versions": "this project, report D12",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:BS-WRONG_TYPE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a CityJSON-only cause (semantics.values index wrong or missing), seen in D12; not a defect class of its own"
+        }
+      ],
+      "code": null
+    },
+    {
+      "text": "invalid or missing ID after rewrite",
+      "versions": "this project, report D06",
+      "kind": "named_error",
+      "maps_to": [
+        {
+          "target": "ucd:RI-gml:ID-MISSING",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "side effect of a repair seen in D06, not a defect type of a source"
+        }
+      ],
+      "code": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

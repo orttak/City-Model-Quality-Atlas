@@ -1,0 +1,274 @@
+{
+  "type": "defect",
+  "id": "GE_R_CONSECUTIVE_POINTS_SAME",
+  "id_status": "ogc",
+  "title": "Repeated neighbouring point in a ring",
+  "definition": "Two consecutive points of a ring are the same, or closer than the snapping tolerance.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "ring",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:LinearRing"
+  ],
+  "decidable_from": "file",
+  "variants": [
+    {
+      "id": "identical-neighbours",
+      "title": "Identical neighbours",
+      "description": "The same position is written twice in a row."
+    },
+    {
+      "id": "near-neighbours",
+      "title": "Neighbours closer than a tolerance",
+      "description": "Two neighbours are different but closer than the snapping tolerance. The verdict depends on that tolerance."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_R_TOO_FEW_POINTS",
+      "difference": "A repeated point can leave a ring with fewer than three different points; then both conditions hold and tools report only one of them.",
+      "basis": "measured",
+      "evidence": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005"
+    },
+    {
+      "defect": "GE_R_SELF_INTERSECTION",
+      "difference": "Neighbours that coincide are a repeated point. The same position used twice with other points between is a self-intersection.",
+      "basis": "definition"
+    },
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "difference": "Two near neighbours may be reported as an open shell when the tool does not snap them.",
+      "basis": "measured",
+      "evidence": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "Three sources, three tolerances: 0.0001 m, 0.001 m, 0.01 m. A point pair 5 mm apart is an error for PLATEAU only",
+      "basis": "measured",
+      "evidence": "D06 section 4"
+    },
+    {
+      "observation": "A pair between 0.0001 and 0.001 m apart is reported by val3dity (102) and not by CityDoctor",
+      "basis": "upstream",
+      "evidence": "follows from the two tolerances; no fixture lies in that range. Line added after the read test, case 5"
+    },
+    {
+      "observation": "LR-0002-T0004 is labelled 102; both validators report a shell that is not closed",
+      "basis": "measured",
+      "evidence": "matrix.csv"
+    },
+    {
+      "observation": "val3dity snap 0.001 -> 0.01 m turns fold cases (204, 104) into 102",
+      "basis": "measured",
+      "evidence": "D06 section 4"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "consecutiveSamePoints",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "aigid",
+      "code": null,
+      "text": "point spacing on round pillar",
+      "versions": "article with three examples, as cited in D10",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "a case: dense points on a round pillar fall under the 0.01 m rule of L07"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Ringr3pair102",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "tolerance: val3dity snap_tol 0.001 m, CityDoctor minVertexDistance 0.0001 m; the two are not the same operation"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "tolerance: val3dity snap_tol 0.001 m, CityDoctor minVertexDistance 0.0001 m; the two are not the same operation"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_TINY_EDGE",
+      "versions": "2020-09-30 to 2021-03-03 (first open-source release)",
+      "kind": "check",
+      "relation": "related",
+      "note": "a constant without a check class. A tiny edge is two neighbouring points closer than a tolerance."
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_CONSECUTIVE_POINTS_SAME",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_B_POINTS_DEDUPLICATED",
+      "versions": "0.4.1",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "tolerance: val3dity snap_tol 0.001 m, CityDoctor minVertexDistance 0.0001 m; the two are not the same operation"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CP-DUPPOINT",
+      "text": "Duplicate / repeated point",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "broader",
+      "note": "OGC 16-064r1 table 1, comment 1: CP_DUPPOINT finds repeated points that are neighbours and that are not; tolerance 0.01 m (Wagner et al. 2015)"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "RING_DOUBLE_POINTS",
+      "text": "ring double points",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "neighbouring points closer than the minimum point distance (Geometrie.cpp 12387); a warning in the tool"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "text": "consecutive points same",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau-61",
+      "code": "TOPOLOGICAL_DUPLICATION_POINT_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "relation": "related",
+      "note": "a sub-code of the topology check of the road generator; the report states no distance and not whether only neighbours count"
+    },
+    {
+      "source": "plateau",
+      "code": "L07",
+      "text": "near consecutive vertices",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "0.01 m; also for gml:LineString; buildings converted from BIM are exempt"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_R_CONSECUTIVE_POINTS_SAME",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "102",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "tolerance: val3dity snap_tol 0.001 m, CityDoctor minVertexDistance 0.0001 m; the two are not the same operation"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0001",
+      "link": "label",
+      "variant": "identical-neighbours",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0001/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004",
+      "link": "label",
+      "variant": "near-neighbours",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005",
+      "link": "described",
+      "variant": "identical-neighbours",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005/fixture.json"
+    },
+    {
+      "fixture": "QIE/i102_1",
+      "link": "label",
+      "variant": "identical-neighbours",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i102_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/102",
+      "link": "label",
+      "variant": "identical-neighbours",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/102/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_R_CONSECUTIVE_POINTS_SAME.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_TOO_FEW_POINTS.json",
+      "type": "application/json",
+      "title": "Ring with too few points"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    }
+  ]
+}

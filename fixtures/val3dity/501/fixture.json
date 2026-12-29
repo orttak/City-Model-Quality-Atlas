@@ -1,0 +1,68 @@
+{
+  "type": "fixture",
+  "id": "V3D/501",
+  "role": "defect",
+  "description": "Three cubes in a row; two overlap by 1 cm.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE_CS_INTERSECTION_SOLIDS",
+      "variant": "small-overlap",
+      "link": "label",
+      "note": "label in the upstream test suite"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_specific/501.json",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_specific/501.json",
+    "sha256": "4f1defa2e411f81cbb8d6a9c3bd0d5dd44769036f8468fddf96d4c3731023198"
+  },
+  "availability": "included",
+  "expected": "val3dity test suite: 501",
+  "files": [
+    {
+      "path": "501.json",
+      "role": "geometry",
+      "sha256": "4f1defa2e411f81cbb8d6a9c3bd0d5dd44769036f8468fddf96d4c3731023198",
+      "bytes": 823
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE_CS_INTERSECTION_SOLIDS.json",
+      "type": "application/json",
+      "title": "Solids of a composite overlap"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

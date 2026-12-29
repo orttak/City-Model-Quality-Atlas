@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i104_1",
+  "role": "defect",
+  "description": "Cube whose top face is a bow tie.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_SELF_INTERSECTION",
+      "variant": "bow-tie",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i104_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i104_1.gml",
+    "sha256": "f44b123cd5911661a2316e8fc557360b57495298a3986f3b9a8d8b2933db6dab"
+  },
+  "availability": "reference_only",
+  "expected": "104 R_SELF_INTERSECTION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "104x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_R_SELF_INTERSECTIONx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Defect concept: what is wrong, independent of any tool",
+  "type": "object",
+  "required": [
+    "type",
+    "id",
+    "id_status",
+    "title",
+    "definition",
+    "category",
+    "citygml_classes"
+  ],
+  "properties": {
+    "type": {
+      "const": "defect"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/defect_id"
+    },
+    "id_status": {
+      "enum": [
+        "ogc",
+        "proposed"
+      ],
+      "description": "ogc = code of the OGC Quality Interoperability Experiment (OGC 16-064r1). proposed = id of this project; the prefix ucd: may still change."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "object",
+      "required": [
+        "domain",
+        "kind",
+        "level"
+      ],
+      "properties": {
+        "domain": {
+          "enum": [
+            "geometry",
+            "semantics",
+            "schema",
+            "referential integrity"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "level": {
+          "type": "string",
+          "minLength": 1
+        },
+        "iso19157_element": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "citygml_classes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "decidable_from": {
+      "enum": [
+        "file",
+        "source",
+        "observation"
+      ],
+      "description": "What settles the finding and its correction. file = the file alone; source = the data the model was made from; observation = a measurement or picture of the real building."
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "distinguish_from": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "defect",
+          "difference",
+          "basis"
+        ],
+        "properties": {
+          "defect": {
+            "$ref": "common.schema.json#/$defs/defect_id"
+          },
+          "difference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "$ref": "common.schema.json#/$defs/basis"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "requirement",
+          "relation"
+        ],
+        "properties": {
+          "requirement": {
+            "$ref": "common.schema.json#/$defs/requirement_id"
+          },
+          "relation": {
+            "enum": [
+              "breaks",
+              "breaks_part",
+              "related"
+            ]
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "tool_disagreements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "observation",
+          "basis"
+        ],
+        "properties": {
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "$ref": "common.schema.json#/$defs/basis"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "open_question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "codes_in_sources": {
+      "$ref": "common.schema.json#/$defs/codes_in_sources"
+    },
+    "fixtures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "fixture",
+          "link",
+          "availability",
+          "repaired_versions",
+          "scene",
+          "href"
+        ],
+        "properties": {
+          "fixture": {
+            "type": "string",
+            "minLength": 1
+          },
+          "link": {
+            "type": "string",
+            "minLength": 1
+          },
+          "availability": {
+            "type": "string",
+            "minLength": 1
+          },
+          "repaired_versions": {
+            "type": "integer"
+          },
+          "scene": {
+            "type": "boolean"
+          },
+          "href": {
+            "type": "string",
+            "minLength": 1
+          },
+          "variant": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "Generated by tools/atlas.py build; do not edit."
+    },
+    "links": {
+      "$ref": "common.schema.json#/$defs/links"
+    }
+  },
+  "additionalProperties": false
+}

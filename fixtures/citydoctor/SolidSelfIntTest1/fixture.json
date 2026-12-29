@@ -1,0 +1,52 @@
+{
+  "type": "fixture",
+  "id": "HFT/SolidSelfIntTest1",
+  "role": "unlabelled",
+  "description": "No description and no expected result upstream.",
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SolidSelfIntTest1.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SolidSelfIntTest1.gml",
+    "sha256": "4b2560ea88278b5446341289a41c057453acc0620a9f4d45f041e60e034d7d4f"
+  },
+  "availability": "reference_only",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "valid",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Origin of the geometry not stated in the file, or no defect described. Not copied."
+  },
+  "demonstrates": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    }
+  ]
+}

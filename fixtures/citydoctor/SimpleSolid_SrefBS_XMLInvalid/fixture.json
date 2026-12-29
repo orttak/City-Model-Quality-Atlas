@@ -1,0 +1,68 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS_XMLInvalid",
+  "role": "defect",
+  "description": "Gabled house with properties in the wrong order.",
+  "demonstrates": [
+    {
+      "defect": "ucd:SC-core:CM-SCHEMA_INVALID",
+      "variant": "wrong-element-order",
+      "link": "described",
+      "note": "described in the header comment of the file"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS_XMLInvalid.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS_XMLInvalid.gml",
+    "sha256": "2d035ea2a8e9987018458d5b46acd70fde18aee704e440720968ed4924bafb47"
+  },
+  "availability": "included",
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS_XMLInvalid.gml",
+      "role": "geometry",
+      "sha256": "2d035ea2a8e9987018458d5b46acd70fde18aee704e440720968ed4924bafb47",
+      "bytes": 7198
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_SC-core_CM-SCHEMA_INVALID.json",
+      "type": "application/json",
+      "title": "Document not schema-valid"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

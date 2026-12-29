@@ -1,0 +1,81 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_CS_DISCONNECTED_SOLIDS",
+  "id_status": "proposed",
+  "title": "Disconnected solid in a composite",
+  "definition": "A solid of a composite solid is not connected to the others.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "composite solid",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:CompositeSolid"
+  ],
+  "variants": [
+    {
+      "id": "detached-solid",
+      "title": "Detached solid",
+      "description": "One member does not touch the others."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "autor3pair",
+      "code": "SolidIr3pair503",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "repair routine named after the val3dity code"
+    },
+    {
+      "source": "sig3d",
+      "code": null,
+      "text": "point or line-only contact of members",
+      "versions": "Modeling Guide part 1 v0.7.x, part 2 v2.0.1",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "val3dity 503 asks that the union of the solids is one volume (CompositeSolid.cpp 167 to 187); solids that meet only in a line or a point do not give one. With an overlap tolerance above zero the solids are widened first."
+    },
+    {
+      "source": "val3dity",
+      "code": "503",
+      "text": "disconnected solids",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "V3D/503",
+      "link": "label",
+      "variant": "detached-solid",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/val3dity/503/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_CS_DISCONNECTED_SOLIDS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

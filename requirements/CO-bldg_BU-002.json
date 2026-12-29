@@ -1,0 +1,38 @@
+{
+  "type": "requirement",
+  "id": "CO-bldg:BU-002",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.3.9 (2)",
+  "module": "building",
+  "citygml_classes": [
+    "bldg:lod0FootPrint",
+    "bldg:lod0RoofEdge"
+  ],
+  "violated_when": "A lod0 footprint or roof edge has no 3D coordinates, or the points of one of its surfaces do not all have the same height.",
+  "wording": "own words, not the text of the standard",
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-002",
+      "text": "footprint_or_roof_edge",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    }
+  ]
+}

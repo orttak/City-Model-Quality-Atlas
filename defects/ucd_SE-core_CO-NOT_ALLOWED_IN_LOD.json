@@ -1,0 +1,169 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+  "id_status": "proposed",
+  "title": "Object type not allowed in this LoD",
+  "definition": "An object type is used in a LoD in which it is not allowed.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "any feature"
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-bldg:BU-004",
+      "relation": "breaks_part",
+      "note": "no boundary surfaces when the building has LoD1 only"
+    },
+    {
+      "requirement": "CO-bldg:BU-005",
+      "relation": "breaks_part",
+      "note": "no curve parts of the shell when the building has LoD1 only"
+    },
+    {
+      "requirement": "CO-bldg:BU-006",
+      "relation": "breaks_part",
+      "note": "no outer installation when the building has LoD1 only; the requirement also holds a modelling guideline that cannot be tested"
+    },
+    {
+      "requirement": "CO-bldg:BU-008",
+      "relation": "breaks_part",
+      "note": "no opening on a boundary surface that has LoD2 only"
+    },
+    {
+      "requirement": "CO-bldg:BU-009",
+      "relation": "breaks_part",
+      "note": "no room when the building has LoD1 to LoD3 only"
+    },
+    {
+      "requirement": "CO-bldg:BU-010",
+      "relation": "breaks_part",
+      "note": "no interior installation when the building has LoD1 to LoD3 only"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-004",
+      "text": "boundary_XLinks",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "narrower",
+      "note": "no boundary surfaces when the building has LoD1 only"
+    },
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-005",
+      "text": "shell_curves",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "narrower",
+      "note": "no curve parts of the shell when the building has LoD1 only"
+    },
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-006",
+      "text": "outer_installation",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "narrower",
+      "note": "no outer installation when the building has LoD1 only; the requirement also holds a modelling guideline that cannot be tested"
+    },
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-008",
+      "text": "opening_LoD",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "narrower",
+      "note": "no opening on a boundary surface that has LoD2 only"
+    },
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-009",
+      "text": "room_LoD",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "narrower",
+      "note": "no room when the building has LoD1 to LoD3 only"
+    },
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-010",
+      "text": "inner_installation",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "narrower",
+      "note": "no interior installation when the building has LoD1 to LoD3 only"
+    },
+    {
+      "source": "plateau",
+      "code": "C04",
+      "text": "excess feature by LoD",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-004.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-004 (OGC 12-019 (CityGML 2.0), 10.3.9 (4))"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-005.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-005 (OGC 12-019 (CityGML 2.0), 10.3.9 (5))"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-006.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-006 (OGC 12-019 (CityGML 2.0), 10.3.9 (6))"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-008.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-008 (OGC 12-019 (CityGML 2.0), 10.3.9 (8))"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-009.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-009 (OGC 12-019 (CityGML 2.0), 10.3.9 (9))"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-010.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-010 (OGC 12-019 (CityGML 2.0), 10.3.9 (10))"
+    }
+  ]
+}

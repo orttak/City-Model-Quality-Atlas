@@ -1,0 +1,168 @@
+{
+  "type": "defect",
+  "id": "GE_P_DUPLICATED_RINGS",
+  "id_status": "ogc",
+  "title": "Duplicated rings in a polygon",
+  "definition": "Two rings of one polygon are identical.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "polygon",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon"
+  ],
+  "variants": [
+    {
+      "id": "same-hole-twice",
+      "title": "The same hole twice",
+      "description": "One inner ring is written twice."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_P_INTERSECTION_RINGS",
+      "difference": "val3dity 2.7.0 reports a duplicated ring as intersecting rings (2.2.0: duplicated rings); the class depends on the bundled GEOS version.",
+      "basis": "measured",
+      "evidence": "V3D/202"
+    },
+    {
+      "defect": "GE_P_INNER_RINGS_NESTED",
+      "difference": "CityDoctor reports identical holes as nested.",
+      "basis": "measured",
+      "evidence": "V3D/202"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "hasDuplicatedRings",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no: same reason"
+    },
+    {
+      "source": "autor3pair",
+      "code": null,
+      "versions": "1.0.0",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "val3dity 2.2.0 gives 202, 2.7.0 gives 201 for the same file: bundled GEOS changed"
+    },
+    {
+      "source": "citydoctor",
+      "code": null,
+      "text": "reported as GE_P_INNER_RINGS_NESTED",
+      "versions": "3.18.3",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "val3dity 2.2.0 gives 202, 2.7.0 gives 201 for the same file: bundled GEOS changed"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "val3dity 2.2.0 gives 202, 2.7.0 gives 201 for the same file: bundled GEOS changed"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS_SELFINTNATIVE",
+      "text": "duplicated rings",
+      "versions": "CityDoctor 1 code, OGC 16-064r1 table 1",
+      "kind": "code",
+      "relation": "related",
+      "note": "comment 2 of table 1 names duplicated rings as one special case of it"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "POLYGON_VOID_ERROR",
+      "text": "polygon void error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "broader",
+      "note": "a hole equal to the outer ring or to another hole"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_P_DUPLICATED_RINGS",
+      "text": "duplicated rings",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L13",
+      "text": "interior rings",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "identical inner rings also overlap, but L13 does not name them;"
+    },
+    {
+      "source": "val3dity",
+      "code": "202",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity 2.2.0 gives 202, 2.7.0 gives 201 for the same file: bundled GEOS changed"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "QIE/i202_1",
+      "link": "label",
+      "variant": "same-hole-twice",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i202_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/202",
+      "link": "label",
+      "variant": "same-hole-twice",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/202/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_P_DUPLICATED_RINGS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_INTERSECTION_RINGS.json",
+      "type": "application/json",
+      "title": "Rings of a polygon intersect"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_INNER_RINGS_NESTED.json",
+      "type": "application/json",
+      "title": "Nested inner rings"
+    }
+  ]
+}

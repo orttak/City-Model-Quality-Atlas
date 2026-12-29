@@ -1,0 +1,54 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:CLS-FRAGMENTED",
+  "id_status": "proposed",
+  "title": "Fragmented ClosureSurface",
+  "definition": "The polygons of one ClosureSurface form more than one connected patch.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature"
+  },
+  "citygml_classes": [
+    "bldg:ClosureSurface"
+  ],
+  "open_question": "Known from the development branch of CityDoctor only.",
+  "codes_in_sources": [
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_FRAGMENTED_CLOSURE",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_SE_BS_FRAGMENTED_CLOSURE",
+      "versions": "CityDoctor requirement id (Requirement.java, dev only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_CLS-FRAGMENTED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

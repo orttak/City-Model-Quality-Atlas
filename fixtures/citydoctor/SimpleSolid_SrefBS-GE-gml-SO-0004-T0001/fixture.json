@@ -1,0 +1,145 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001",
+  "role": "defect",
+  "description": "Gabled house with an extra wall and a slightly moved vertex; both validators stop at the planarity error.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NON_MANIFOLD_EDGE",
+      "variant": "internal-face",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001.gml",
+    "sha256": "7f83930b91d3e09bb54c494c2d766cf022dacef202b676bd8645b63e154ec3ac"
+  },
+  "availability": "included",
+  "expected": "304 S_NON_MANIFOLD_EDGE",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "203x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANEx1 SE_BS_UNFRAGMENTEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS-GE-gml-SO-0004-T0001.gml",
+      "role": "geometry",
+      "sha256": "7f83930b91d3e09bb54c494c2d766cf022dacef202b676bd8645b63e154ec3ac",
+      "bytes": 7664
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "96acc854a623300549aa3f006b39ebd121578000d804a4eb7b566492812dbaca",
+      "verdict": "valid_but_different",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        8,
+        16
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          10.0,
+          4.5
+        ],
+        [
+          3.0,
+          10.0,
+          4.5
+        ]
+      ],
+      "difference": "valid, 75.00 m3 instead of 56.25",
+      "operations": {
+        "203 NON_PLANAR_POLYGON_DISTANCE_PLANE": 1,
+        "307 POLYGON_WRONG_ORIENTATION": 1,
+        "303 NON_MANIFOLD_CASE": 49,
+        "1002 Global alpha wrap on faces": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "path": "repaired/citygmlhealer-0.4.1.gml",
+      "sha256": "7f4b73280f5614c54fc709e527806615724a5b03d9a79b0e288ce1bfe828068e",
+      "verdict": "not_valid",
+      "after": {
+        "val3dity 2.7.0": "P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+        "CityDoctor 3.18.3": "P_NON_PLANAR_POLYGON_DISTANCE_PLANE"
+      },
+      "polygons": [
+        8,
+        8
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          10.0,
+          4.5
+        ],
+        [
+          3.0,
+          10.0,
+          4.5
+        ]
+      ],
+      "difference": "not valid, 23.19 m3 instead of 56.25"
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "Non-manifold edge"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

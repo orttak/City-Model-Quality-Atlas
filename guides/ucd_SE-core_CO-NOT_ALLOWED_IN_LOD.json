@@ -1,0 +1,75 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+  "defect": "ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Encoding, missing field or reference versus import loss",
+      "action": "Recover original field, reference or occurrence",
+      "precondition": "Compare source paths and export history, identify unique intended target",
+      "avoid": "Never guess a target or erase an unresolved external link",
+      "check_after": "Parse, check unique typed targets, inbound links and round trip",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim"
+      ]
+    },
+    {
+      "alternatives": "Omission versus change, LoD filtering or misclassification",
+      "action": "Recover source feature or documented attribute",
+      "precondition": "Match IDs and epochs, distinguish generalisation from loss",
+      "avoid": "Unseen object is not proof of absence",
+      "check_after": "Check counts, duplicates, roles, relationships and independent extent",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "register",
+        "lod",
+        "bim",
+        "sat",
+        "air",
+        "true",
+        "ortho",
+        "oblique",
+        "street",
+        "als"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
+      "type": "application/json",
+      "title": "Object type not allowed in this LoD"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

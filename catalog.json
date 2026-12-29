@@ -1,0 +1,116 @@
+{
+  "type": "Catalog",
+  "id": "citygml-quality-atlas",
+  "title": "CityGML Quality Atlas",
+  "description": "Reference library on defects in CityGML building models: which defect a code stands for, how it differs from similar ones, test geometries, and what is known about its repair.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "How agents use and extend this catalogue"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Overview"
+    },
+    {
+      "rel": "index",
+      "href": "./index.json",
+      "type": "application/json",
+      "title": "All defects in one file"
+    },
+    {
+      "rel": "resolve",
+      "href": "./resolve/index.json",
+      "type": "application/json",
+      "title": "Source and code to defect or requirement"
+    },
+    {
+      "rel": "child",
+      "href": "./defects/catalog.json",
+      "type": "application/json",
+      "title": "Defects"
+    },
+    {
+      "rel": "child",
+      "href": "./requirements/catalog.json",
+      "type": "application/json",
+      "title": "Requirements"
+    },
+    {
+      "rel": "child",
+      "href": "./sources/catalog.json",
+      "type": "application/json",
+      "title": "Sources"
+    },
+    {
+      "rel": "child",
+      "href": "./guides/catalog.json",
+      "type": "application/json",
+      "title": "Guides"
+    },
+    {
+      "rel": "child",
+      "href": "./fixtures/catalog.json",
+      "type": "application/json",
+      "title": "Fixtures"
+    },
+    {
+      "rel": "schema",
+      "href": "./schemas/catalog.schema.json",
+      "type": "application/schema+json",
+      "title": "catalog.schema.json"
+    },
+    {
+      "rel": "schema",
+      "href": "./schemas/common.schema.json",
+      "type": "application/schema+json",
+      "title": "common.schema.json"
+    },
+    {
+      "rel": "schema",
+      "href": "./schemas/defect.schema.json",
+      "type": "application/schema+json",
+      "title": "defect.schema.json"
+    },
+    {
+      "rel": "schema",
+      "href": "./schemas/evidence-kinds.schema.json",
+      "type": "application/schema+json",
+      "title": "evidence-kinds.schema.json"
+    },
+    {
+      "rel": "schema",
+      "href": "./schemas/fixture.schema.json",
+      "type": "application/schema+json",
+      "title": "fixture.schema.json"
+    },
+    {
+      "rel": "schema",
+      "href": "./schemas/guide.schema.json",
+      "type": "application/schema+json",
+      "title": "guide.schema.json"
+    },
+    {
+      "rel": "schema",
+      "href": "./schemas/requirement.schema.json",
+      "type": "application/schema+json",
+      "title": "requirement.schema.json"
+    },
+    {
+      "rel": "schema",
+      "href": "./schemas/source.schema.json",
+      "type": "application/schema+json",
+      "title": "source.schema.json"
+    }
+  ]
+}

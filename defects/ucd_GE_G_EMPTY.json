@@ -1,0 +1,141 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_G_EMPTY",
+  "id_status": "proposed",
+  "title": "Empty geometry",
+  "definition": "A geometry element is present but holds no geometry: no points, no surfaces or no exterior ring.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "geometry"
+  },
+  "citygml_classes": [
+    "any gml geometry"
+  ],
+  "variants": [
+    {
+      "id": "empty-solid",
+      "title": "Empty solid in a composite",
+      "description": "One member solid has no surfaces."
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "non-polygon, empty or invalid footprint",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "related",
+      "note": "one input check bundles non-polygon, empty and invalid footprints; shapefile input"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_G_MISSING_EXTERIOR_POSLIST",
+      "text": "exterior missing",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "polygon or triangle without exterior ring"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_S_NO_VALID_GEOMETRY",
+      "text": "surface without valid geometry",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "boundary surface without geometry; the S in the code means surface, not shell"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_P_MISSING_EXTERIOR_RING",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "older code, read from its name: today GE_G_MISSING_EXTERIOR_POSLIST"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_XML_INVALID_POSLIST",
+      "text": "missing or unreadable triple",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "related",
+      "note": "the code also fires when the posList is missing"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_BP_NO_VALID_SURFACES",
+      "text": "no usable surfaces",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "related",
+      "note": "derived result: no usable surface is left after the other checks; no entry of its own"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_S_NO_VALID_POLYGONS",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "relation": "related",
+      "note": "older code, read from its name"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "NO_GEOMETRY_SPECIFIED",
+      "text": "no geometry specified",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "val3dity",
+      "code": "902",
+      "text": "empty primitive",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "val3dity",
+      "code": "906",
+      "text": "PRIMITIVE_NO_GEOMETRY",
+      "versions": "2.4.0 to 2.5.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "withdrawn after 2.5.1; 902 EMPTY_PRIMITIVE stays"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "V3D/empty_primitive",
+      "link": "label",
+      "variant": "empty-solid",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/val3dity/empty_primitive/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_G_EMPTY.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

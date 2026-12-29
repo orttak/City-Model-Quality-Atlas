@@ -1,0 +1,57 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-bldg:BU-TERRAIN_MISMATCH",
+  "id_status": "proposed",
+  "title": "Building floats above or sinks into the terrain",
+  "definition": "A building floats above the terrain or sinks into it.",
+  "category": {
+    "domain": "geometry",
+    "kind": "context",
+    "level": "feature",
+    "iso19157_element": "DQ_RelativeInternalPositionalAccuracy"
+  },
+  "citygml_classes": [
+    "bldg:Building",
+    "dem:ReliefFeature"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "terrain extent misses footprint",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "related",
+      "note": "another condition: the terrain raster does not cover the footprint"
+    },
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "above or below terrain",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-bldg_BU-TERRAIN_MISMATCH.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

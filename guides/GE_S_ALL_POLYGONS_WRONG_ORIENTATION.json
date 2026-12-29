@@ -1,0 +1,93 @@
+{
+  "type": "guide",
+  "id": "guide:GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+  "defect": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+  "evidence_level": "measured",
+  "repair_results": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 2,
+      "valid_in_both_validators_after": 2,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured"
+    },
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 1,
+      "valid_in_both_validators_after": 1,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured"
+    }
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Reversed winding versus opposite shell role",
+      "action": "Reverse only confirmed winding with dependent indices",
+      "precondition": "Propagate adjacency and distinguish cavity from exterior",
+      "avoid": "Open shell or ambiguous interior makes sign unreliable",
+      "check_after": "Check signed volume by role, shared edges, textures and normals",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "lod"
+      ]
+    },
+    {
+      "alternatives": "Gap, duplicated sheet or intentional open representation",
+      "action": "Restore matched face or subdivide shared edges",
+      "precondition": "Trace incident faces and missing references before comparing physical surface",
+      "avoid": "No inferred cap for open MultiSurface or ambiguous gap",
+      "check_after": "Check edge incidence, vertex fans, intersections, connectedness and volume",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "photo",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "\"Valid after\" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean that the result matches the real building.",
+    "All figures come from small test files. The known building is one gabled house (the SimpleSolid series). Nothing was measured on real city data.",
+    "AUTOr3pair rewrote the surface types in every run; types and ids were not compared afterwards."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "All polygons facing inward"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "type": "requirement",
+  "id": "CO-bldg:BU-016",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.3.9 (16)",
+  "module": "building",
+  "citygml_classes": [
+    "bldg:_AbstractBuilding.consistsOfBuildingPart"
+  ],
+  "violated_when": "The property consistsOfBuildingPart of a building holds both an inline BuildingPart and a reference, or neither, or its reference points to something that is not a BuildingPart.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+      "relation": "related",
+      "note": "the requirement also fixes the type of the link target, for one property"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-016",
+      "text": "inline XOR typed link for consistsOfBuildingPart",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
+      "type": "application/json",
+      "title": "Reference to the wrong type"
+    }
+  ]
+}

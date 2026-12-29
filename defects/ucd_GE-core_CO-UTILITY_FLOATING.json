@@ -1,0 +1,61 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-core:CO-UTILITY_FLOATING",
+  "id_status": "proposed",
+  "title": "Utility line without connection",
+  "definition": "A utility line object has no neighbour within the search radius, or one of its closed ends connects to no other object.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "feature"
+  },
+  "citygml_classes": [
+    "utility line modelled as a city object with ClosureSurface ends (no class in CityGML 2.0)"
+  ],
+  "open_question": "Known from the development branch of CityDoctor only. CityGML 2.0 has no utility class; the check runs on buildings and other constructions.",
+  "codes_in_sources": [
+    {
+      "source": "citydoctor",
+      "code": "ST_FLOATING_UTILITY",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citydoctor",
+      "code": "TO_FLOATING_UTILITY",
+      "versions": "history of the development branch, earlier name",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_TO_UTILITY_LINES_DISCONNECTED",
+      "versions": "CityDoctor requirement id (Requirement.java, dev only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-core_CO-UTILITY_FLOATING.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

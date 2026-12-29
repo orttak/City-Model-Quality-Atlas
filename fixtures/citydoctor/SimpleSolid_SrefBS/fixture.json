@@ -1,0 +1,80 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS",
+  "role": "control",
+  "description": "Valid gabled house, 56.25 m3; the base of the SimpleSolid series.",
+  "demonstrates": [
+    {
+      "defect": "SE-bldg:RS-PL",
+      "variant": "gable-roof-one-surface",
+      "link": "observed",
+      "note": "valid file; CityDoctor SE_BS_UNFRAGMENTED fires"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS.gml",
+    "sha256": "8139ee66643f99579d4ca5a8e9e6626e737beb84dcc37ce1e3a015d7dc1f0652"
+  },
+  "availability": "included",
+  "expected": "valid",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_BS_UNFRAGMENTEDx1",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS.gml",
+      "role": "geometry",
+      "sha256": "8139ee66643f99579d4ca5a8e9e6626e737beb84dcc37ce1e3a015d7dc1f0652",
+      "bytes": 6973
+    }
+  ],
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/SE-bldg_RS-PL.json",
+      "type": "application/json",
+      "title": "RoofSurface mixes directions"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "type": "defect",
+  "id": "GE_R_COLLAPSED_TO_LINE",
+  "id_status": "ogc",
+  "title": "Ring collapsed to a line",
+  "definition": "All points of a ring lie on one line; the ring encloses no area.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "ring",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:LinearRing"
+  ],
+  "variants": [
+    {
+      "id": "collapsed-inner-ring",
+      "title": "Inner ring collapsed to a line",
+      "description": "All points of an inner ring lie on one line."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_R_TOO_FEW_POINTS",
+      "difference": "Too few points: fewer than three different positions. Collapsed: three or more, all on one line.",
+      "basis": "definition"
+    },
+    {
+      "defect": "GE_R_SELF_INTERSECTION",
+      "difference": "A collapsed ring is reported as a self-intersection by every tool that was tested.",
+      "basis": "measured",
+      "evidence": "QIE/i105_1"
+    },
+    {
+      "defect": "ucd:GE_P_NULL_AREA",
+      "difference": "Collapsed: area exactly zero, all points on one line. Null area: a small area below a stated threshold.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isCollapsedtoLine",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no difference: also fires on 7 of 9 valid files without holes"
+    },
+    {
+      "source": "autor3pair",
+      "code": null,
+      "versions": "1.0.0",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "all tools report ring self-intersection for i105"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_R_COLLAPSED_TO_LINE",
+      "versions": "documentation pages (docs_src/citydoctor_geometric.html)",
+      "kind": "check",
+      "relation": "same",
+      "note": "named in the documentation; the code holds GE_R_NULL_AREA, which is not registered"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_R_NULL_AREA",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "all points lie closer than 0.0001 m to a fitted line; implemented, never registered, so the tool does not report it"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_DEGENERATED_POLYGON",
+      "versions": "all versions incl. 3.17.2 and 3.18.3",
+      "kind": "check",
+      "relation": "related",
+      "note": "a dead constant: nothing raises it"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_DEGENERATED_RING",
+      "text": "printed name of GE_P_DEGENERATED_POLYGON",
+      "versions": "all versions incl. 3.17.2 and 3.18.3",
+      "kind": "check",
+      "relation": "related",
+      "note": "a dead constant: nothing raises it"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_GE_R_NULL_AREA",
+      "versions": "CityDoctor requirement id (Requirement.java, master and dev), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_R_NULL_AREA",
+      "text": "implemented, never registered",
+      "versions": "3.18.3",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "all tools report ring self-intersection for i105"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "all tools report ring self-intersection for i105"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CP-NULLAREA",
+      "text": "Ring zero area / collinear",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same_conditional",
+      "note": "named zero area or collinear; set beside row 5 in OGC 16-064r1 table 1"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "RING_ZERO_AREA",
+      "text": "Polygon with (almost) zero area",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "the 2D area of the ring is exactly zero, no tolerance (Geometrie.cpp 4004)"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_R_COLLAPSED_TO_LINE",
+      "text": "collapsed to line",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "qualityade",
+      "code": "GE_R_SELF_INTERSECTION",
+      "text": "type DEGENERATED_RING",
+      "versions": "QualityADE 1.0.0 and 2.0.0 (schema in citygml4j-quality-ade 3.2.0, 4.0.0, 4.1.0; the published 2.0.0 schema is identical)",
+      "kind": "code",
+      "relation": "same_conditional",
+      "note": "CityDoctor reports a collapsed ring under its self-intersection code. The tolerance of this test is 0 by default, so it is switched off."
+    },
+    {
+      "source": "val3dity",
+      "code": "105",
+      "text": "RING_COLLAPSED",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same",
+      "note": "removed in 2.0.0"
+    },
+    {
+      "source": "val3dity",
+      "code": "GE_R_COLLAPSED",
+      "text": "printed name of 105 RING_COLLAPSED",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same",
+      "note": "removed in 2.0.0"
+    },
+    {
+      "source": "val3dity",
+      "code": null,
+      "text": "105 removed",
+      "versions": "2.7.0",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "all tools report ring self-intersection for i105"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "QIE/i105_1",
+      "link": "label",
+      "variant": "collapsed-inner-ring",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i105_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_R_COLLAPSED_TO_LINE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_TOO_FEW_POINTS.json",
+      "type": "application/json",
+      "title": "Ring with too few points"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Ring intersects itself"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_P_NULL_AREA.json",
+      "type": "application/json",
+      "title": "Tiny or sliver polygon"
+    }
+  ]
+}

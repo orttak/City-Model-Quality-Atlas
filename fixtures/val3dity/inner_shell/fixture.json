@@ -1,0 +1,74 @@
+{
+  "type": "fixture",
+  "id": "V3D/inner_shell",
+  "role": "control",
+  "description": "Cube with a pyramid cavity. Valid.",
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/inner_shell.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/inner_shell.poly",
+    "sha256": "77873a465b6aa26338d55b3f07d5299b1f0e14ce9bdbba192d6b7230b81c507e"
+  },
+  "availability": "included",
+  "expected": "valid",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_POLYGON_WITHOUT_SURFACEx6",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "files": [
+    {
+      "path": "basecube.poly",
+      "role": "outer_shell",
+      "sha256": "cf1b83cfe3f31dc540ba7949be03249c5da804c6c4d27d69c3c498d99b84715f",
+      "bytes": 242,
+      "source_path": "data/test_valid/basecube.poly"
+    },
+    {
+      "path": "inner_shell.poly",
+      "role": "inner_shell",
+      "sha256": "77873a465b6aa26338d55b3f07d5299b1f0e14ce9bdbba192d6b7230b81c507e",
+      "bytes": 138
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "demonstrates": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

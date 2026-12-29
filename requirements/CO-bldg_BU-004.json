@@ -1,0 +1,89 @@
+{
+  "type": "requirement",
+  "id": "CO-bldg:BU-004",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.3.9 (4)",
+  "module": "building",
+  "citygml_classes": [
+    "bldg:_AbstractBuilding",
+    "bldg:_BoundarySurface"
+  ],
+  "violated_when": "Boundary surfaces are used for a building that has LoD1 only; or a surface type other than Roof, Wall, Ground, OuterCeiling, OuterFloor or ClosureSurface bounds the building; or the solid or multi-surface of the building defines its own polygons instead of referring to those of the boundary surfaces.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+      "relation": "breaks_part",
+      "note": "no boundary surfaces when the building has LoD1 only"
+    },
+    {
+      "defect": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+      "relation": "breaks_part",
+      "note": "second part of the requirement: a solid refers to the polygons of the boundary surfaces"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citydoctor",
+      "code": "SE_POLYGON_WITHOUT_SURFACE",
+      "text": "Polygon of the solid belongs to no boundary surface",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "the second part of the requirement: a solid has to refer to the polygons of the boundary surfaces instead of defining its own"
+    },
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-004",
+      "text": "boundary_XLinks",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-06",
+      "text": "surface partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "the second part of the requirement"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-08",
+      "text": "LoD4 building partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "the second part of the requirement, for LoD4"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
+      "type": "application/json",
+      "title": "Object type not allowed in this LoD"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Solid polygon without a boundary surface"
+    }
+  ]
+}

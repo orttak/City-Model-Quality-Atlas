@@ -1,0 +1,203 @@
+{
+  "type": "defect",
+  "id": "GE_S_POLYGON_WRONG_ORIENTATION",
+  "id_status": "ogc",
+  "title": "Single polygon with wrong orientation",
+  "definition": "A polygon is oriented against its neighbours: a shared edge is run twice in the same direction.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "shell",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "decidable_from": "file",
+  "variants": [
+    {
+      "id": "one-face-reversed",
+      "title": "One face reversed",
+      "description": "A single face has the reversed point order."
+    },
+    {
+      "id": "half-face-reversed",
+      "title": "Part of a split face reversed",
+      "description": "A side made of two polygons with opposite orientation."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_P_ORIENTATION_RINGS_SAME",
+      "difference": "Hole against outline inside one polygon, or one polygon against its neighbours.",
+      "basis": "definition"
+    },
+    {
+      "defect": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "difference": "Some polygons disagree with their neighbours, or all agree and point inward.",
+      "basis": "definition"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "QIE/i307_1 and V3D/307: val3dity reports 303 next to 307",
+      "basis": "measured",
+      "evidence": "matrix.csv"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isCorrectOriented",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Shellr3pair307",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "val3dity result depends on face order"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity result depends on face order"
+    },
+    {
+      "source": "citydoctor",
+      "code": "S_POLYGON_WRONG_ORIENTATION",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "text": "own output only",
+      "versions": "0.4.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity result depends on face order"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS-FACEORIENT",
+      "text": "Same edge direction twice / face orientation",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "SOLID_EDGE_CHECK_FAILED_DOUBLE_EDGE",
+      "text": "solid edge check failed double edge",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same",
+      "note": "an edge is run twice in the same direction (Topologie.cpp 2295)"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "text": "polygon wrong orientation",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L14",
+      "text": "solid boundary integrity",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L14 condition 3: all faces point outward"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_S_POLYGON_WRONG_ORIENTATION",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "307",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity result depends on face order"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "QIE/i307_1",
+      "link": "label",
+      "variant": "one-face-reversed",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i307_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/307",
+      "link": "label",
+      "variant": "one-face-reversed",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/307/fixture.json"
+    },
+    {
+      "fixture": "V3D/307_1",
+      "link": "label",
+      "variant": "half-face-reversed",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/307_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_S_POLYGON_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_ORIENTATION_RINGS_SAME.json",
+      "type": "application/json",
+      "title": "Inner and outer ring with the same orientation"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "All polygons facing inward"
+    }
+  ]
+}

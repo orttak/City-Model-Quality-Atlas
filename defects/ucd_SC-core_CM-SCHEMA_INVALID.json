@@ -1,0 +1,128 @@
+{
+  "type": "defect",
+  "id": "ucd:SC-core:CM-SCHEMA_INVALID",
+  "id_status": "proposed",
+  "title": "Document not schema-valid",
+  "definition": "The document is not valid against the schema of CityGML and of the ADEs it uses.",
+  "category": {
+    "domain": "schema",
+    "kind": "schema",
+    "level": "feature"
+  },
+  "citygml_classes": [
+    "document"
+  ],
+  "variants": [
+    {
+      "id": "wrong-element-order",
+      "title": "Elements in the wrong order",
+      "description": "The schema fixes the order of properties; the file breaks it."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SC-core:CM-NOT_WELL_FORMED",
+      "difference": "The XML cannot be parsed, or it parses but breaks the schema.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citydoctor",
+      "code": "SC_SCHEMA_VALIDATION",
+      "text": "XML schema violation including ADE",
+      "versions": "3.18.3, commit 031f3296c9",
+      "kind": "check",
+      "relation": "same",
+      "note": "only when XML validation is switched on"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SC_SCHEMA_NOT_VALID",
+      "versions": "documentation page for requirement R_SC_SCHEMA_VALIDATION (docs_src/adv/cd_de_schemaRequirements.html)",
+      "kind": "check",
+      "relation": "same",
+      "note": "the code raises SC_SCHEMA_VALIDATION; documentation and code differ in the name"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_SC_SCHEMA_VALIDATION",
+      "versions": "CityDoctor requirement id (Requirement.java, documentation page only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_XML_INVALID_POSLIST",
+      "text": "missing or unreadable triple",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "a number that cannot be parsed is a schema error; a coordinate count that is not a multiple of three is not"
+    },
+    {
+      "source": "cjval",
+      "code": null,
+      "text": "CityJSON schema or extension mismatch",
+      "versions": "0.10.0, commit c85df3f8aa",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "CityJSON schema instead of XML Schema"
+    },
+    {
+      "source": "cjval",
+      "code": null,
+      "text": "missing required extension declarations",
+      "versions": "0.10.0, commit c85df3f8aa",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "CityJSON only: an extension is used but not declared"
+    },
+    {
+      "source": "plateau",
+      "code": "L02",
+      "text": "schema invalid",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS_XMLInvalid",
+      "link": "described",
+      "variant": "wrong-element-order",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS_XMLInvalid/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SC-core_CM-SCHEMA_INVALID.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SC-core_CM-NOT_WELL_FORMED.json",
+      "type": "application/json",
+      "title": "Document not well-formed"
+    }
+  ]
+}

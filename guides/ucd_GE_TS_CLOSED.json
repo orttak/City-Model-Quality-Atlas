@@ -1,0 +1,75 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:GE_TS_CLOSED",
+  "defect": "ucd:GE_TS_CLOSED",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Sampling artefact versus genuine edge or missing fragment",
+      "action": "Restore source vertices or split on an evidenced break",
+      "precondition": "Compare exact local coordinates and authoring tolerances with source",
+      "avoid": "Do not collapse a narrow feature or invent a closing edge",
+      "check_after": "Check vertex lineage, ring simplicity, face area, adjacency and displacement",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "tls",
+        "photo"
+      ]
+    },
+    {
+      "alternatives": "Gap, duplicated sheet or intentional open representation",
+      "action": "Restore matched face or subdivide shared edges",
+      "precondition": "Trace incident faces and missing references before comparing physical surface",
+      "avoid": "No inferred cap for open MultiSurface or ambiguous gap",
+      "check_after": "Check edge incidence, vertex fans, intersections, connectedness and volume",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "photo",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE_TS_CLOSED.json",
+      "type": "application/json",
+      "title": "Closed boundary of a triangulated surface"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-core:CO-UTILITY_CONNECTION_MISALIGNED",
+  "id_status": "proposed",
+  "title": "Utility connection misaligned",
+  "definition": "The closed end of a utility line meets its neighbour bent beyond the angle tolerance (3 degrees by default) or sheared.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "feature"
+  },
+  "citygml_classes": [
+    "utility line modelled as a city object with ClosureSurface ends (no class in CityGML 2.0)"
+  ],
+  "open_question": "Known from the development branch of CityDoctor only.",
+  "codes_in_sources": [
+    {
+      "source": "citydoctor",
+      "code": "ST_UTILITY_CONNECTION_MISALIGNED",
+      "versions": "development branch, 3.18.3-357-g5b608f59 (2026-12-14), not released",
+      "kind": "check",
+      "relation": "same",
+      "note": "three kinds: BENT, SHEARED, UNKNOWN (the last is a warning)"
+    },
+    {
+      "source": "citydoctor",
+      "code": "TO_UTILITY_CONNECTION_MISALIGNED",
+      "versions": "history of the development branch, earlier name",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "citydoctor",
+      "code": "R_TO_UTILITY_LINES_DISCONNECTED",
+      "text": "misaligned",
+      "versions": "CityDoctor requirement id (Requirement.java, dev only), not in QualityADE's closed list, not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-core_CO-UTILITY_CONNECTION_MISALIGNED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

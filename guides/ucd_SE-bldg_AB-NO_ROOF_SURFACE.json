@@ -1,0 +1,98 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:SE-bldg:AB-NO_ROOF_SURFACE",
+  "defect": "ucd:SE-bldg:AB-NO_ROOF_SURFACE",
+  "evidence_level": "worked_case",
+  "causes": [
+    {
+      "cause": "the roof polygons exist but carry no surface type",
+      "basis": "measured",
+      "evidence": "own/01_no_roof_surface"
+    },
+    {
+      "cause": "the roof polygons exist and are typed as wall",
+      "basis": "measured",
+      "evidence": "own/05_roof_called_wall"
+    },
+    {
+      "cause": "the roof geometry is absent (then the shell is open too)",
+      "basis": "assumed"
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "none: the tool refuses the building",
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "healing failed in both cases",
+      "basis": "measured"
+    },
+    {
+      "method": "label by the angle of the normal: 0-85 deg roof, 160-180 ground, else wall",
+      "tool": "AUTOr3pair 1.0.0 (SemanticsAdd / SemanticsValidate)",
+      "result": "not measured; Validate overwrites existing types",
+      "basis": "upstream",
+      "evidence": "UseCaser3pair.cpp:32-57"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "always for new geometry: this finding alone never justifies building a roof",
+    "an upward face may be a terrace (OuterFloorSurface), not a roof"
+  ],
+  "evidence_needed": [
+    "first, from the file: are there upward faces without type, or typed as wall?",
+    "then: orthophoto or oblique image to tell roof from terrace; source model"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Missing face versus label loss or real atypical construction",
+      "action": "Restore evidenced label or original geometry independently",
+      "precondition": "Trace face labels and roles, test roof plane and eave hypothesis at target epoch",
+      "avoid": "Normal alone cannot settle class, avoid new geometry for missing label",
+      "check_after": "Compare face-to-label mapping, openings, shell and independent roof residuals",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "true",
+        "air",
+        "photo",
+        "dsm",
+        "street"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair statistics exist for this defect. Read the basis of every statement."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_AB-NO_ROOF_SURFACE.json",
+      "type": "application/json",
+      "title": "No RoofSurface"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

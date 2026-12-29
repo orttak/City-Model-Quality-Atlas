@@ -1,0 +1,207 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_SO_INTERSECTION_SHELLS",
+  "id_status": "proposed",
+  "title": "Shells of a solid intersect",
+  "definition": "The interiors of two shells of one solid intersect (outer with inner, or two inner shells); shells that share part of a face count too.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "solid",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "variants": [
+    {
+      "id": "cavity-pierces-outer",
+      "title": "Cavity pierces the outer shell",
+      "description": "The inner shell reaches through the outer shell."
+    },
+    {
+      "id": "cavities-share-face",
+      "title": "Two cavities share a face",
+      "description": "Two inner shells have a face in common, wholly or in part."
+    },
+    {
+      "id": "cavity-shares-outer-face",
+      "title": "Cavity shares a face with the outer shell",
+      "description": "The inner shell lies against one or more outer faces."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_SELF_INTERSECTION",
+      "difference": "Polygons of one shell, or two shells of one solid.",
+      "basis": "definition"
+    },
+    {
+      "defect": "ucd:GE_SO_DUPLICATED_SHELLS",
+      "difference": "val3dity 2.7.0 reports identical cavities as intersecting shells (401).",
+      "basis": "measured",
+      "evidence": "V3D/402_in_1"
+    },
+    {
+      "defect": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+      "difference": "The shells cut each other, or the inner shell lies completely outside.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "autor3pair",
+      "code": "Solidr3pair401",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "repair routine named after the val3dity code"
+    },
+    {
+      "source": "val3dity",
+      "code": "401",
+      "text": "intersecting shells",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "relation": "same"
+    },
+    {
+      "source": "val3dity",
+      "code": "402",
+      "text": "INTERSECTION_SHELLS",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "relation": "same",
+      "note": "number 402 in v0.9 and v1.0, number 401 from v1.1: the number alone is not safe across versions"
+    },
+    {
+      "source": "val3dity",
+      "code": "GE_SO_INTERSECTION_SHELLS",
+      "versions": "v1.1 to v1.4-2017-11-08 (402 in v0.9 and v1.0)",
+      "kind": "check",
+      "relation": "same",
+      "note": "val3dity itself printed this OGC-style name; the proposed code repeats it"
+    },
+    {
+      "source": "val3dity",
+      "code": "401",
+      "text": "SHELLS_FACE_ADJACENT",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "in v0.9 and v1.0 the number 401 meant this. From v1.1 it is INTERSECTION_SHELLS, which includes shells that share a face."
+    },
+    {
+      "source": "val3dity",
+      "code": "GE_SO_SHELLS_FACE_ADJACENT",
+      "text": "printed name of 401 SHELLS_FACE_ADJACENT",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "in v0.9 and v1.0 the number 401 meant this. From v1.1 it is INTERSECTION_SHELLS, which includes shells that share a face."
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "V3D/401",
+      "link": "label",
+      "variant": "cavity-pierces-outer",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/401/fixture.json"
+    },
+    {
+      "fixture": "V3D/401_1",
+      "link": "label",
+      "variant": "cavity-pierces-outer",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/401_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/401_2",
+      "link": "label",
+      "variant": "cavities-share-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/401_2/fixture.json"
+    },
+    {
+      "fixture": "V3D/401_3",
+      "link": "label",
+      "variant": "cavities-share-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/401_3/fixture.json"
+    },
+    {
+      "fixture": "V3D/401_4",
+      "link": "label",
+      "variant": "cavity-shares-outer-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/401_4/fixture.json"
+    },
+    {
+      "fixture": "V3D/401_5",
+      "link": "label",
+      "variant": "cavity-shares-outer-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/401_5/fixture.json"
+    },
+    {
+      "fixture": "V3D/401_6",
+      "link": "label",
+      "variant": "cavity-shares-outer-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/401_6/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_SO_INTERSECTION_SHELLS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Shell intersects itself"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_SO_DUPLICATED_SHELLS.json",
+      "type": "application/json",
+      "title": "Duplicated shells in a solid"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_SO_INNER_SHELL_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Inner shell outside the solid"
+    }
+  ]
+}

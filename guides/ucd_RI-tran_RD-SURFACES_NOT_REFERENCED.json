@@ -1,0 +1,71 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:RI-tran:RD-SURFACES_NOT_REFERENCED",
+  "defect": "ucd:RI-tran:RD-SURFACES_NOT_REFERENCED",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Encoding, missing field or reference versus import loss",
+      "action": "Recover original field, reference or occurrence",
+      "precondition": "Compare source paths and export history, identify unique intended target",
+      "avoid": "Never guess a target or erase an unresolved external link",
+      "check_after": "Parse, check unique typed targets, inbound links and round trip",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim"
+      ]
+    },
+    {
+      "alternatives": "Generalised network versus gap or bad junction segmentation",
+      "action": "Rebuild evidenced shared edge or reference",
+      "precondition": "Compare same-level neighbours and shared breaklines",
+      "avoid": "Do not join different levels or close intentional gaps",
+      "check_after": "Check road connectivity, shared nodes, area and grades",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "register",
+        "true",
+        "ortho",
+        "mobile",
+        "street",
+        "als"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-tran_RD-SURFACES_NOT_REFERENCED.json",
+      "type": "application/json",
+      "title": "Road does not reference its surfaces"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "type": "fixture",
+  "id": "V3D/306",
+  "role": "defect",
+  "description": "House whose tip reaches below the ground.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_SELF_INTERSECTION",
+      "variant": "faces-cross",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/306.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/306.poly",
+    "sha256": "ccea8908c9b3567aff6c48e6cc7d570e4aadddc785fd0f0d2015e402e22deab9"
+  },
+  "availability": "included",
+  "expected": "306 S_SELF_INTERSECTION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "306x6",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_SELF_INTERSECTIONx1 SE_POLYGON_WITHOUT_SURFACEx9",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "location": {
+    "points": [
+      [
+        0.666667,
+        0.666667,
+        0.0
+      ],
+      [
+        0.333333,
+        0.333333,
+        0.0
+      ],
+      [
+        0.166667,
+        0.5,
+        0.333333
+      ],
+      [
+        0.5,
+        0.166667,
+        0.333333
+      ],
+      [
+        0.833333,
+        0.5,
+        0.333333
+      ],
+      [
+        0.5,
+        0.833333,
+        0.333333
+      ]
+    ],
+    "basis": "report of val3dity 2.7.0 and CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "306.poly",
+      "role": "geometry",
+      "sha256": "ccea8908c9b3567aff6c48e6cc7d570e4aadddc785fd0f0d2015e402e22deab9",
+      "bytes": 300
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "60302d593a52a9e280aa9a3cc609200790e9f70bf832c4b9ec25b16474829245",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        9,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          2.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "306 SHELL_SELF_INTERSECTION": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_SELF_INTERSECTION.json",
+      "type": "application/json",
+      "title": "Shell intersects itself"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "type": "defect",
+  "id": "ucd:GE-bldg:RO-OUTSIDE_BUILDING",
+  "id_status": "proposed",
+  "title": "Interior object outside the building",
+  "definition": "A room, an interior installation or a piece of furniture is not inside the geometry of its building.",
+  "category": {
+    "domain": "geometry",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "bldg:Room",
+    "bldg:IntBuildingInstallation",
+    "bldg:BuildingFurniture"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L-bldg-12",
+      "text": "indoor containment",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE-bldg_RO-OUTSIDE_BUILDING.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

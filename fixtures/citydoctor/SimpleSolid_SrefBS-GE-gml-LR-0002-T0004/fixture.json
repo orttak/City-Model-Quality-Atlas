@@ -1,0 +1,140 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004",
+  "role": "defect",
+  "description": "Gabled house; two neighbours of a roof ring are less than 0.1 apart.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "variant": "near-neighbours",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004.gml",
+    "sha256": "1f7b38093a99e377cc348e660118de8fab511e74362eb3b7aa53a52dc28bb617"
+  },
+  "availability": "included",
+  "expected": "102 R_CONSECUTIVE_POINTS_SAME",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "302x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1 SE_BS_UNFRAGMENTEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS-GE-gml-LR-0002-T0004.gml",
+      "role": "geometry",
+      "sha256": "1f7b38093a99e377cc348e660118de8fab511e74362eb3b7aa53a52dc28bb617",
+      "bytes": 7103
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "2b180d9f525a59a1422a2de75e745ed47658b8031544fe5a4337705f8afdf28a",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "operations": {
+        "302 SHELL_NOT_CLOSED": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "path": "repaired/citygmlhealer-0.4.1.gml",
+      "sha256": "6b7f91e3192ae53c8610739ff57df520f98551ce54138ed614745a7c89f9aa12",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ]
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_CONSECUTIVE_POINTS_SAME.json",
+      "type": "application/json",
+      "title": "Repeated neighbouring point in a ring"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "type": "source",
+  "id": "val3dity",
+  "title": "val3dity",
+  "version": "2.7.0, commit ea024d2e59, and all tags from 0.9",
+  "url": "https://github.com/tudelft3d/val3dity",
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "commercial_use": "yes",
+    "material_in_atlas": "codes; test files, byte for byte"
+  },
+  "codes": [
+    {
+      "code": "101",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "Healer counts positions (<4) incl. closing point; CityDoctor counts <3 exactly distinct vertices"
+        }
+      ]
+    },
+    {
+      "code": "102",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "tolerance: val3dity snap_tol 0.001 m, CityDoctor minVertexDistance 0.0001 m; the two are not the same operation"
+        }
+      ]
+    },
+    {
+      "code": "103",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "cannot be expressed in CityJSON, so val3dity 2.7.0 cannot find it there; CityDoctor compares exactly, Healer with a point threshold"
+        }
+      ]
+    },
+    {
+      "code": "104",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "CityDoctor id covers four defects: repeated point, point on edge, edge-edge, degenerate ring"
+        }
+      ]
+    },
+    {
+      "code": "105",
+      "text": "RING_COLLAPSED",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "removed in 2.0.0"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_COLLAPSED",
+      "text": "printed name of 105 RING_COLLAPSED",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "removed in 2.0.0"
+        }
+      ]
+    },
+    {
+      "text": "105 removed",
+      "versions": "2.7.0",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "all tools report ring self-intersection for i105"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "201",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "QIE spells INTERSECTION, tools spell INTERSECTING; val3dity class comes from the GEOS message text; CityDoctor ignores crossings within 1 % of a segment end"
+        }
+      ]
+    },
+    {
+      "code": "202",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity 2.2.0 gives 202, 2.7.0 gives 201 for the same file: bundled GEOS changed"
+        }
+      ]
+    },
+    {
+      "code": "203",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "default 0.01 m in val3dity and CityDoctor; Healer uses sqrt(3)/2 * 10^-decimals and a minimax plane"
+        }
+      ]
+    },
+    {
+      "code": "204",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity 20 deg (1 deg before 2.x); CityDoctor 1 deg and off by default"
+        }
+      ]
+    },
+    {
+      "code": "205",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "unresolved",
+          "note": "Equivalent on the four fixtures; algorithms differ"
+        }
+      ]
+    },
+    {
+      "code": "206",
+      "text": "HOLE_OUTSIDE",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "renamed INNER_RING_OUTSIDE in v1.1"
+        }
+      ]
+    },
+    {
+      "code": "206",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "CityDoctor needs every vertex of the hole outside; partly outside holes go to INTERSECTING_RINGS"
+        }
+      ]
+    },
+    {
+      "code": "207",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "CityDoctor also reports duplicated rings here"
+        }
+      ]
+    },
+    {
+      "code": "208",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "301",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_TOO_FEW_POLYGONS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "302",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity snaps within 0.001 m and tests the triangulated shell; CityDoctor tests original edges with exact vertex identity"
+        }
+      ]
+    },
+    {
+      "code": "303",
+      "text": "NON_MANIFOLD_VERTEX",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "from 2.0.0 the number 303 is NON_MANIFOLD_CASE and covers vertex and edge"
+        }
+      ]
+    },
+    {
+      "code": "303",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "val3dity merged 303+304 on 2017-10-27; dangling faces are NOT_CLOSED in CityDoctor"
+        },
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "see previous row; i304_1 is in fact an open T-junction, not a non-manifold edge"
+        }
+      ]
+    },
+    {
+      "code": "304",
+      "text": "NON_MANIFOLD_EDGE",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "removed in 2.0.0, folded into 303"
+        }
+      ]
+    },
+    {
+      "code": "305",
+      "text": "SEPARATE_PARTS",
+      "versions": "v1.0 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "another name for the same code number"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_SEPARATE_PARTS",
+      "text": "printed name of 305 SEPARATE_PARTS",
+      "versions": "v1.0 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "another name for the same code number"
+        }
+      ]
+    },
+    {
+      "code": "305",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "order: CityDoctor reports an open part first"
+        }
+      ]
+    },
+    {
+      "code": "306",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "a roof tip touching the floor: val3dity invalid, CityDoctor valid"
+        }
+      ]
+    },
+    {
+      "code": "307",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity result depends on face order"
+        }
+      ]
+    },
+    {
+      "code": "308",
+      "text": "ALL_POLYGONS_WRONG_ORIENTATION",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "became 405 WRONG_ORIENTATION_SHELL in v1.1 (printed as GE_SO_WRONG_ORIENTATION_SHELL up to v1.4)"
+        }
+      ]
+    },
+    {
+      "code": "405",
+      "versions": "2.7.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity 308 disappeared; 405 took over for solids"
+        }
+      ]
+    },
+    {
+      "code": "405",
+      "text": "WRONG_ORIENTATION_SHELL",
+      "versions": "v1.1 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity treats it as an error of the solid (4xx), OGC as an error of the shell"
+        }
+      ]
+    },
+    {
+      "code": "GE_SO_WRONG_ORIENTATION_SHELL",
+      "text": "printed name of 405 WRONG_ORIENTATION_SHELL",
+      "versions": "v1.1 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity treats it as an error of the solid (4xx), OGC as an error of the shell"
+        }
+      ]
+    },
+    {
+      "code": "401",
+      "text": "intersecting shells",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERSECTION_SHELLS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "402",
+      "text": "INTERSECTION_SHELLS",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERSECTION_SHELLS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "number 402 in v0.9 and v1.0, number 401 from v1.1: the number alone is not safe across versions"
+        }
+      ]
+    },
+    {
+      "code": "GE_SO_INTERSECTION_SHELLS",
+      "versions": "v1.1 to v1.4-2017-11-08 (402 in v0.9 and v1.0)",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERSECTION_SHELLS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "val3dity itself printed this OGC-style name; the proposed code repeats it"
+        }
+      ]
+    },
+    {
+      "code": "401",
+      "text": "SHELLS_FACE_ADJACENT",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERSECTION_SHELLS",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "in v0.9 and v1.0 the number 401 meant this. From v1.1 it is INTERSECTION_SHELLS, which includes shells that share a face."
+        }
+      ]
+    },
+    {
+      "code": "GE_SO_SHELLS_FACE_ADJACENT",
+      "text": "printed name of 401 SHELLS_FACE_ADJACENT",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERSECTION_SHELLS",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "in v0.9 and v1.0 the number 401 meant this. From v1.1 it is INTERSECTION_SHELLS, which includes shells that share a face."
+        }
+      ]
+    },
+    {
+      "code": "402",
+      "text": "duplicate shells",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_DUPLICATED_SHELLS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "GE_SO_DUPLICATED_SHELLS",
+      "versions": "v1.1 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_DUPLICATED_SHELLS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "val3dity itself printed this OGC-style name; the proposed code repeats it"
+        }
+      ]
+    },
+    {
+      "code": "403",
+      "text": "inner shell outside",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "403",
+      "text": "INNER_SHELL_OUTSIDE_OUTER",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "GE_SO_INNER_SHELL_OUTSIDE_OUTER",
+      "text": "printed name of 403 INNER_SHELL_OUTSIDE_OUTER",
+      "versions": "v0.9 to v1.0",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "GE_SO_INNER_SHELL_OUTSIDE",
+      "versions": "v1.1 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "val3dity itself printed this OGC-style name; the proposed code repeats it"
+        }
+      ]
+    },
+    {
+      "code": "404",
+      "text": "disconnected solid interior",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "GE_SO_INTERIOR_DISCONNECTED",
+      "versions": "v0.9 to v1.4-2017-11-08",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "val3dity itself printed this OGC-style name; the proposed code repeats it"
+        }
+      ]
+    },
+    {
+      "code": "501",
+      "text": "intersecting solids",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CS_INTERSECTION_SOLIDS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "502",
+      "text": "duplicate solids",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CS_DUPLICATED_SOLIDS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "503",
+      "text": "disconnected solids",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CS_DISCONNECTED_SOLIDS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "902",
+      "text": "empty primitive",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "906",
+      "text": "PRIMITIVE_NO_GEOMETRY",
+      "versions": "2.4.0 to 2.5.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "withdrawn after 2.5.1; 902 EMPTY_PRIMITIVE stays"
+        }
+      ]
+    },
+    {
+      "code": "601",
+      "text": "Parts of one building overlap",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BP-OVERLAP",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "609",
+      "text": "CITYOBJECT_HAS_NO_GEOMETRY",
+      "versions": "2.0.0 to 2.3.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "the missing property is the geometry of a city object; withdrawn after 2.3.1"
+        }
+      ]
+    },
+    {
+      "code": "905",
+      "text": "INVALID_JSON",
+      "versions": "2.5.0 to 2.5.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-NOT_WELL_FORMED",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "JSON instead of XML; withdrawn after 2.5.1"
+        }
+      ]
+    },
+    {
+      "code": "901",
+      "text": "INVALID_INPUT_FILE",
+      "versions": "v0.9 to 2.7.0",
+      "kind": "tool_status",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-NOT_WELL_FORMED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a status of the tool: the file could not be read or parsed. A malformed file is one cause."
+        }
+      ]
+    },
+    {
+      "code": "309",
+      "text": "VERTICES_NOT_USED",
+      "versions": "v0.9 to 2.7.0, code list in the source",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_VERTEX_NOT_USED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "not in docs/errors.rst; in 2.7.0 the line that raises it is commented out"
+        }
+      ]
+    },
+    {
+      "code": "300",
+      "text": "NOT_VALID_2_MANIFOLD",
+      "versions": "v0.9 to 2.7.0, code list in the source",
+      "kind": "check",
+      "note": "catch-all: the shell could not be built and the reason is unknown. Not a defect class.",
+      "maps_to": []
+    },
+    {
+      "code": "701",
+      "text": "CELLS_OVERLAP",
+      "versions": "2.2.0 to 2.7.0",
+      "kind": "check",
+      "note": "IndoorGML, another standard",
+      "maps_to": []
+    },
+    {
+      "code": "702",
+      "text": "DUAL_VERTEX_OUTSIDE_CELL",
+      "versions": "2.2.0 to 2.7.0",
+      "kind": "check",
+      "note": "IndoorGML, another standard",
+      "maps_to": []
+    },
+    {
+      "code": "703",
+      "text": "PRIMAL_DUAL_XLINKS_ERROR",
+      "versions": "2.2.0 to 2.7.0",
+      "kind": "check",
+      "note": "IndoorGML, another standard",
+      "maps_to": []
+    },
+    {
+      "code": "704",
+      "text": "PRIMAL_DUAL_ADJACENCIES_INCONSISTENT",
+      "versions": "2.2.0 to 2.7.0",
+      "kind": "check",
+      "note": "IndoorGML, another standard",
+      "maps_to": []
+    },
+    {
+      "code": "903",
+      "text": "WRONG_INPUT_PARAMETERS",
+      "versions": "2.0.0 to 2.7.0",
+      "kind": "tool_status",
+      "note": "status of the tool, not a defect of the data",
+      "maps_to": []
+    },
+    {
+      "code": "904",
+      "text": "FORMAT_NOT_SUPPORTED",
+      "versions": "2.2.0 to 2.7.0",
+      "kind": "tool_status",
+      "note": "status of the tool, not a defect of the data",
+      "maps_to": []
+    },
+    {
+      "code": "999",
+      "text": "UNKNOWN_ERROR",
+      "versions": "v0.9 to 2.7.0",
+      "kind": "tool_status",
+      "note": "status of the tool",
+      "maps_to": []
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

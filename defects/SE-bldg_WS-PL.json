@@ -1,0 +1,72 @@
+{
+  "type": "defect",
+  "id": "SE-bldg:WS-PL",
+  "id_status": "ogc",
+  "title": "WallSurface mixes directions",
+  "definition": "A WallSurface mixes directions: its connected polygons do not have similar normals.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "bldg:WallSurface"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "roofSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "computed, rule never fires"
+    },
+    {
+      "source": "3dcmquality",
+      "code": "wallSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "computed, rule never fires"
+    },
+    {
+      "source": "3dcmquality",
+      "code": "groundSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "computed, rule never fires"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "SE-bldg:WS-PL",
+      "text": "connected faces with similar normals",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/SE-bldg_WS-PL.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/t302_2",
+  "role": "boundary_case",
+  "description": "Cube; one vertex of the top face moved by 1 cm.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "variant": "vertex-gap",
+      "link": "boundary_case",
+      "note": "tolerance border case, no result stated upstream"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/t302_2.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/t302_2.gml",
+    "sha256": "9fc61bf01903c87166acbd367faa4acee90d9901767a7a98d7a0c245e8a70cd1"
+  },
+  "availability": "reference_only",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "302x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_NOT_CLOSEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    }
+  ]
+}

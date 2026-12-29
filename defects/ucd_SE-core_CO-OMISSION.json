@@ -1,0 +1,99 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CO-OMISSION",
+  "id_status": "proposed",
+  "title": "Object missing in the model",
+  "definition": "An object of the real world or of the reference data is missing in the model.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_CompletenessOmission / DQ_CompletenessCommission"
+  },
+  "citygml_classes": [
+    "any feature"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "omission",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "same"
+    },
+    {
+      "source": "plateau-61",
+      "code": "MISSING_MODEL_ERR",
+      "versions": "PLATEAU Technical Report 61, table 3-15 (Japanese)",
+      "kind": "check",
+      "relation": "related",
+      "note": "the generated road model misses part of the source road polygon; measured as area, not as objects. A check of one road polygon generator."
+    },
+    {
+      "source": "plateau",
+      "code": "C02",
+      "text": "reference count discrepancy",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "one count comparison covers both directions"
+    },
+    {
+      "source": "plateau",
+      "code": "C03",
+      "text": "omission or commission",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader"
+    },
+    {
+      "source": "plateau",
+      "code": "C-bldg-02",
+      "text": "IFC building or space reconciliation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "count of IfcBuilding and IfcSpace against Building and Room, LoD4"
+    },
+    {
+      "source": "plateau",
+      "code": "C-bldg-03",
+      "text": "LoD4 opening completeness",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "count of windows and doors against reference data, LoD4"
+    },
+    {
+      "source": "plateau",
+      "code": "C-bldg-04",
+      "text": "LoD4 installation excess",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "count of interior installations against reference data, LoD4"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CO-OMISSION.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

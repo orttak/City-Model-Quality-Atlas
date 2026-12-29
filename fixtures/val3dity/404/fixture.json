@@ -1,0 +1,119 @@
+{
+  "type": "fixture",
+  "id": "V3D/404",
+  "role": "defect",
+  "description": "Cube divided by a blocker.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+      "variant": "blocker",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/404.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/404.poly",
+    "sha256": "1b752919dbedc2d40ba75cfeb5de1411dc8e19fe0ab7491f797c38048a29813d"
+  },
+  "availability": "included",
+  "expected": "404 V3D_404",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "404x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_POLYGON_WITHOUT_SURFACEx6",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "files": [
+    {
+      "path": "basecube.poly",
+      "role": "outer_shell",
+      "sha256": "cf1b83cfe3f31dc540ba7949be03249c5da804c6c4d27d69c3c498d99b84715f",
+      "bytes": 242,
+      "source_path": "data/test_valid/basecube.poly"
+    },
+    {
+      "path": "404.poly",
+      "role": "inner_shell",
+      "sha256": "1b752919dbedc2d40ba75cfeb5de1411dc8e19fe0ab7491f797c38048a29813d",
+      "bytes": 169
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "cde723dfe9650ba8fbf01a9a46cd0619ede820cc72dd9d2dc6e8d60796cc2548",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        11,
+        15
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "Semantic repairs Validate and set all semantics": 1,
+        "404 SOLID_INTERIOR_DISCONNECTED": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE_SO_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Solid interior disconnected"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

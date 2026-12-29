@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityGML Quality Atlas</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports": {"three": "./vendor/three.module.min.js"}}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#/">CityGML Quality Atlas</a>
+  <nav aria-label="Catalogue"><a href="#/defects">Defects</a><a href="#/sources">Sources</a><a href="#/requirements">Requirements</a></nav>
+</header>
+<div id="layout">
+  <aside aria-label="List">
+    <div id="filters">
+      <input id="search" type="search" placeholder="Name, code or class" aria-label="Search the list">
+      <select id="domain" aria-label="Kind of defect"><option value="">All kinds</option><option value="geometry">Geometry</option><option value="semantics">Semantics</option><option value="schema">Schema</option><option value="referential integrity">References</option></select>
+      <label><input id="only3d" type="checkbox"> With 3D example</label>
+    </div>
+    <p id="count" role="status"></p>
+    <ul id="list"></ul>
+  </aside>
+  <main id="main" tabindex="-1"><p>Loading…</p></main>
+</div>
+</body>
+</html>

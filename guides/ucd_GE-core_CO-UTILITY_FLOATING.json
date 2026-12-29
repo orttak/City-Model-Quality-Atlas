@@ -1,0 +1,35 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:GE-core:CO-UTILITY_FLOATING",
+  "defect": "ucd:GE-core:CO-UTILITY_FLOATING",
+  "evidence_level": "none",
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE-core_CO-UTILITY_FLOATING.json",
+      "type": "application/json",
+      "title": "Utility line without connection"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

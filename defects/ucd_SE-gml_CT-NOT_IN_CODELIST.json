@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-gml:CT-NOT_IN_CODELIST",
+  "id_status": "proposed",
+  "title": "Value not in the code list",
+  "definition": "A value is not in the code list it refers to.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_DomainConsistency"
+  },
+  "citygml_classes": [
+    "gml:CodeType attribute"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L04",
+      "text": "Value not in the code list",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-gml_CT-NOT_IN_CODELIST.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

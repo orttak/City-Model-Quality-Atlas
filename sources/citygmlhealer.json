@@ -1,0 +1,745 @@
+{
+  "type": "source",
+  "id": "citygmlhealer",
+  "title": "CityGmlHealer",
+  "version": "0.4.1, commit 800fbf7f07, and its history",
+  "url": "https://github.com/dd-bim/CityGmlHealer",
+  "licence": {
+    "spdx": "MIT",
+    "commercial_use": "yes",
+    "material_in_atlas": "codes; the project has no test files, it builds its cases in code"
+  },
+  "codes": [
+    {
+      "code": "GE_R_TOO_FEW_POINTS",
+      "versions": "0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "Healer counts positions (<4) incl. closing point; CityDoctor counts <3 exactly distinct vertices"
+        }
+      ]
+    },
+    {
+      "code": "GE_PL_TOO_FEW_POINTS",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "older name; the tool counts fewer than 4 positions including the closing point"
+        }
+      ]
+    },
+    {
+      "code": "RE_B_POINTS_DEDUPLICATED",
+      "versions": "0.4.1",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "tolerance: val3dity snap_tol 0.001 m, CityDoctor minVertexDistance 0.0001 m; the two are not the same operation"
+        }
+      ]
+    },
+    {
+      "code": "GE_PL_NOT_CLOSED",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "older name; PL stands for posList"
+        }
+      ]
+    },
+    {
+      "code": "GE_R_NOT_CLOSED",
+      "versions": "0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "cannot be expressed in CityJSON, so val3dity 2.7.0 cannot find it there; CityDoctor compares exactly, Healer with a point threshold"
+        }
+      ]
+    },
+    {
+      "code": "RE_PL_CLOSURE_ADJUSTED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event; target as its comment in QualityResult.cs states"
+        }
+      ]
+    },
+    {
+      "code": "RE_R_CLOSURE_ADJUSTED",
+      "versions": "history before 0.4.1, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "older name of RE_PL_CLOSURE_ADJUSTED, read from its name"
+        }
+      ]
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "CityDoctor id covers four defects: repeated point, point on edge, edge-edge, degenerate ring"
+        }
+      ],
+      "code": null
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "all tools report ring self-intersection for i105"
+        }
+      ],
+      "code": null
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "QIE spells INTERSECTION, tools spell INTERSECTING; val3dity class comes from the GEOS message text; CityDoctor ignores crossings within 1 % of a segment end"
+        }
+      ],
+      "code": null
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "val3dity 2.2.0 gives 202, 2.7.0 gives 201 for the same file: bundled GEOS changed"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+      "text": "own output only",
+      "versions": "0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "default 0.01 m in val3dity and CityDoctor; Healer uses sqrt(3)/2 * 10^-decimals and a minimax plane"
+        }
+      ]
+    },
+    {
+      "code": "RE_S_PLANE_RELAXED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event; target as its comment in QualityResult.cs states"
+        }
+      ]
+    },
+    {
+      "code": "RE_S_WALL_PLANE_SPLIT",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event: a wall that is not planar is split into patches (not the normal case)"
+        }
+      ]
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "val3dity 20 deg (1 deg before 2.x); CityDoctor 1 deg and off by default"
+        }
+      ],
+      "code": null
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "Equivalent on the four fixtures; algorithms differ"
+        }
+      ],
+      "code": null
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "CityDoctor needs every vertex of the hole outside; partly outside holes go to INTERSECTING_RINGS"
+        }
+      ],
+      "code": null
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "CityDoctor also reports duplicated rings here"
+        }
+      ],
+      "code": null
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "no_equivalent"
+        }
+      ],
+      "code": null
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_S_TOO_FEW_POLYGONS",
+          "target_type": "defect",
+          "relation": "no_equivalent"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "GE_S_NOT_CLOSED",
+      "text": "own output only",
+      "versions": "0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity snaps within 0.001 m and tests the triangulated shell; CityDoctor tests original edges with exact vertex identity"
+        }
+      ]
+    },
+    {
+      "code": "RE_B_HOLES_FILLED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event; target as its comment in QualityResult.cs states"
+        }
+      ]
+    },
+    {
+      "code": "RE_S_HOLE_FILLED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event; target as its comment in QualityResult.cs states"
+        }
+      ]
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "val3dity merged 303+304 on 2017-10-27; dangling faces are NOT_CLOSED in CityDoctor"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "GE_S_NON_MANIFOLD_EDGE",
+      "text": "own output only",
+      "versions": "0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "see previous row; i304_1 is in fact an open T-junction, not a non-manifold edge"
+        }
+      ]
+    },
+    {
+      "code": "RE_S_SPLIT_COMPONENT",
+      "versions": "0.4.1",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "order: CityDoctor reports an open part first"
+        }
+      ]
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "a roof tip touching the floor: val3dity invalid, CityDoctor valid"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "text": "own output only",
+      "versions": "0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "val3dity result depends on face order"
+        }
+      ]
+    },
+    {
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "no_equivalent",
+          "note": "val3dity 308 disappeared; 405 took over for solids"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "RE_S_SURFACE_TYPE_RECLASSIFIED",
+      "text": "roof to wall",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "SE-bldg:RS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event: a surface tagged as roof but vertical is retyped as wall"
+        }
+      ]
+    },
+    {
+      "code": "RE_B_DUPLICATE_SURFACES_REMOVED",
+      "versions": "history before 0.4.1, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SU_POLYGONS_OVERLAP",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event, read from its name; also in doc/DevelopmentLog.md"
+        }
+      ]
+    },
+    {
+      "code": "RE_B_BOUNDARY_ALIGNED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "ucd:GE_SU_POINT_TOUCH",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event: collinear vertices are inserted on a boundary so that it matches its neighbour"
+        }
+      ]
+    },
+    {
+      "code": "GE_G_MISSING_EXTERIOR_POSLIST",
+      "text": "exterior missing",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "polygon or triangle without exterior ring"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_NO_VALID_GEOMETRY",
+      "text": "surface without valid geometry",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "boundary surface without geometry; the S in the code means surface, not shell"
+        }
+      ]
+    },
+    {
+      "code": "GE_P_MISSING_EXTERIOR_RING",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "older code, read from its name: today GE_G_MISSING_EXTERIOR_POSLIST"
+        }
+      ]
+    },
+    {
+      "code": "GE_XML_INVALID_POSLIST",
+      "text": "missing or unreadable triple",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the code also fires when the posList is missing"
+        },
+        {
+          "target": "ucd:SC-core:CM-SCHEMA_INVALID",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "a number that cannot be parsed is a schema error; a coordinate count that is not a multiple of three is not"
+        }
+      ]
+    },
+    {
+      "code": "GE_BP_NO_VALID_SURFACES",
+      "text": "no usable surfaces",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "derived result: no usable surface is left after the other checks; no entry of its own"
+        }
+      ]
+    },
+    {
+      "code": "GE_S_NO_VALID_POLYGONS",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_EMPTY",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "older code, read from its name"
+        }
+      ]
+    },
+    {
+      "code": "GE_SO_BUILDINGPARTS_OVERLAP",
+      "versions": "0.4.1",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BP-OVERLAP",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "a sampled point test on its own healed output, not a volume intersection"
+        }
+      ]
+    },
+    {
+      "code": "RE_B_EMBEDDED_APPENDAGE_MERGED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BP-OVERLAP",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event; target as its comment in QualityResult.cs states"
+        }
+      ]
+    },
+    {
+      "code": "RE_B_EMBEDDED_APPENDAGE_REMOVED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BP-OVERLAP",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event; target as its comment in QualityResult.cs states"
+        }
+      ]
+    },
+    {
+      "code": "SE_BP_MISSING_GROUND_SURFACE",
+      "text": "no valid ground",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-NO_GROUND_SURFACE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "SE_BP_MISSING_ROOF_SURFACE",
+      "text": "no valid roof",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-NO_ROOF_SURFACE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "SE_BP_TOO_FEW_WALL_SURFACES",
+      "text": "no valid wall",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-NO_WALL_SURFACE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "despite its name the code fires only when there is no wall at all"
+        }
+      ]
+    },
+    {
+      "code": "RE_S_SURFACE_TYPE_RECLASSIFIED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:BS-WRONG_TYPE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event; target as its comment in QualityResult.cs states"
+        }
+      ]
+    },
+    {
+      "code": "SE_ATTRIBUTE_MISSING_GML_ID",
+      "text": "missing ID",
+      "versions": "CityGmlHealer 0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "ucd:RI-gml:ID-MISSING",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "a warning in the tool, not a validity error"
+        }
+      ]
+    },
+    {
+      "code": "RE_ATTRIBUTE_GENERATED_GML_ID",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "maps_to": [
+        {
+          "target": "ucd:RI-gml:ID-MISSING",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "repair event; target as its comment in QualityResult.cs states"
+        }
+      ]
+    },
+    {
+      "code": "GE_BP_HEALING_FAILED",
+      "versions": "0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "note": "a repair failure with phase and reason, not a defect of the model",
+      "maps_to": []
+    },
+    {
+      "code": "GE_B_INVALID_BUILDING_PARTS",
+      "versions": "0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "note": "outcome: the building is marked invalid after a failure",
+      "maps_to": []
+    },
+    {
+      "code": "GE_G_INVALID_POSLIST",
+      "versions": "0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "note": "a wrapper; the ring code it carries as cause is the defect",
+      "maps_to": []
+    },
+    {
+      "code": "GE_S_INVALID_GEOMETRY",
+      "versions": "0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "note": "derived: a surface has invalid geometry; the underlying code is the defect",
+      "maps_to": []
+    },
+    {
+      "code": "GE_S_MULTIPLE_GEOMETRIES_IGNORED",
+      "versions": "0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "note": "a constant; no place that raises it was found",
+      "maps_to": []
+    },
+    {
+      "code": "SE_BUILDING_NO_VALID_BUILDING_PARTS",
+      "versions": "0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "note": "aggregate: no valid part is left",
+      "maps_to": []
+    },
+    {
+      "code": "SE_CITYMODEL_NO_VALID_BUILDINGS",
+      "versions": "0.4.1, commit 800fbf7f07",
+      "kind": "check",
+      "note": "aggregate: no building, or none valid, also after a function filter",
+      "maps_to": []
+    },
+    {
+      "code": "RE_BP_SURFACES_CHANGED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "note": "repair event",
+      "maps_to": []
+    },
+    {
+      "code": "RE_B_COORDINATES_SNAPPED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "note": "repair event: coordinates were moved beyond plain rounding",
+      "maps_to": []
+    },
+    {
+      "code": "RE_B_EDGES_SIMPLIFIED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "note": "repair event: spare collinear vertices were removed",
+      "maps_to": []
+    },
+    {
+      "code": "RE_S_MERGED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "note": "repair event: coplanar neighbouring surfaces were merged",
+      "maps_to": []
+    },
+    {
+      "code": "GE_P_INVALID_RING",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "note": "older code, read from its name: a derived wrapper",
+      "maps_to": []
+    },
+    {
+      "code": "GE_S_INVALID_POLYGON",
+      "versions": "history before 0.4.1",
+      "kind": "check",
+      "note": "older code, read from its name: a derived wrapper",
+      "maps_to": []
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

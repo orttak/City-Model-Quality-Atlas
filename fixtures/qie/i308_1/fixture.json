@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i308_1",
+  "role": "defect",
+  "description": "Cube with all normals pointing inward.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "variant": "inside-out",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i308_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i308_1.gml",
+    "sha256": "2137574fc75a0da32431417de357c7120b19afb636ee3c25581d7bf79a746e84"
+  },
+  "availability": "reference_only",
+  "expected": "308 S_ALL_POLYGONS_WRONG_ORIENTATION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "405x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_ALL_POLYGONS_WRONG_ORIENTATIONx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "All polygons facing inward"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:GE-bldg:OP-OUTSIDE_SURFACE",
+  "defect": "ucd:GE-bldg:OP-OUTSIDE_SURFACE",
+  "evidence_level": "worked_case",
+  "causes": [
+    {
+      "cause": "the opening was placed from imagery with an offset",
+      "basis": "assumed"
+    },
+    {
+      "cause": "the opening hangs on the wrong wall",
+      "basis": "assumed"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "always: no repair method is known, and it is open whether the window or the wall is wrong"
+  ],
+  "evidence_needed": [
+    "oblique or street-level image of the facade, registered to the wall plane. It can settle which wall the opening belongs to, not its place to the centimetre"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Wrong host versus protrusion, reveal or projection error",
+      "action": "Restore host assignment or surveyed opening",
+      "precondition": "Project to verified host frame, check reveal and measured outline",
+      "avoid": "No snapping from unregistered views or a single occluded image",
+      "check_after": "Check containment in host plane, depth, paired aperture and IDs",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "street",
+        "oblique",
+        "mobile",
+        "tls",
+        "photo"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair statistics exist for this defect. Read the basis of every statement."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE-bldg_OP-OUTSIDE_SURFACE.json",
+      "type": "application/json",
+      "title": "Opening outside its surface"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

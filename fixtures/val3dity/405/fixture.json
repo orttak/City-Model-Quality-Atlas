@@ -1,0 +1,112 @@
+{
+  "type": "fixture",
+  "id": "V3D/405",
+  "role": "defect",
+  "description": "Pyramid with all normals pointing inward.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+      "variant": "inside-out",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/405.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/405.poly",
+    "sha256": "ca132cfa601ae419b7cc5cdc3cfb0c6f5043ea91bd98de4b75abdbcb01af5f01"
+  },
+  "availability": "included",
+  "expected": "405 S_ALL_POLYGONS_WRONG_ORIENTATION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "405x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_ALL_POLYGONS_WRONG_ORIENTATIONx1 SE_POLYGON_WITHOUT_SURFACEx4",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "files": [
+    {
+      "path": "405.poly",
+      "role": "geometry",
+      "sha256": "ca132cfa601ae419b7cc5cdc3cfb0c6f5043ea91bd98de4b75abdbcb01af5f01",
+      "bytes": 136
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "a974a39cd903ba9737ea16ac0bc79f881365a7ab32e6a3541fd89f5eb265f090",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        4,
+        4
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          0.6,
+          0.3,
+          0.7
+        ],
+        [
+          0.6,
+          0.3,
+          0.7
+        ]
+      ],
+      "operations": {
+        "405 WRONG_ORIENTATION_SHELL": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "All polygons facing inward"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

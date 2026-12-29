@@ -1,0 +1,79 @@
+{
+  "type": "requirement",
+  "id": "CO-bldg:BU-008",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.3.9 (8)",
+  "module": "building",
+  "citygml_classes": [
+    "bldg:_BoundarySurface",
+    "bldg:_Opening"
+  ],
+  "violated_when": "An opening is used on a boundary surface that has LoD2 only; or a LoD2 boundary surface has a hole; or an opening that lies within a surface is not also an inner hole of that surface; or the reveal of an opening does not belong to the adjacent boundary surface.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+      "relation": "breaks_part",
+      "note": "no opening on a boundary surface that has LoD2 only"
+    },
+    {
+      "defect": "ucd:GE-bldg:OP-OUTSIDE_SURFACE",
+      "relation": "related",
+      "note": "the requirement asks that an opening in a surface is also a hole of that surface"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-008",
+      "text": "opening_LoD",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-03",
+      "text": "opening outside host",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "the requirement asks that an opening lying in a surface is also a hole of that surface"
+    },
+    {
+      "source": "plateau",
+      "code": "L-bldg-07",
+      "text": "LoD4 opening boundary mismatch",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
+      "type": "application/json",
+      "title": "Object type not allowed in this LoD"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE-bldg_OP-OUTSIDE_SURFACE.json",
+      "type": "application/json",
+      "title": "Opening outside its surface"
+    }
+  ]
+}

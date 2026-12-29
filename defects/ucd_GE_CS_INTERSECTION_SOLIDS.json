@@ -1,0 +1,108 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_CS_INTERSECTION_SOLIDS",
+  "id_status": "proposed",
+  "title": "Solids of a composite overlap",
+  "definition": "The interiors of two solids of one composite solid intersect.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "composite solid",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:CompositeSolid"
+  ],
+  "variants": [
+    {
+      "id": "small-overlap",
+      "title": "Neighbouring solids overlap slightly",
+      "description": "Adjacent members overlap by a thin slab."
+    },
+    {
+      "id": "void-filler",
+      "title": "Solid that fills the cavity of another",
+      "description": "One solid fills the cavity of its neighbour and overlaps it."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:GE-bldg:BP-OVERLAP",
+      "difference": "Members of one composite solid, or building parts with their own solids.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "autor3pair",
+      "code": "SolidIr3pair501",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "repair routine named after the val3dity code"
+    },
+    {
+      "source": "bonn-axioms",
+      "code": null,
+      "text": "uncovered cell or non-boundary cell intersection",
+      "versions": "Groeger and Pluemer, PFG 2010 (summary of the 2011-2012 papers)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "axioms of a theory (cells meet only in shared boundaries; space fully covered), read as a summary only"
+    },
+    {
+      "source": "val3dity",
+      "code": "501",
+      "text": "intersecting solids",
+      "versions": "2.7.0, commit ea024d2e59, docs/errors.rst",
+      "kind": "check",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "V3D/501",
+      "link": "label",
+      "variant": "small-overlap",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/val3dity/501/fixture.json"
+    },
+    {
+      "fixture": "V3D/501_1",
+      "link": "label",
+      "variant": "void-filler",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/val3dity/501_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_CS_INTERSECTION_SOLIDS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE-bldg_BP-OVERLAP.json",
+      "type": "application/json",
+      "title": "Building parts overlap"
+    }
+  ]
+}

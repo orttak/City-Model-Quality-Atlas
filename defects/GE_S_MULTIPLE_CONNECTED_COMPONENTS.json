@@ -1,0 +1,247 @@
+{
+  "type": "defect",
+  "id": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+  "id_status": "ogc",
+  "title": "Shell in several pieces",
+  "definition": "The polygons of a shell form more than one connected piece.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "shell",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "variants": [
+    {
+      "id": "floating-face",
+      "title": "Floating face",
+      "description": "An extra face does not touch the shell."
+    },
+    {
+      "id": "separate-volumes",
+      "title": "Separate volumes in one shell",
+      "description": "Two closed bodies that do not touch are stored as one shell."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_S_NON_MANIFOLD_VERTEX",
+      "difference": "Pieces that do not touch at all, or pieces that meet in a single point.",
+      "basis": "definition"
+    },
+    {
+      "defect": "ucd:GE-bldg:BP-DISCONNECTED",
+      "difference": "Pieces inside one shell, or separate building parts of one building.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "areAll3AnglesConnected",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Shellr3pair305",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "order: CityDoctor reports an open part first"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "order: CityDoctor reports an open part first"
+    },
+    {
+      "source": "citydoctor",
+      "code": "S_GEOMETRIC_SIMPLIFIER",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citydoctor",
+      "code": "S_WRONG_DORMERS",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_S_SPLIT_COMPONENT",
+      "versions": "0.4.1",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "order: CityDoctor reports an open part first"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS-CONCOMP",
+      "text": "Disconnected solid",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "text": "multiple connected components",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L18",
+      "text": "Polygons of a composite surface overlap or do not touch",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "second condition of L18: a polygon touches no other; L18 holds for every composite surface, the OGC code for the shell of a solid; second condition of L18, on any composite surface"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "305",
+      "text": "SEPARATE_PARTS",
+      "versions": "v1.0 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same",
+      "note": "another name for the same code number"
+    },
+    {
+      "source": "val3dity",
+      "code": "GE_S_SEPARATE_PARTS",
+      "text": "printed name of 305 SEPARATE_PARTS",
+      "versions": "v1.0 to v1.4-2017-11-08",
+      "kind": "check",
+      "relation": "same",
+      "note": "another name for the same code number"
+    },
+    {
+      "source": "val3dity",
+      "code": "305",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "order: CityDoctor reports an open part first"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/QA-CS-CONCOMP",
+      "link": "label",
+      "variant": "separate-volumes",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/QA-CS-CONCOMP/fixture.json"
+    },
+    {
+      "fixture": "HFT/QA-CS-CONCOMPGK",
+      "link": "label",
+      "variant": "separate-volumes",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/QA-CS-CONCOMPGK/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001",
+      "link": "label",
+      "variant": "separate-volumes",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/i305_1",
+      "link": "label",
+      "variant": "floating-face",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i305_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/i305_2",
+      "link": "label",
+      "variant": "separate-volumes",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i305_2/fixture.json"
+    },
+    {
+      "fixture": "V3D/305",
+      "link": "label",
+      "variant": "floating-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/305/fixture.json"
+    },
+    {
+      "fixture": "V3D/305_1",
+      "link": "label",
+      "variant": "separate-volumes",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/305_1/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_S_MULTIPLE_CONNECTED_COMPONENTS.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NON_MANIFOLD_VERTEX.json",
+      "type": "application/json",
+      "title": "Non-manifold vertex"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE-bldg_BP-DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Building part not connected"
+    }
+  ]
+}

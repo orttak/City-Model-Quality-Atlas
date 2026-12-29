@@ -1,0 +1,148 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001",
+  "role": "defect",
+  "description": "Gabled house; one of two holes of a wall lies inside the other.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_INNER_RINGS_NESTED",
+      "variant": "hole-in-hole",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001.gml",
+    "sha256": "c05cbe9185da354b6a01a871016c1996d73a6714b818f73a6b488f523dbd7b49"
+  },
+  "availability": "included",
+  "expected": "207 P_INNER_RINGS_NESTED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "207x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_INNER_RINGS_NESTEDx1 SE_BS_UNFRAGMENTEDx1",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "location": {
+    "faces": [
+      1
+    ],
+    "basis": "report of val3dity 2.7.0 and CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS-GE-gml-PO-0005-T0001.gml",
+      "role": "geometry",
+      "sha256": "c05cbe9185da354b6a01a871016c1996d73a6714b818f73a6b488f523dbd7b49",
+      "bytes": 7718
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "08f964dae3be51b48a59946682c1b86cdc0ddf02d7d2903d13eb95a8709659f2",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "operations": {
+        "207 INNER_RINGS_NESTED": 1,
+        "302 SHELL_NOT_CLOSED": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "path": "repaired/citygmlhealer-0.4.1.gml",
+      "sha256": "abfe5cddf103ea3521df9ac5f8de1cf4d01e74a8ebe29aa60c874d5ca5646a12",
+      "verdict": "not_valid",
+      "after": {
+        "val3dity 2.7.0": "P_INNER_RINGS_NESTED",
+        "CityDoctor 3.18.3": "P_INNER_RINGS_NESTED"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "difference": "not valid, 37.83 m3 instead of 56.25"
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_INNER_RINGS_NESTED.json",
+      "type": "application/json",
+      "title": "Nested inner rings"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "type": "defect",
+  "id": "GE_P_INTERIOR_DISCONNECTED",
+  "id_status": "ogc",
+  "title": "Polygon interior disconnected",
+  "definition": "Rings touch so that the interior of the polygon falls into separate pieces.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "polygon",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon"
+  ],
+  "variants": [
+    {
+      "id": "one-hole-splits",
+      "title": "One hole splits the polygon",
+      "description": "A single hole touches the outer ring so that the face falls into two areas."
+    },
+    {
+      "id": "two-holes-split",
+      "title": "Several rings split the polygon",
+      "description": "Rings that touch each other or the outline separate the face."
+    },
+    {
+      "id": "unspecified",
+      "title": "Interior disconnected in the top face",
+      "description": "Upstream states the condition without naming the rings that cause it."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_P_INTERSECTION_RINGS",
+      "difference": "Rings that cross, or rings that only touch but split the face.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "hasInteriorDisconnected",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "no: same reason as 201"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Polyr3pair201",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "Equivalent on the four fixtures; algorithms differ"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_INTERIOR_DISCONNECTED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "unresolved",
+      "note": "Equivalent on the four fixtures; algorithms differ"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": null,
+      "versions": "0.4.1",
+      "kind": "no_code",
+      "relation": "no_equivalent",
+      "note": "Equivalent on the four fixtures; algorithms differ"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "POLYGON_VOID_ERROR",
+      "text": "polygon void error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "broader",
+      "note": "rings that touch in more than one point"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_P_INTERIOR_DISCONNECTED",
+      "text": "interior disconnected",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L13",
+      "text": "interior rings",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L13 condition 2: touching rings split the polygon"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_P_INTERIOR_DISCONNECTED",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "205",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "unresolved",
+      "note": "Equivalent on the four fixtures; algorithms differ"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0001",
+      "link": "label",
+      "variant": "one-hole-splits",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0003-T0001/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002",
+      "link": "label",
+      "variant": "two-holes-split",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002/fixture.json"
+    },
+    {
+      "fixture": "QIE/i205_1",
+      "link": "label",
+      "variant": "unspecified",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i205_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/205",
+      "link": "label",
+      "variant": "unspecified",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/205/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_P_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_INTERSECTION_RINGS.json",
+      "type": "application/json",
+      "title": "Rings of a polygon intersect"
+    }
+  ]
+}

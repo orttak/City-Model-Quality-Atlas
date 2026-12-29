@@ -1,0 +1,68 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:SE-bldg:BS-NORMAL_SIDE",
+  "defect": "ucd:SE-bldg:BS-NORMAL_SIDE",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Room hierarchy error versus permitted internal subspace",
+      "action": "Restore indoor hierarchy and matched boundaries",
+      "precondition": "Trace indoor containment, local placements and classified faces",
+      "avoid": "Exterior image cannot justify editing internal space",
+      "check_after": "Check containment, normal roles and room connectivity",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "tls",
+        "lod"
+      ]
+    },
+    {
+      "alternatives": "Reversed winding versus opposite shell role",
+      "action": "Reverse only confirmed winding with dependent indices",
+      "precondition": "Propagate adjacency and distinguish cavity from exterior",
+      "avoid": "Open shell or ambiguous interior makes sign unreliable",
+      "check_after": "Check signed volume by role, shared edges, textures and normals",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "bim",
+        "lod"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_BS-NORMAL_SIDE.json",
+      "type": "application/json",
+      "title": "Boundary surface faces the wrong side"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

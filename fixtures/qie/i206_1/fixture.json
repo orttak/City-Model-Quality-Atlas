@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i206_1",
+  "role": "defect",
+  "description": "Unit cube with a hole outside the top face.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_HOLE_OUTSIDE",
+      "variant": "fully-outside",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i206_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i206_1.gml",
+    "sha256": "ee5056925128b3bfe755f881960f16e7cbdc13a30513db160c02c7096f234d4a"
+  },
+  "availability": "reference_only",
+  "expected": "206 P_HOLE_OUTSIDE",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "206x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_HOLE_OUTSIDEx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_HOLE_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Hole outside its polygon"
+    }
+  ]
+}

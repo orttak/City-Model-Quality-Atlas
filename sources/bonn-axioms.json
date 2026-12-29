@@ -1,0 +1,41 @@
+{
+  "type": "source",
+  "id": "bonn-axioms",
+  "title": "Groeger and Pluemer, consistency axioms",
+  "version": "PFG 2010",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "one condition in own words",
+    "note": "Licence terms not recorded."
+  },
+  "codes": [
+    {
+      "text": "uncovered cell or non-boundary cell intersection",
+      "versions": "Groeger and Pluemer, PFG 2010 (summary of the 2011-2012 papers)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CS_INTERSECTION_SOLIDS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "axioms of a theory (cells meet only in shared boundaries; space fully covered), read as a summary only"
+        }
+      ],
+      "code": null
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

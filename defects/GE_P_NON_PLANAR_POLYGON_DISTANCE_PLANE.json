@@ -1,0 +1,314 @@
+{
+  "type": "defect",
+  "id": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+  "id_status": "ogc",
+  "title": "Polygon not planar (distance to plane)",
+  "definition": "A point of a polygon lies farther from the fitted plane than the distance tolerance. The tolerance must be stated with the finding.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "polygon",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Polygon"
+  ],
+  "decidable_from": "observation",
+  "variants": [
+    {
+      "id": "vertex-off-plane",
+      "title": "One vertex off the plane",
+      "description": "One vertex of the outer ring was moved out of the plane of the others."
+    },
+    {
+      "id": "hole-vertex-off-plane",
+      "title": "Vertex of a hole off the plane",
+      "description": "A vertex of an inner ring lies outside the plane of the polygon."
+    },
+    {
+      "id": "tolerance-series",
+      "title": "Series near the tolerance",
+      "description": "The same vertex moved by 10 cm, 1 cm, 1 mm, 0.1 mm, 0.01 mm. The verdict depends on the tolerance; no result is stated upstream."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+      "difference": "Distance: a vertex lies away from the plane. Normals: the distance test passes, but the face is folded. In CityDoctor the option `type` decides which of the two is tested; the default is the distance.",
+      "basis": "measured"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "QIE/t203_2 (1 cm) is valid at 0.01 m, invalid at 0.001 m; t203_1 (10 cm) becomes valid at 0.1 m",
+      "basis": "measured",
+      "evidence": "D06 section 4"
+    },
+    {
+      "observation": "The second planarity measure (normals, val3dity 204 at 20 deg) is off by default in CityDoctor: QIE/i204_1 and i204_2 are valid there",
+      "basis": "measured"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isCoplanar",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes; also reports t203_2-t203_5, where val3dity says valid"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Polyr3pair203",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "default 0.01 m in val3dity and CityDoctor; Healer uses sqrt(3)/2 * 10^-decimals and a minimax plane"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "default 0.01 m in val3dity and CityDoctor; Healer uses sqrt(3)/2 * 10^-decimals and a minimax plane"
+    },
+    {
+      "source": "citydoctor",
+      "code": "P_NON_PLANAR_POLYGON",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citydoctor",
+      "code": "P_NON_PLANAR_POLYGON_CPP",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method; present, not registered, needs a native library"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+      "text": "own output only",
+      "versions": "0.4.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "default 0.01 m in val3dity and CityDoctor; Healer uses sqrt(3)/2 * 10^-decimals and a minimax plane"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_S_PLANE_RELAXED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event; target as its comment in QualityResult.cs states"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_S_WALL_PLANE_SPLIT",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event: a wall that is not planar is split into patches (not the normal case)"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CP-PLAN",
+      "text": "Non-planar polygon (distance, normal)",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "broader",
+      "note": "CP-PLAN has the variants CP-PLANDIST (0.01 m) and CP-PLANTRI"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CP_PLANNATIVE",
+      "versions": "CityDoctor 1 code, OGC 16-064r1 table 1",
+      "kind": "code",
+      "relation": "related",
+      "note": "set beside rows 8 and 9 of table 1, which has no cell borders in the PDF either; the row cannot be fixed from the report"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "POLYGON_NON_PLANAR",
+      "text": "polygon non planar",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "tolerance is the user parameter planarityLimit"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "POLYGON_VOID_PLANARITY_ERROR",
+      "text": "polygon void planarity error",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "only the plane of an inner ring against the plane of the outer ring (Geometrie.cpp 9817)"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+      "text": "non planar polygon distance plane",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L11",
+      "text": "planarity",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "LoD1, no tolerance stated"
+    },
+    {
+      "source": "plateau",
+      "code": "L12",
+      "text": "planarity tolerance",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same_conditional",
+      "note": "LoD2 and LoD3, 0.03 m, to be agreed per project"
+    },
+    {
+      "source": "qualityade",
+      "code": "GE_P_NON_PLANAR",
+      "versions": "QualityADE 0.1 to 0.1.3 (repository commit 6169879a73)",
+      "kind": "code",
+      "relation": "broader",
+      "note": "one code for both planarity defects; split into two codes in 0.1.4"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_P_NON_PLANAR",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "203",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "default 0.01 m in val3dity and CityDoctor; Healer uses sqrt(3)/2 * 10^-decimals and a minimax plane"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0002-T0001",
+      "link": "described",
+      "variant": "vertex-off-plane",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0002-T0001/fixture.json"
+    },
+    {
+      "fixture": "QIE/t203_1",
+      "link": "boundary_case",
+      "variant": "tolerance-series",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/t203_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/t203_2",
+      "link": "boundary_case",
+      "variant": "tolerance-series",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/t203_2/fixture.json"
+    },
+    {
+      "fixture": "QIE/t203_3",
+      "link": "boundary_case",
+      "variant": "tolerance-series",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/t203_3/fixture.json"
+    },
+    {
+      "fixture": "QIE/t203_4",
+      "link": "boundary_case",
+      "variant": "tolerance-series",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/t203_4/fixture.json"
+    },
+    {
+      "fixture": "QIE/t203_5",
+      "link": "boundary_case",
+      "variant": "tolerance-series",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/t203_5/fixture.json"
+    },
+    {
+      "fixture": "V3D/203",
+      "link": "label",
+      "variant": "vertex-off-plane",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/203/fixture.json"
+    },
+    {
+      "fixture": "V3D/203_1",
+      "link": "label",
+      "variant": "hole-vertex-off-plane",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/203_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/203_2",
+      "link": "label",
+      "variant": "vertex-off-plane",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/203_2/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION.json",
+      "type": "application/json",
+      "title": "Polygon folded (deviating normals)"
+    }
+  ]
+}

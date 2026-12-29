@@ -1,0 +1,56 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CM-UNIT_MISMATCH",
+  "id_status": "proposed",
+  "title": "Unit mismatch",
+  "definition": "The declared unit and the real unit differ; numbers are far too large or too small.",
+  "category": {
+    "domain": "semantics",
+    "kind": "reference",
+    "level": "feature",
+    "iso19157_element": "DQ_DomainConsistency"
+  },
+  "citygml_classes": [
+    "gml:Envelope, uom"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "wrong unit",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "same"
+    },
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "numeric magnitude or format",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "narrower",
+      "note": "the symptom (numbers far too large), not the cause"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CM-UNIT_MISMATCH.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

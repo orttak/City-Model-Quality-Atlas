@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_CC_NOT_CONNECTED",
+  "id_status": "proposed",
+  "title": "Composite curve not connected",
+  "definition": "A member curve does not start where the previous one ends.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "composite curve",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:CompositeCurve"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L17",
+      "text": "gap",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_CC_NOT_CONNECTED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

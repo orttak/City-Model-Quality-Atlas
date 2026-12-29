@@ -1,0 +1,163 @@
+{
+  "type": "guide",
+  "id": "guide:GE_S_NOT_CLOSED",
+  "defect": "GE_S_NOT_CLOSED",
+  "evidence_level": "validated_for_a_narrow_case",
+  "causes": [
+    {
+      "cause": "one face is missing",
+      "basis": "measured",
+      "evidence": "QIE/i302_1, V3D/302, SO-0002-T0001"
+    },
+    {
+      "cause": "vertices that should coincide are apart (10 cm, 1 cm, 1 mm)",
+      "basis": "measured",
+      "evidence": "QIE/t302_1, t302_2, t302_3"
+    },
+    {
+      "cause": "T-junction: a vertex lies on the edge of a neighbour",
+      "basis": "measured",
+      "evidence": "QIE/v012, i304_1"
+    },
+    {
+      "cause": "a reference to a surface cannot be resolved",
+      "basis": "assumed",
+      "evidence": "see dangling reference record"
+    },
+    {
+      "cause": "the geometry is open on purpose and stored as a solid",
+      "basis": "assumed"
+    }
+  ],
+  "repair_results": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 6,
+      "valid_in_both_validators_after": 6,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured",
+      "known_building": {
+        "files": 1,
+        "restored": 1,
+        "valid_but_different": 0,
+        "not_valid": 0
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "defective_files": 2,
+      "valid_in_both_validators_after": 1,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": 1,
+      "surface_types_changed": 1,
+      "known_building": {
+        "files": 1,
+        "restored": 1,
+        "valid_but_different": 0,
+        "not_valid": 0
+      }
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "fill the hole from its edge loop",
+      "tool": "AUTOr3pair 1.0.0 (Shellr3pair302)",
+      "result": "6/6 valid in both; SO-0002-T0001: true building restored; QIE/i302_1: 5 -> 6 polygons, no new vertex",
+      "basis": "measured",
+      "evidence": "D13_repair_by_class.csv"
+    },
+    {
+      "method": "same tool on a gap between vertices",
+      "tool": "AUTOr3pair 1.0.0 (fallback: wrapped hull)",
+      "result": "QIE/t302_2 (1 cm gap): valid in both, volume 1.0 -> 2.57 m3, extent 1.0 -> 1.59 m, 6 -> 30 polygons; t302_1 the same",
+      "basis": "measured",
+      "evidence": "D06 section 6; repair_result.csv"
+    },
+    {
+      "method": "same tool on a 1 mm gap",
+      "tool": "AUTOr3pair 1.0.0",
+      "result": "QIE/t302_3: valid in both, extent unchanged, one vertex merged",
+      "basis": "measured"
+    },
+    {
+      "method": "whole-building healing",
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "SO-0002-T0001: valid in both, true building restored",
+      "side_effects": "3 of 21 ids lost; RoofSurface objects 1 -> 2: the new face got a type nobody checked",
+      "basis": "measured"
+    }
+  ],
+  "validated_repairs": [
+    {
+      "method": "fill one missing flat face bounded by one closed edge loop, without moving a vertex",
+      "evidence": "true building restored in 1 of 1 file (SO-0002-T0001), one operation",
+      "limit": "1 file; geometry only: the same run rewrote all surface types, and types were not compared"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "the cause is a gap between vertices larger than the snap tolerance: the tool wraps the solid (2.57 times the volume, still valid)",
+    "the repair adds vertex positions or changes the extent",
+    "the type of the new face (roof, wall, ground) is unknown",
+    "the geometry is a MultiSurface: closure is not required there",
+    "only CityDoctor reports it: it may be a dangling face or a T-junction"
+  ],
+  "evidence_needed": [
+    "whether a face exists at the hole and which type it has: source model; orthophoto for a roof face; oblique or street-level image for a wall",
+    "for a gap: which of the two vertex positions is right: source model, LiDAR"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Gap, duplicated sheet or intentional open representation",
+      "action": "Restore matched face or subdivide shared edges",
+      "precondition": "Trace incident faces and missing references before comparing physical surface",
+      "avoid": "No inferred cap for open MultiSurface or ambiguous gap",
+      "check_after": "Check edge incidence, vertex fans, intersections, connectedness and volume",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "photo",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "\"Valid after\" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean that the result matches the real building.",
+    "All figures come from small test files. The known building is one gabled house (the SimpleSolid series). Nothing was measured on real city data.",
+    "AUTOr3pair rewrote the surface types in every run; types and ids were not compared afterwards."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

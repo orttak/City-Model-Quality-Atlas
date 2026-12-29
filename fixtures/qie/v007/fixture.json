@@ -1,0 +1,52 @@
+{
+  "type": "fixture",
+  "id": "QIE/v007",
+  "role": "control",
+  "description": "A real building.",
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/v007.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/v007.gml",
+    "sha256": "38cf462a87cb450dfcb7f57f7de090e2ae68dc990c6aa3f419f6aeef36ac3b83"
+  },
+  "availability": "reference_only",
+  "expected": "valid",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "valid",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "demonstrates": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    }
+  ]
+}

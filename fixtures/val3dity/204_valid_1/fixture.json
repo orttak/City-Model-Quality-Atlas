@@ -1,0 +1,67 @@
+{
+  "type": "fixture",
+  "id": "V3D/204_valid_1",
+  "role": "control",
+  "description": "Cube with a 7 mm hump; normals deviate by 1.001 degrees. Valid upstream.",
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/204_valid_1.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/204_valid_1.poly",
+    "sha256": "30f5fd2001836cb02828b380ddc5e4b089ba899f5b48827d2800d1de9031fc5c"
+  },
+  "availability": "included",
+  "expected": "valid",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_POLYGON_WITHOUT_SURFACEx6",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "files": [
+    {
+      "path": "204_valid_1.poly",
+      "role": "geometry",
+      "sha256": "30f5fd2001836cb02828b380ddc5e4b089ba899f5b48827d2800d1de9031fc5c",
+      "bytes": 378
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "demonstrates": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

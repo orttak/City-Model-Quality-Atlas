@@ -1,0 +1,47 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CM-UNKNOWN_FEATURE_TYPE",
+  "id_status": "proposed",
+  "title": "Unknown feature type",
+  "definition": "The city model holds a feature type that the application schema does not define.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "core:CityModel"
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "L03",
+      "text": "unknown class",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CM-UNKNOWN_FEATURE_TYPE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}

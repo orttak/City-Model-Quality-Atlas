@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Requirement of the standard: a rule, not a defect and not a check",
+  "type": "object",
+  "required": [
+    "type",
+    "id",
+    "standard",
+    "section",
+    "module",
+    "citygml_classes",
+    "violated_when",
+    "wording"
+  ],
+  "properties": {
+    "type": {
+      "const": "requirement"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/requirement_id"
+    },
+    "standard": {
+      "type": "string",
+      "minLength": 1
+    },
+    "section": {
+      "type": "string",
+      "minLength": 1
+    },
+    "module": {
+      "enum": [
+        "core",
+        "building"
+      ]
+    },
+    "citygml_classes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "violated_when": {
+      "type": "string",
+      "minLength": 1
+    },
+    "wording": {
+      "type": "string",
+      "minLength": 1
+    },
+    "related_defects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "defect",
+          "relation"
+        ],
+        "properties": {
+          "defect": {
+            "$ref": "common.schema.json#/$defs/defect_id"
+          },
+          "relation": {
+            "enum": [
+              "breaks",
+              "breaks_part",
+              "related"
+            ]
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "codes_in_sources": {
+      "$ref": "common.schema.json#/$defs/codes_in_sources"
+    },
+    "links": {
+      "$ref": "common.schema.json#/$defs/links"
+    }
+  },
+  "additionalProperties": false
+}

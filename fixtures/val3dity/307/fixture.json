@@ -1,0 +1,119 @@
+{
+  "type": "fixture",
+  "id": "V3D/307",
+  "role": "defect",
+  "description": "Unit cube with one reversed face.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_POLYGON_WRONG_ORIENTATION",
+      "variant": "one-face-reversed",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/307.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/307.poly",
+    "sha256": "cbf282b0e891d111c827273386a25fe882fb39dfadccbd3f0f975eda33df8b27"
+  },
+  "availability": "included",
+  "expected": "307 S_POLYGON_WRONG_ORIENTATION",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "303x2 307x2",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_POLYGON_WRONG_ORIENTATIONx1 SE_POLYGON_WITHOUT_SURFACEx6",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "location": {
+    "faces": [
+      0
+    ],
+    "basis": "the only face whose normal points inward; both tools name its neighbours"
+  },
+  "files": [
+    {
+      "path": "307.poly",
+      "role": "geometry",
+      "sha256": "cbf282b0e891d111c827273386a25fe882fb39dfadccbd3f0f975eda33df8b27",
+      "bytes": 242
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "20c27e615004759502aea9ba6e0bcb0b6b34dfaf73e71e1c6e4180bc3c1f99b1",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        6,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "303 NON_MANIFOLD_CASE": 1,
+        "405 WRONG_ORIENTATION_SHELL": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_POLYGON_WRONG_ORIENTATION.json",
+      "type": "application/json",
+      "title": "Single polygon with wrong orientation"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

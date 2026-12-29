@@ -1,0 +1,146 @@
+{
+  "type": "fixture",
+  "id": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002",
+  "role": "defect",
+  "description": "Gabled house; a roof ring has three different points and is not closed.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_NOT_CLOSED",
+      "variant": "closing-point-missing",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002.gml",
+    "sha256": "8698f1cbebec97945832900b587aad757a5e616b74682f7d0f83040a959a505c"
+  },
+  "availability": "included",
+  "expected": "103 R_NOT_CLOSED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "302x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_R_NOT_CLOSEDx1",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "location": {
+    "faces": [
+      5
+    ],
+    "basis": "report of CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "SimpleSolid_SrefBS-GE-gml-LR-0001-T0002.gml",
+      "role": "geometry",
+      "sha256": "8698f1cbebec97945832900b587aad757a5e616b74682f7d0f83040a959a505c",
+      "bytes": 6984
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "0369ccda866021e6bbc56910af3f19debb6f5dc25b51fe7a434276c998afbf9d",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ],
+      "operations": {
+        "302 SHELL_NOT_CLOSED": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "path": "repaired/citygmlhealer-0.4.1.gml",
+      "sha256": "e5b5299880b36ed4e5360e79509e186333f1f44acc0d7a0c2030b51dfb5c6c50",
+      "verdict": "known_building_restored",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        7,
+        7
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          3.0,
+          5.0,
+          4.5
+        ],
+        [
+          3.0,
+          5.0,
+          4.5
+        ]
+      ]
+    }
+  ],
+  "known_correct": "HFT/SimpleSolid_SrefBS",
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Ring not closed"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

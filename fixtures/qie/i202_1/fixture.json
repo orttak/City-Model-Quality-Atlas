@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i202_1",
+  "role": "defect",
+  "description": "Unit cube with a duplicate inner ring in the top face.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_DUPLICATED_RINGS",
+      "variant": "same-hole-twice",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i202_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i202_1.gml",
+    "sha256": "145c52c4ee5f9b974689283026ebbcf4d697aaf15b6c19f967a579083fa325b7"
+  },
+  "availability": "reference_only",
+  "expected": "202 P_DUPLICATED_RINGS",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "201x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_INNER_RINGS_NESTEDx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_DUPLICATED_RINGS.json",
+      "type": "application/json",
+      "title": "Duplicated rings in a polygon"
+    }
+  ]
+}

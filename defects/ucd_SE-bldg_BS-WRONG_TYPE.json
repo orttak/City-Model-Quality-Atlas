@@ -1,0 +1,217 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-bldg:BS-WRONG_TYPE",
+  "id_status": "proposed",
+  "title": "Boundary surface with the wrong type",
+  "definition": "A boundary surface carries the wrong type (a wall stored as roof and the like), judged against the real building.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ThematicClassificationCorrectness"
+  },
+  "citygml_classes": [
+    "bldg:_BoundarySurface"
+  ],
+  "decidable_from": "observation",
+  "variants": [
+    {
+      "id": "roof-as-wall",
+      "title": "Roof stored as wall",
+      "description": "Roof stored as wall."
+    },
+    {
+      "id": "wall-as-roof",
+      "title": "Wall stored as roof",
+      "description": "Wall stored as roof."
+    },
+    {
+      "id": "ground-as-roof",
+      "title": "Ground stored as roof",
+      "description": "Ground stored as roof."
+    },
+    {
+      "id": "wall-as-ground",
+      "title": "Wall stored as ground",
+      "description": "Wall stored as ground."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-bldg:AB-NO_ROOF_SURFACE",
+      "difference": "If the roof is stored as wall, the building has no RoofSurface, but every polygon has a label.",
+      "basis": "measured",
+      "evidence": "own/05_roof_called_wall"
+    },
+    {
+      "defect": "SE-bldg:RS-FN",
+      "difference": "A direction check finds a wrong type only if the direction does not fit it. A vertical piece of roof can be real.",
+      "basis": "measured",
+      "evidence": "own/06_wall_called_roof"
+    },
+    {
+      "defect": "SE-bldg:WS-FN",
+      "difference": "As for the roof: the direction is a hint, the true type needs evidence.",
+      "basis": "upstream"
+    },
+    {
+      "defect": "SE-bldg:GS-FN",
+      "difference": "As for the roof: the direction is a hint, the true type needs evidence.",
+      "basis": "upstream"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "own/06_wall_called_roof: CityDoctor and the Healer report nothing",
+      "basis": "measured",
+      "evidence": "sem_codes/result.csv; D12"
+    },
+    {
+      "observation": "Rotterdam: 103 vertical roof surfaces are flagged; a vertical piece of roof can be real",
+      "basis": "measured",
+      "evidence": "D12 section 3"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "atlas-research",
+      "code": null,
+      "text": "CityJSON label index misassociation or missing values",
+      "versions": "this project, report D12",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "a CityJSON-only cause (semantics.values index wrong or missing), seen in D12; not a defect class of its own"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_NOT_WALL",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "related",
+      "note": "direction as a proxy for the type; found 1 of 4 mislabelled surfaces"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_NOT_GROUND",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "related",
+      "note": "direction as a proxy for the type; found 1 of 4 mislabelled surfaces"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_NOT_FLOOR",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "related",
+      "note": "direction as a proxy for the type; found 1 of 4 mislabelled surfaces"
+    },
+    {
+      "source": "citydoctor",
+      "code": "SE_BS_NOT_CEILING",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "related",
+      "note": "direction as a proxy for the type; found 1 of 4 mislabelled surfaces"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_S_SURFACE_TYPE_RECLASSIFIED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event; target as its comment in QualityResult.cs states"
+    },
+    {
+      "source": "plateau",
+      "code": "T-bldg-01",
+      "text": "boundary classification",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same",
+      "note": "checked by eye in PLATEAU"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "own/05_roof_called_wall",
+      "link": "label",
+      "variant": "roof-as-wall",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/05_roof_called_wall/fixture.json"
+    },
+    {
+      "fixture": "own/06_wall_called_roof",
+      "link": "label",
+      "variant": "wall-as-roof",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/06_wall_called_roof/fixture.json"
+    },
+    {
+      "fixture": "own/07_ground_called_roof",
+      "link": "label",
+      "variant": "ground-as-roof",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/07_ground_called_roof/fixture.json"
+    },
+    {
+      "fixture": "own/08_wall_called_ground",
+      "link": "label",
+      "variant": "wall-as-ground",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/own/08_wall_called_ground/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_AB-NO_ROOF_SURFACE.json",
+      "type": "application/json",
+      "title": "No RoofSurface"
+    },
+    {
+      "rel": "similar",
+      "href": "./SE-bldg_RS-FN.json",
+      "type": "application/json",
+      "title": "RoofSurface does not face up"
+    },
+    {
+      "rel": "similar",
+      "href": "./SE-bldg_WS-FN.json",
+      "type": "application/json",
+      "title": "WallSurface is not vertical"
+    },
+    {
+      "rel": "similar",
+      "href": "./SE-bldg_GS-FN.json",
+      "type": "application/json",
+      "title": "GroundSurface does not face down"
+    }
+  ]
+}

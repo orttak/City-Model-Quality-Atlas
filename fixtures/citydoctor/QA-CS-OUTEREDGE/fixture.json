@@ -1,0 +1,173 @@
+{
+  "type": "fixture",
+  "id": "HFT/QA-CS-OUTEREDGE",
+  "role": "defect",
+  "description": "Two gabled houses in one building; one is not closed.",
+  "demonstrates": [
+    {
+      "defect": "GE_S_NOT_CLOSED",
+      "variant": "open-second-component",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "citydoctor",
+    "path": "CityDoctorParent/CityDoctorValidation/src/test/resources/QA-CS-OUTEREDGE.gml",
+    "commit": "031f3296c9d4864d4ed9f907ef560fe9bc77b458",
+    "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2/-/blob/031f3296c9d4864d4ed9f907ef560fe9bc77b458/CityDoctorParent/CityDoctorValidation/src/test/resources/QA-CS-OUTEREDGE.gml",
+    "sha256": "31c9b08f9a9bcf99d55c88428adf37d31738d4177bc009f080d5b2e7424c2999"
+  },
+  "availability": "included",
+  "expected": "302 S_NOT_CLOSED",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "305x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_S_MULTIPLE_CONNECTED_COMPONENTSx1 GE_S_NOT_CLOSEDx1",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "location": {
+    "edges": [
+      [
+        [
+          2.0,
+          0.0,
+          3.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.0
+        ]
+      ],
+      [
+        [
+          2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          3.0
+        ],
+        [
+          1.0,
+          0.0,
+          3.5
+        ]
+      ],
+      [
+        [
+          1.0,
+          0.0,
+          3.5
+        ],
+        [
+          2.0,
+          0.0,
+          3.0
+        ]
+      ]
+    ],
+    "basis": "report of CityDoctor 3.18.3"
+  },
+  "files": [
+    {
+      "path": "QA-CS-OUTEREDGE.gml",
+      "role": "geometry",
+      "sha256": "31c9b08f9a9bcf99d55c88428adf37d31738d4177bc009f080d5b2e7424c2999",
+      "bytes": 9359
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "path": "repaired/citygmlhealer-0.4.1.gml",
+      "sha256": "6e1cbbc788b31e9e204fc4783e4ed3ba6437f2f6f51b0b225952c22bb8db9742",
+      "verdict": "not_valid",
+      "after": {
+        "val3dity 2.7.0": "S_MULTIPLE_CONNECTED_COMPONENTS",
+        "CityDoctor 3.18.3": "S_MULTIPLE_CONNECTED_COMPONENTS S_NOT_CLOSED"
+      },
+      "polygons": [
+        15,
+        15
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          5.0,
+          2.0,
+          3.5
+        ],
+        [
+          5.0,
+          2.0,
+          3.5
+        ]
+      ]
+    }
+  ],
+  "licence": {
+    "spdx": "LGPL-3.0-only",
+    "holder": "HFT Stuttgart",
+    "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/citydoctor.json",
+      "type": "application/json",
+      "title": "CityDoctor2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Shell not closed"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

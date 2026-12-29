@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/t203_5",
+  "role": "boundary_case",
+  "description": "Cube; one point of the top face moved up by 1e-5.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+      "variant": "tolerance-series",
+      "link": "boundary_case",
+      "note": "tolerance border case, no result stated upstream"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/t203_5.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/t203_5.gml",
+    "sha256": "3d4d78910056ce9233f4356031a9e2ee466d9ee7a0a531164d11780a4564cdf3"
+  },
+  "availability": "reference_only",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "valid",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "valid",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE.json",
+      "type": "application/json",
+      "title": "Polygon not planar (distance to plane)"
+    }
+  ]
+}

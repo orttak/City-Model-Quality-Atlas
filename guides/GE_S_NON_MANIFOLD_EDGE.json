@@ -1,0 +1,134 @@
+{
+  "type": "guide",
+  "id": "guide:GE_S_NON_MANIFOLD_EDGE",
+  "defect": "GE_S_NON_MANIFOLD_EDGE",
+  "evidence_level": "measured",
+  "causes": [
+    {
+      "cause": "an inner wall between two volumes stored in one shell",
+      "basis": "upstream",
+      "evidence": "AUTOr3pair data/README.md (303_4 internal face)"
+    },
+    {
+      "cause": "a face stored twice",
+      "basis": "upstream",
+      "evidence": "AUTOr3pair Shellr3pair303"
+    },
+    {
+      "cause": "two volumes that touch along an edge only",
+      "basis": "upstream",
+      "evidence": "AUTOr3pair data/README.md"
+    }
+  ],
+  "repair_results": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "defective_files": 4,
+      "valid_in_both_validators_after": 4,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": "not measured",
+      "surface_types_changed": "not measured",
+      "known_building": {
+        "files": 1,
+        "restored": 0,
+        "valid_but_different": 1,
+        "not_valid": 0
+      }
+    },
+    {
+      "tool": "CityGmlHealer 0.4.1",
+      "defective_files": 1,
+      "valid_in_both_validators_after": 0,
+      "files_with_new_vertex_positions": 0,
+      "files_with_changed_extent": 0,
+      "ids_lost": 0,
+      "surface_types_changed": 0,
+      "known_building": {
+        "files": 1,
+        "restored": 0,
+        "valid_but_different": 0,
+        "not_valid": 1
+      }
+    }
+  ],
+  "repair_methods": [
+    {
+      "method": "drop duplicate faces, or split the shell by walking half-edges",
+      "tool": "AUTOr3pair 1.0.0 (Shellr3pair303)",
+      "result": "4/4 valid in both. QIE/i304_2: one round, 7 -> 6 polygons. SO-0004-T0001: after 203 and 307, 49 rounds of 303 and then a global wrap (1002): 75.00 m3 instead of 56.25",
+      "basis": "measured",
+      "evidence": "D13_repair_by_class.csv; RepairReport.json"
+    },
+    {
+      "method": "whole-building healing",
+      "tool": "CityGmlHealer 0.4.1",
+      "result": "SO-0004-T0001: not valid, 23.19 m3",
+      "basis": "measured"
+    },
+    {
+      "method": "manual work",
+      "tool": "Alam et al. 2013",
+      "result": "the authors exclude automatic repair",
+      "basis": "upstream"
+    }
+  ],
+  "do_not_auto_repair_when": [
+    "always: no tool restored the true building (0 of 1), and one result is valid with a third more volume"
+  ],
+  "evidence_needed": [
+    "what was meant: one volume, two building parts, or a duplicate face. Source model, or a look at the object"
+  ],
+  "untested_proposals": [
+    {
+      "alternatives": "Gap, duplicated sheet or intentional open representation",
+      "action": "Restore matched face or subdivide shared edges",
+      "precondition": "Trace incident faces and missing references before comparing physical surface",
+      "avoid": "No inferred cap for open MultiSurface or ambiguous gap",
+      "check_after": "Check edge incidence, vertex fans, intersections, connectedness and volume",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "photo",
+        "tls"
+      ]
+    }
+  ],
+  "limitations": [
+    "\"Valid after\" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean that the result matches the real building.",
+    "All figures come from small test files. The known building is one gabled house (the SimpleSolid series). Nothing was measured on real city data.",
+    "AUTOr3pair rewrote the surface types in every run; types and ids were not compared afterwards."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/GE_S_NON_MANIFOLD_EDGE.json",
+      "type": "application/json",
+      "title": "Non-manifold edge"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

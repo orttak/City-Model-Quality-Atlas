@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i102_1",
+  "role": "defect",
+  "description": "Cube with one repeated vertex in a ring.",
+  "demonstrates": [
+    {
+      "defect": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "variant": "identical-neighbours",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i102_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i102_1.gml",
+    "sha256": "74e2b491637d4b4e6e2c345b3380e088919f049a9d18ac461f2b6447d6fd9308"
+  },
+  "availability": "reference_only",
+  "expected": "102 R_CONSECUTIVE_POINTS_SAME",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "102x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_R_CONSECUTIVE_POINTS_SAMEx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_R_CONSECUTIVE_POINTS_SAME.json",
+      "type": "application/json",
+      "title": "Repeated neighbouring point in a ring"
+    }
+  ]
+}

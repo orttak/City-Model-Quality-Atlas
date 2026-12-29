@@ -1,0 +1,125 @@
+{
+  "type": "fixture",
+  "id": "V3D/403",
+  "role": "defect",
+  "description": "Cube; the pyramid cavity lies outside.",
+  "demonstrates": [
+    {
+      "defect": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+      "variant": "cavity-outside",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "val3dity",
+    "path": "data/test_geometry_generic/403.poly",
+    "commit": "ea024d2e59c8fc9d69bbb14f262b6f15443c020d",
+    "url": "https://github.com/tudelft3d/val3dity/blob/ea024d2e59c8fc9d69bbb14f262b6f15443c020d/data/test_geometry_generic/403.poly",
+    "sha256": "f5d0921aa1620c9e745cb5ef5f1443be92094ae9357bad8fd04ec203466e9fc5"
+  },
+  "availability": "included",
+  "expected": "403 V3D_403",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "403x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "SE_POLYGON_WITHOUT_SURFACEx6",
+      "note": "planarity by distance (default); result carried over from another run"
+    }
+  ],
+  "location": {
+    "shells": [
+      1
+    ],
+    "basis": "report of val3dity 2.7.0"
+  },
+  "files": [
+    {
+      "path": "basecube.poly",
+      "role": "outer_shell",
+      "sha256": "cf1b83cfe3f31dc540ba7949be03249c5da804c6c4d27d69c3c498d99b84715f",
+      "bytes": 242,
+      "source_path": "data/test_valid/basecube.poly"
+    },
+    {
+      "path": "403.poly",
+      "role": "inner_shell",
+      "sha256": "f5d0921aa1620c9e745cb5ef5f1443be92094ae9357bad8fd04ec203466e9fc5",
+      "bytes": 136
+    }
+  ],
+  "repairs": [
+    {
+      "tool": "AUTOr3pair 1.0.0",
+      "path": "repaired/autor3pair-1.0.0.city.json",
+      "sha256": "9a7b4e09d7d84ccbdb3795062c0cb7d63560855001a52c6b076f2d74de6bff0d",
+      "verdict": "valid_correctness_unknown",
+      "after": {
+        "val3dity 2.7.0": "valid",
+        "CityDoctor 3.18.3": "valid"
+      },
+      "polygons": [
+        10,
+        6
+      ],
+      "new_vertex_positions": 0,
+      "extent": [
+        [
+          1.8,
+          1.5,
+          1.9
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "operations": {
+        "403 INNER_SHELL_OUTSIDE": 1,
+        "Semantic repairs Validate and set all semantics": 1
+      }
+    }
+  ],
+  "licence": {
+    "spdx": "GPL-3.0-only",
+    "holder": "3D geoinformation group, TU Delft",
+    "note": "Licence of the repository; no separate statement for the data."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/val3dity.json",
+      "type": "application/json",
+      "title": "val3dity"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/ucd_GE_SO_INNER_SHELL_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Inner shell outside the solid"
+    },
+    {
+      "rel": "scene",
+      "href": "./scene.json",
+      "type": "application/json",
+      "title": "Geometry for the 3D view"
+    }
+  ]
+}

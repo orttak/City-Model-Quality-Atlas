@@ -1,0 +1,106 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE",
+  "id_status": "proposed",
+  "title": "Implausible attribute value",
+  "definition": "A value is formally allowed but not plausible: negative height, storey below 2 m, use shares not adding to 1.",
+  "category": {
+    "domain": "semantics",
+    "kind": "attribute",
+    "level": "feature",
+    "iso19157_element": "DQ_DomainConsistency"
+  },
+  "citygml_classes": [
+    "any attribute"
+  ],
+  "distinguish_from": [
+    {
+      "defect": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+      "difference": "Known to differ from a reference, or only unlikely without a reference.",
+      "basis": "definition"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "negative height",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "one example rule"
+    },
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "implausible storey",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "one example rule"
+    },
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "use fractions disagree",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "one example rule"
+    },
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "basement floor count and depth conflict",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "input rule of a simulation tool; shapefile input"
+    },
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "void deck exceeds floor or height limits",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "input rule of a simulation tool; shapefile input"
+    },
+    {
+      "source": "city-energy-analyst",
+      "code": null,
+      "text": "floor count, minimum levels or surroundings height",
+      "versions": "City Energy Analyst, commit 32cd05d4c6",
+      "kind": "check",
+      "relation": "narrower",
+      "note": "input rule of a simulation tool; shapefile input"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CO-ATTRIBUTE_IMPLAUSIBLE.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-core_CO-ATTRIBUTE_WRONG_VALUE.json",
+      "type": "application/json",
+      "title": "Wrong attribute value"
+    }
+  ]
+}

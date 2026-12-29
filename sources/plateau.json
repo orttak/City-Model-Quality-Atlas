@@ -1,0 +1,1039 @@
+{
+  "type": "source",
+  "id": "plateau",
+  "title": "PLATEAU Standard Product Specification",
+  "version": "5.1, section 6.3 (Japanese)",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "rule ids; conditions in own words",
+    "note": "Licence terms not recorded."
+  },
+  "codes": [
+    {
+      "code": "L07",
+      "text": "near consecutive vertices",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "L07 asks for fewer than 2 points, OGC for fewer than 3 different points"
+        },
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "0.01 m; also for gml:LineString; buildings converted from BIM are exempt"
+        }
+      ]
+    },
+    {
+      "code": "L09",
+      "text": "ring closure",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L09 bundles: not closed, self-crossing, self-touching, repeated point"
+        },
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "broader"
+        }
+      ]
+    },
+    {
+      "code": "L13",
+      "text": "interior rings",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L13 condition 1: inner ring crosses the outer ring; condition 3: inner rings overlap"
+        },
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "identical inner rings also overlap, but L13 does not name them;"
+        },
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L13 condition 2: touching rings split the polygon"
+        },
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L13 condition 3: inner rings contain each other"
+        }
+      ]
+    },
+    {
+      "code": "L11",
+      "text": "planarity",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "LoD1, no tolerance stated"
+        }
+      ]
+    },
+    {
+      "code": "L12",
+      "text": "planarity tolerance",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "LoD2 and LoD3, 0.03 m, to be agreed per project"
+        }
+      ]
+    },
+    {
+      "code": "L10",
+      "text": "ring winding",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L10 also fixes the absolute direction: outer ring counter-clockwise, inner ring clockwise"
+        }
+      ]
+    },
+    {
+      "code": "L14",
+      "text": "solid boundary integrity",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L14 condition 2"
+        },
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L14 conditions 1 and 5"
+        },
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L14 condition 3: all faces point outward"
+        },
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L14 condition 3"
+        },
+        {
+          "target": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "L14 condition 4 (the boundary must not divide the solid) fits no single code: split interior, non-manifold edge and several components are all possible readings"
+        }
+      ]
+    },
+    {
+      "code": "L18",
+      "text": "Polygons of a composite surface overlap or do not touch",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "second condition of L18: a polygon touches no other; L18 holds for every composite surface, the OGC code for the shell of a solid; second condition of L18, on any composite surface"
+        },
+        {
+          "target": "ucd:GE_SU_POLYGONS_OVERLAP",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "first condition of L18: a polygon overlaps another of the same composite surface; first condition of L18"
+        }
+      ]
+    },
+    {
+      "code": "T-bldg-01",
+      "text": "boundary classification",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "SE-bldg:RS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "the direction is only a proxy for the type;"
+        },
+        {
+          "target": "SE-bldg:WS-FN",
+          "target_type": "defect",
+          "relation": "related"
+        },
+        {
+          "target": "SE-bldg:GS-FN",
+          "target_type": "defect",
+          "relation": "related"
+        },
+        {
+          "target": "SE-bldg:OFS-FN",
+          "target_type": "defect",
+          "relation": "related"
+        },
+        {
+          "target": "SE-bldg:OCS-FN",
+          "target_type": "defect",
+          "relation": "related"
+        },
+        {
+          "target": "ucd:SE-bldg:BS-WRONG_TYPE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "checked by eye in PLATEAU"
+        }
+      ]
+    },
+    {
+      "code": "T-bldg-02",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "CO-bldg:BU-003",
+          "target_type": "requirement",
+          "relation": "related",
+          "note": "other class, other rule:"
+        },
+        {
+          "target": "ucd:SE-core:CO-GEOMETRY_TYPE_NOT_ALLOWED",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "BuildingInstallation in LoD2 and LoD3 only"
+        }
+      ]
+    },
+    {
+      "code": "L-frn-01",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "CO-bldg:BU-003",
+          "target_type": "requirement",
+          "relation": "related"
+        },
+        {
+          "target": "ucd:SE-core:CO-GEOMETRY_TYPE_NOT_ALLOWED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L-frn-02",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "CO-bldg:BU-003",
+          "target_type": "requirement",
+          "relation": "related"
+        },
+        {
+          "target": "ucd:SE-core:CO-GEOMETRY_TYPE_NOT_ALLOWED",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "lod0Geometry only"
+        }
+      ]
+    },
+    {
+      "code": "L08",
+      "text": "self crossing or contact",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE_LS_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L17",
+      "text": "gap",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE_CC_NOT_CONNECTED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L15",
+      "text": "triangle closure or count",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE_TR_NOT_TRIANGLE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L16",
+      "text": "triangulation boundary",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE_TS_CLOSED",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "source sentence may be inverted, see the catalogue entry; source sentence may be inverted"
+        }
+      ]
+    },
+    {
+      "code": "L06",
+      "text": "out of bounds",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE_G_OUTSIDE_ENVELOPE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-01",
+      "text": "Solids of different buildings overlap",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BU-OVERLAP",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-02",
+      "text": "Parts of one building do not touch",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:BP-DISCONNECTED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-03",
+      "text": "opening outside host",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:OP-OUTSIDE_SURFACE",
+          "target_type": "defect",
+          "relation": "same"
+        },
+        {
+          "target": "CO-bldg:BU-008",
+          "target_type": "requirement",
+          "relation": "related",
+          "note": "the requirement asks that an opening lying in a surface is also a hole of that surface"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-07",
+      "text": "LoD4 opening boundary mismatch",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:OP-NO_SHARED_BOUNDARY",
+          "target_type": "defect",
+          "relation": "same"
+        },
+        {
+          "target": "CO-bldg:BU-008",
+          "target_type": "requirement",
+          "relation": "related"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-12",
+      "text": "indoor containment",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-bldg:RO-OUTSIDE_BUILDING",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "P01",
+      "text": "position control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure (standard deviation of position against a check survey), not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "P02",
+      "text": "height control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure (height against levelling), not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "P05",
+      "text": "position control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure, not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "P06",
+      "text": "height control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure, not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "P07",
+      "text": "position control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure, not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "P08",
+      "text": "height control",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure, not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "P03",
+      "text": "source coordinate error",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure (against the coordinates of the source data), not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "P04",
+      "text": "source XY error",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure (against the digitised source map), not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "P-dem-01",
+      "text": "terrain elevation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-core:CO-DISLOCATED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "a measure for dem:ReliefFeature, not a defect type"
+        }
+      ]
+    },
+    {
+      "code": "L-tran-02",
+      "text": "Neighbouring road surfaces do not share an edge, or overlap",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-tran:TA-OVERLAP",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "exceptions: median and separator, median and marginal strip, shoulder and marginal strip"
+        }
+      ]
+    },
+    {
+      "code": "L-tran-01",
+      "text": "Neighbouring road surfaces do not share an edge, or overlap",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:GE-tran:TA-NOT_CONTINUOUS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "measure and procedure of L-tran-01 disagree, see the catalogue entry; measure and procedure disagree"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-06",
+      "text": "surface partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "compared by gml:id, LoD2 and LoD3"
+        },
+        {
+          "target": "CO-bldg:BU-004",
+          "target_type": "requirement",
+          "relation": "narrower",
+          "note": "the second part of the requirement"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-08",
+      "text": "LoD4 building partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "LoD4; polygons of a BuildingInstallation are accepted too"
+        },
+        {
+          "target": "CO-bldg:BU-004",
+          "target_type": "requirement",
+          "relation": "narrower",
+          "note": "the second part of the requirement, for LoD4"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-09",
+      "text": "room partition",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "the rule of L-bldg-06 on bldg:Room, LoD4"
+        },
+        {
+          "target": "CO-bldg:BU-009",
+          "target_type": "requirement",
+          "relation": "narrower",
+          "note": "the second part of the requirement: the solid of a room has to refer to the polygons of its boundary surfaces"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-11",
+      "text": "room boundary relation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "L-bldg-11 asks for more: the geometry of a room must reuse the polygons of its boundary surfaces, and reversed (orientation minus). The reversal is an encoding rule of the PLATEAU LoD4 profile and has no entry. The baseline had this record under concept 46.; see row 58"
+        },
+        {
+          "target": "CO-bldg:BU-009",
+          "target_type": "requirement",
+          "relation": "related"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-10",
+      "text": "orientation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:BS-NORMAL_SIDE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "C-bldg-01",
+      "text": "duplicate building number",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-bldg:BU-DUPLICATE_BUILDING_ID",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "attribute uro:buildingID"
+        }
+      ]
+    },
+    {
+      "code": "C05",
+      "text": "mandatory property absent",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "text": "missing survey metadata",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "restates C07 and C08"
+        }
+      ],
+      "code": null
+    },
+    {
+      "code": "C06",
+      "text": "required property absent",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "attributes the extended product specification names as target"
+        }
+      ]
+    },
+    {
+      "code": "C07",
+      "text": "source quality metadata",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "quality attribute: kind of source material; Japan profile"
+        }
+      ]
+    },
+    {
+      "code": "C08",
+      "text": "survey provenance",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "quality attribute: kind of survey result; Japan profile"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-04",
+      "text": "use hierarchy",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "conditional: uro:majorUsage2 needs uro:majorUsage; Japan ADE"
+        }
+      ]
+    },
+    {
+      "code": "L-bldg-05",
+      "text": "use hierarchy",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_MISSING",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "conditional: uro:detailedUsage levels; Japan ADE"
+        }
+      ]
+    },
+    {
+      "code": "T01",
+      "text": "text attributes",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "non-quantitative attributes, against reference data"
+        }
+      ]
+    },
+    {
+      "code": "T02",
+      "text": "numeric attributes",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "quantitative attributes, against reference data"
+        }
+      ]
+    },
+    {
+      "code": "L04",
+      "text": "Value not in the code list",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-gml:CT-NOT_IN_CODELIST",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L03",
+      "text": "unknown class",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CM-UNKNOWN_FEATURE_TYPE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "C04",
+      "text": "excess feature by LoD",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-NOT_ALLOWED_IN_LOD",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "C02",
+      "text": "reference count discrepancy",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-OMISSION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "one count comparison covers both directions"
+        },
+        {
+          "target": "ucd:SE-core:CO-COMMISSION",
+          "target_type": "defect",
+          "relation": "broader"
+        }
+      ]
+    },
+    {
+      "code": "C03",
+      "text": "omission or commission",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-OMISSION",
+          "target_type": "defect",
+          "relation": "broader"
+        },
+        {
+          "target": "ucd:SE-core:CO-COMMISSION",
+          "target_type": "defect",
+          "relation": "broader"
+        }
+      ]
+    },
+    {
+      "code": "C-bldg-02",
+      "text": "IFC building or space reconciliation",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-OMISSION",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "count of IfcBuilding and IfcSpace against Building and Room, LoD4"
+        },
+        {
+          "target": "ucd:SE-core:CO-COMMISSION",
+          "target_type": "defect",
+          "relation": "narrower"
+        }
+      ]
+    },
+    {
+      "code": "C-bldg-03",
+      "text": "LoD4 opening completeness",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-OMISSION",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "count of windows and doors against reference data, LoD4"
+        },
+        {
+          "target": "ucd:SE-core:CO-COMMISSION",
+          "target_type": "defect",
+          "relation": "narrower"
+        }
+      ]
+    },
+    {
+      "code": "C-bldg-04",
+      "text": "LoD4 installation excess",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SE-core:CO-OMISSION",
+          "target_type": "defect",
+          "relation": "narrower",
+          "note": "count of interior installations against reference data, LoD4"
+        },
+        {
+          "target": "ucd:SE-core:CO-COMMISSION",
+          "target_type": "defect",
+          "relation": "narrower"
+        }
+      ]
+    },
+    {
+      "code": "C01",
+      "text": "duplicate gml:id",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:RI-gml:ID-DUPLICATE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "T03",
+      "text": "reference type",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:RI-xlink:HREF-NO_TARGET",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "T03 tests the type of the target, not its existence;"
+        },
+        {
+          "target": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L-tran-03",
+      "text": "road surface reference",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:RI-tran:RD-SURFACES_NOT_REFERENCED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L05",
+      "text": "disallowed CRS",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:RI-gml:SRS-NOT_ALLOWED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L01",
+      "text": "malformed XML",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-NOT_WELL_FORMED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "L02",
+      "text": "schema invalid",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "ucd:SC-core:CM-SCHEMA_INVALID",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "type": "defect",
+  "id": "ucd:SE-core:CO-GEOMETRY_TYPE_NOT_ALLOWED",
+  "id_status": "proposed",
+  "title": "Geometry type not allowed",
+  "definition": "An object uses a geometry type that its application schema does not allow for that LoD.",
+  "category": {
+    "domain": "semantics",
+    "kind": "semantic",
+    "level": "feature",
+    "iso19157_element": "DQ_ConceptualConsistency"
+  },
+  "citygml_classes": [
+    "any feature"
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-bldg:BU-003",
+      "relation": "related",
+      "note": "the requirement covers buildings and the choice between solid and multi-surface only; the defect is the wider case"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "plateau",
+      "code": "T-bldg-02",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "BuildingInstallation in LoD2 and LoD3 only"
+    },
+    {
+      "source": "plateau",
+      "code": "L-frn-01",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "same"
+    },
+    {
+      "source": "plateau",
+      "code": "L-frn-02",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "narrower",
+      "note": "lod0Geometry only"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_SE-core_CO-GEOMETRY_TYPE_NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-bldg_BU-003.json",
+      "type": "application/json",
+      "title": "CO-bldg:BU-003 (OGC 12-019 (CityGML 2.0), 10.3.9 (3))"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "id": "guide:ucd:SE-core:CM-UNKNOWN_FEATURE_TYPE",
+  "defect": "ucd:SE-core:CM-UNKNOWN_FEATURE_TYPE",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Encoding, missing field or reference versus import loss",
+      "action": "Recover original field, reference or occurrence",
+      "precondition": "Compare source paths and export history, identify unique intended target",
+      "avoid": "Never guess a target or erase an unresolved external link",
+      "check_after": "Parse, check unique typed targets, inbound links and round trip",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CM-UNKNOWN_FEATURE_TYPE.json",
+      "type": "application/json",
+      "title": "Unknown feature type"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

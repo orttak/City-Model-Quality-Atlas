@@ -1,0 +1,84 @@
+{
+  "type": "requirement",
+  "id": "CO-bldg:BU-003",
+  "standard": "OGC 12-019 (CityGML 2.0)",
+  "section": "10.3.9 (3)",
+  "module": "building",
+  "citygml_classes": [
+    "bldg:_AbstractBuilding"
+  ],
+  "violated_when": "The exterior shell of a building is given per LoD by lodXSolid or lodXMultiSurface; in LoD1 either lod1Solid or lod1MultiSurface, not both.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:SE-core:CO-GEOMETRY_TYPE_NOT_ALLOWED",
+      "relation": "related",
+      "note": "the requirement covers buildings and the choice between solid and multi-surface only; the defect is the wider case"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-2.0",
+      "code": "CO-bldg:BU-003",
+      "text": "solid_or_multisurface",
+      "versions": "OGC 16-064r1 section 9.4, index to OGC 12-019 (CityGML 2.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "nus-papers",
+      "code": null,
+      "text": "redundant geometry, profile dependent",
+      "versions": "Biljecki and Tauscher 2019 (rows 79-83, 98, 107, 271, 272); Lei et al. 2023 (row 84)",
+      "kind": "named_error",
+      "relation": "related",
+      "note": "redundant geometry is named as depending on the profile, not as a defect"
+    },
+    {
+      "source": "plateau",
+      "code": "T-bldg-02",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related",
+      "note": "other class, other rule:"
+    },
+    {
+      "source": "plateau",
+      "code": "L-frn-01",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related"
+    },
+    {
+      "source": "plateau",
+      "code": "L-frn-02",
+      "text": "Object uses a geometry type that is not allowed",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "related"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-core_CO-GEOMETRY_TYPE_NOT_ALLOWED.json",
+      "type": "application/json",
+      "title": "Geometry type not allowed"
+    }
+  ]
+}

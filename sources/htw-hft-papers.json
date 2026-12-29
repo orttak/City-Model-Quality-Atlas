@@ -1,0 +1,283 @@
+{
+  "type": "source",
+  "id": "htw-hft-papers",
+  "title": "Alam et al. 2013; Wagner et al. 2015",
+  "version": "2013 and 2015",
+  "licence": {
+    "commercial_use": "unclear",
+    "material_in_atlas": "codes as identifiers",
+    "note": "Licence terms not recorded."
+  },
+  "codes": [
+    {
+      "code": "CP-NUMPOINTS",
+      "text": "Ring too few points",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "same",
+          "note": "mapping given in OGC 16-064r1 section 7.7"
+        }
+      ]
+    },
+    {
+      "code": "CP-DUPPOINT",
+      "text": "Duplicate / repeated point",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "OGC 16-064r1 table 1, comment 1: CP_DUPPOINT finds repeated points that are neighbours and that are not; tolerance 0.01 m (Wagner et al. 2015)"
+        },
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "the repeated points that are not neighbours"
+        }
+      ]
+    },
+    {
+      "code": "CP-CLOSE",
+      "text": "Ring not closed",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CP-SELFINT",
+      "text": "Ring self-intersection",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CP-NULLAREA",
+      "text": "Ring zero area / collinear",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "same_conditional",
+          "note": "named zero area or collinear; set beside row 5 in OGC 16-064r1 table 1"
+        },
+        {
+          "target": "ucd:GE_P_NULL_AREA",
+          "target_type": "defect",
+          "relation": "related"
+        }
+      ]
+    },
+    {
+      "code": "CS_SELFINTNATIVE",
+      "text": "duplicated rings",
+      "versions": "CityDoctor 1 code, OGC 16-064r1 table 1",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "comment 2 of table 1 names duplicated rings as one special case of it"
+        }
+      ]
+    },
+    {
+      "code": "CP-PLAN",
+      "text": "Non-planar polygon (distance, normal)",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "CP-PLAN has the variants CP-PLANDIST (0.01 m) and CP-PLANTRI"
+        },
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "CP-PLANTRI read as the normals test; marked with a question mark in the baseline"
+        }
+      ]
+    },
+    {
+      "code": "CP_PLANNATIVE",
+      "versions": "CityDoctor 1 code, OGC 16-064r1 table 1",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "set beside rows 8 and 9 of table 1, which has no cell borders in the PDF either; the row cannot be fixed from the report"
+        }
+      ]
+    },
+    {
+      "code": "CP_PLANTRI",
+      "versions": "CityDoctor 1 code, OGC 16-064r1 table 1",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "set beside rows 8 and 9 of table 1, which has no cell borders in the PDF either; read as the normals test"
+        }
+      ]
+    },
+    {
+      "code": "CS-NUMFACES",
+      "text": "Fewer than 4 faces",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_TOO_FEW_POLYGONS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CS-OUTEREDGE",
+      "text": "Open solid (edge used once)",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CS-UMBRELLA",
+      "text": "Non-manifold vertex",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CS-OVERUSEDEDGE",
+      "text": "Edge used by more than two faces",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CS-CONCOMP",
+      "text": "Disconnected solid",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CS-SELFINT",
+      "text": "Solid self-intersection",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CS_SELFINTNATIVE",
+      "versions": "CityDoctor 1 code, OGC 16-064r1 table 1",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "broader",
+          "note": "comment 2 of table 1: it covers several kinds of intersection of polygons within one solid and was to be split later"
+        }
+      ]
+    },
+    {
+      "code": "CS-FACEORIENT",
+      "text": "Same edge direction twice / face orientation",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    },
+    {
+      "code": "CS-FACEOUT",
+      "text": "All normals inward / face outward",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "maps_to": [
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "same"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

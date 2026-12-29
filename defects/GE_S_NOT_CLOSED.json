@@ -1,0 +1,372 @@
+{
+  "type": "defect",
+  "id": "GE_S_NOT_CLOSED",
+  "id_status": "ogc",
+  "title": "Shell not closed",
+  "definition": "The shell has a hole: an edge is used by one polygon only.",
+  "category": {
+    "domain": "geometry",
+    "kind": "topology",
+    "level": "shell",
+    "iso19157_element": "DQ_TopologicalConsistency"
+  },
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "decidable_from": "source",
+  "variants": [
+    {
+      "id": "missing-face",
+      "title": "A face is missing",
+      "description": "The shell lacks one whole polygon."
+    },
+    {
+      "id": "unfilled-hole",
+      "title": "A hole in a face is not filled",
+      "description": "A polygon has an inner ring, but no other polygon closes it."
+    },
+    {
+      "id": "missing-point",
+      "title": "A corner of one face is missing",
+      "description": "One polygon leaves out a vertex, so a triangle of the shell is open."
+    },
+    {
+      "id": "vertex-gap",
+      "title": "Gap between vertices that should coincide",
+      "description": "Neighbouring faces end at slightly different positions. The verdict depends on the snapping tolerance."
+    },
+    {
+      "id": "open-second-component",
+      "title": "Two components, one open",
+      "description": "Two separate bodies in one solid; one of them has open edges."
+    },
+    {
+      "id": "solid-with-singular-vertex",
+      "title": "Open cube with a singular vertex",
+      "description": "As a solid the shell is open; as a composite surface it is a non-manifold case."
+    }
+  ],
+  "distinguish_from": [
+    {
+      "defect": "GE_R_CONSECUTIVE_POINTS_SAME",
+      "difference": "Two near neighbours may be reported as an open shell when the tool does not snap them.",
+      "basis": "measured",
+      "evidence": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004"
+    },
+    {
+      "defect": "GE_R_NOT_CLOSED",
+      "difference": "Ring: the outline of one polygon has no closing point. Shell: the polygons together leave a hole. CityJSON cannot express an open ring.",
+      "basis": "definition"
+    },
+    {
+      "defect": "GE_S_NON_MANIFOLD_VERTEX",
+      "difference": "A dangling face has free edges. CityDoctor reports an open shell, val3dity a non-manifold case (303).",
+      "basis": "measured",
+      "evidence": "V3D/303"
+    },
+    {
+      "defect": "ucd:GE_SU_POINT_TOUCH",
+      "difference": "At a T-junction no surface is missing; only one neighbour lacks the vertex. CityDoctor reports it as an open shell.",
+      "basis": "measured",
+      "evidence": "QIE/i304_1; QIE/v012"
+    },
+    {
+      "defect": "ucd:SE-bldg:AB-BOUNDARY_SURFACES_NO_SOLID",
+      "difference": "The shell of a gml:Solid is open, or the thematic boundary surfaces together do not close.",
+      "basis": "definition"
+    }
+  ],
+  "tool_disagreements": [
+    {
+      "observation": "QIE/t302_3 (gap of exactly 1 mm): valid as CityGML, 302 as CityJSON, same val3dity 2.2.0",
+      "basis": "measured",
+      "evidence": "D06 section 3"
+    },
+    {
+      "observation": "QIE/v012 (T-junction, labelled valid): val3dity valid, CityDoctor GE_S_NOT_CLOSED. QIE/i304_1 has the same geometry and is labelled invalid",
+      "basis": "measured"
+    },
+    {
+      "observation": "Dangling face (QIE/i303_1, i303_2, V3D/303): CityDoctor NOT_CLOSED, val3dity 303",
+      "basis": "measured"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "3dcmquality",
+      "code": "isWatertight",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "relation": "related",
+      "note": "yes"
+    },
+    {
+      "source": "autor3pair",
+      "code": "Shellr3pair302",
+      "versions": "1.0.0",
+      "kind": "repair_routine",
+      "relation": "related",
+      "note": "val3dity snaps within 0.001 m and tests the triangulated shell; CityDoctor tests original edges with exact vertex identity"
+    },
+    {
+      "source": "citydoctor",
+      "code": "GE_S_NOT_CLOSED",
+      "versions": "3.18.3",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity snaps within 0.001 m and tests the triangulated shell; CityDoctor tests original edges with exact vertex identity"
+    },
+    {
+      "source": "citydoctor",
+      "code": "S_NOT_CLOSED",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method"
+    },
+    {
+      "source": "citydoctor",
+      "code": "S_NOT_CLOSED_CPP",
+      "versions": "CityDoctorHealer, master 031f3296c9, healing id",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "id of a repair method; present, not registered, needs a native library"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "GE_S_NOT_CLOSED",
+      "text": "own output only",
+      "versions": "0.4.1",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity snaps within 0.001 m and tests the triangulated shell; CityDoctor tests original edges with exact vertex identity"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_B_HOLES_FILLED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event; target as its comment in QualityResult.cs states"
+    },
+    {
+      "source": "citygmlhealer",
+      "code": "RE_S_HOLE_FILLED",
+      "versions": "0.4.1, commit 800fbf7f07, repair event",
+      "kind": "repair_id",
+      "relation": "related",
+      "note": "repair event; target as its comment in QualityResult.cs states"
+    },
+    {
+      "source": "htw-hft-papers",
+      "code": "CS-OUTEREDGE",
+      "text": "Open solid (edge used once)",
+      "versions": "Alam et al. 2013; Wagner et al. 2015",
+      "kind": "code",
+      "relation": "same"
+    },
+    {
+      "source": "kit-gmltoolbox",
+      "code": "SOLID_EDGE_CHECK_FAILED_MISSING_COUNTERPART",
+      "text": "solid edge check failed missing counterpart",
+      "versions": "GML-Toolbox, commit 388fe0141d (2023-11-02), Checking.h, Topologie.cpp, StandardProfil.xml",
+      "kind": "check",
+      "relation": "same",
+      "note": "an edge is run once (Topologie.cpp 2283)"
+    },
+    {
+      "source": "ogc-qie",
+      "code": "GE_S_NOT_CLOSED",
+      "text": "not closed",
+      "versions": "OGC 16-064r1 (2016)",
+      "kind": "code",
+      "relation": "same",
+      "note": "the OGC code itself"
+    },
+    {
+      "source": "plateau",
+      "code": "L14",
+      "text": "solid boundary integrity",
+      "versions": "Standard Product Specification 5.1, section 6.3 (Japanese)",
+      "kind": "rule",
+      "relation": "broader",
+      "note": "L14 condition 2"
+    },
+    {
+      "source": "qualityade",
+      "code": "R_GE_S_NOT_CLOSED",
+      "versions": "QualityADE requirement id, 0.1 to 2.0.0 (repository commit 6169879a73), not an error code",
+      "kind": "requirement_id",
+      "relation": "related",
+      "note": "the requirement whose violation is this error"
+    },
+    {
+      "source": "val3dity",
+      "code": "302",
+      "versions": "2.7.0",
+      "kind": "check",
+      "relation": "same_conditional",
+      "note": "val3dity snaps within 0.001 m and tests the triangulated shell; CityDoctor tests original edges with exact vertex identity"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "HFT/QA-CS-OUTEREDGE",
+      "link": "label",
+      "variant": "open-second-component",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/citydoctor/QA-CS-OUTEREDGE/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0002-T0001",
+      "link": "label",
+      "variant": "missing-point",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0002-T0001/fixture.json"
+    },
+    {
+      "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0004-T0002",
+      "link": "described",
+      "variant": "missing-face",
+      "availability": "included",
+      "repaired_versions": 2,
+      "scene": true,
+      "href": "../fixtures/citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0004-T0002/fixture.json"
+    },
+    {
+      "fixture": "QIE/i302_1",
+      "link": "label",
+      "variant": "missing-face",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i302_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/i302_2",
+      "link": "label",
+      "variant": "unfilled-hole",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/i302_2/fixture.json"
+    },
+    {
+      "fixture": "QIE/t302_1",
+      "link": "boundary_case",
+      "variant": "vertex-gap",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/t302_1/fixture.json"
+    },
+    {
+      "fixture": "QIE/t302_2",
+      "link": "boundary_case",
+      "variant": "vertex-gap",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/t302_2/fixture.json"
+    },
+    {
+      "fixture": "QIE/t302_3",
+      "link": "boundary_case",
+      "variant": "vertex-gap",
+      "availability": "reference_only",
+      "repaired_versions": 0,
+      "scene": false,
+      "href": "../fixtures/qie/t302_3/fixture.json"
+    },
+    {
+      "fixture": "V3D/302",
+      "link": "label",
+      "variant": "missing-face",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/302/fixture.json"
+    },
+    {
+      "fixture": "V3D/302_1",
+      "link": "label",
+      "variant": "unfilled-hole",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/302_1/fixture.json"
+    },
+    {
+      "fixture": "V3D/302_2",
+      "link": "label",
+      "variant": "vertex-gap",
+      "availability": "included",
+      "repaired_versions": 0,
+      "scene": true,
+      "href": "../fixtures/val3dity/302_2/fixture.json"
+    },
+    {
+      "fixture": "V3D/303_cs",
+      "link": "label",
+      "variant": "solid-with-singular-vertex",
+      "availability": "included",
+      "repaired_versions": 1,
+      "scene": true,
+      "href": "../fixtures/val3dity/303_cs/fixture.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/GE_S_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_CONSECUTIVE_POINTS_SAME.json",
+      "type": "application/json",
+      "title": "Repeated neighbouring point in a ring"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_R_NOT_CLOSED.json",
+      "type": "application/json",
+      "title": "Ring not closed"
+    },
+    {
+      "rel": "similar",
+      "href": "./GE_S_NON_MANIFOLD_VERTEX.json",
+      "type": "application/json",
+      "title": "Non-manifold vertex"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_GE_SU_POINT_TOUCH.json",
+      "type": "application/json",
+      "title": "T-junction: vertex on a neighbour's edge or face"
+    },
+    {
+      "rel": "similar",
+      "href": "./ucd_SE-bldg_AB-BOUNDARY_SURFACES_NO_SOLID.json",
+      "type": "application/json",
+      "title": "Boundary surfaces do not form a closed solid"
+    }
+  ]
+}

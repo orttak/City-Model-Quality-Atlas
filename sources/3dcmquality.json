@@ -1,0 +1,460 @@
+{
+  "type": "source",
+  "id": "3dcmquality",
+  "title": "3DCMQuality (Akin et al. 2026)",
+  "version": "commit 5ce79e2168",
+  "url": "https://github.com/alpertungakin/3DCMQuality",
+  "licence": {
+    "spdx": "CC-BY-NC-4.0",
+    "commercial_use": "no",
+    "material_in_atlas": "property names as identifiers; nothing else"
+  },
+  "codes": [
+    {
+      "code": "tooFewPoints",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_TOO_FEW_POINTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no: program stops"
+        }
+      ]
+    },
+    {
+      "code": "consecutiveSamePoints",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_CONSECUTIVE_POINTS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "isClosed",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "not testable: CityJSON cannot hold this error; false alarm on v007"
+        }
+      ]
+    },
+    {
+      "code": "noSelfIntersection",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no difference: also fires on 7 of 9 valid files without holes"
+        }
+      ]
+    },
+    {
+      "code": "isCollapsedtoLine",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_R_COLLAPSED_TO_LINE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no difference: also fires on 7 of 9 valid files without holes"
+        }
+      ]
+    },
+    {
+      "code": "hasIntersectedRings",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERSECTION_RINGS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no: holes are never compared with the outer ring"
+        }
+      ]
+    },
+    {
+      "code": "hasDuplicatedRings",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_DUPLICATED_RINGS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no: same reason"
+        }
+      ]
+    },
+    {
+      "code": "isCoplanar",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes; also reports t203_2-t203_5, where val3dity says valid"
+        }
+      ]
+    },
+    {
+      "code": "isNormalsDeviated",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "1 of 2 files"
+        }
+      ]
+    },
+    {
+      "code": "hasInteriorDisconnected",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INTERIOR_DISCONNECTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no: same reason as 201"
+        }
+      ]
+    },
+    {
+      "code": "hasHoleOutside",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_HOLE_OUTSIDE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no: no rule, and the value was never true"
+        }
+      ]
+    },
+    {
+      "code": "hasInnerNestedRings",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_INNER_RINGS_NESTED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no: same reason as 201"
+        }
+      ]
+    },
+    {
+      "code": "isCcwise",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_P_ORIENTATION_RINGS_SAME",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no difference: fires on all 13 valid files"
+        }
+      ]
+    },
+    {
+      "code": "tooFewPolygons",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_TOO_FEW_POLYGONS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no: reported as isWatertight instead"
+        }
+      ]
+    },
+    {
+      "code": "isWatertight",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NOT_CLOSED",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "isVertexManifold",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_VERTEX",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "isEdgeManifold",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_NON_MANIFOLD_EDGE",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "areAll3AnglesConnected",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_MULTIPLE_CONNECTED_COMPONENTS",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "hasSelfIntersections",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_SELF_INTERSECTION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "isCorrectOriented",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "GE_S_POLYGON_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no"
+        },
+        {
+          "target": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "no"
+        }
+      ]
+    },
+    {
+      "code": "roofSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:RS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "wallSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "groundSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:GS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "yes"
+        }
+      ]
+    },
+    {
+      "code": "outerFloorSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OFS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "not tested"
+        }
+      ]
+    },
+    {
+      "code": "outerCeilingSurfaceNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:OCS-FN",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "not tested"
+        }
+      ]
+    },
+    {
+      "code": "attributeHeightEqualsGeometry",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:AB-AMH",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        }
+      ]
+    },
+    {
+      "code": "storyHeightsEqualGeometry",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:AB-ASA",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "empty function"
+        }
+      ]
+    },
+    {
+      "code": "roofSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        },
+        {
+          "target": "SE-bldg:RS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        },
+        {
+          "target": "SE-bldg:GS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        }
+      ]
+    },
+    {
+      "code": "wallSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        },
+        {
+          "target": "SE-bldg:RS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        },
+        {
+          "target": "SE-bldg:GS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        }
+      ]
+    },
+    {
+      "code": "groundSurfacePolygonNormals",
+      "versions": "5ce79e2",
+      "kind": "check",
+      "maps_to": [
+        {
+          "target": "SE-bldg:WS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        },
+        {
+          "target": "SE-bldg:RS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        },
+        {
+          "target": "SE-bldg:GS-PL",
+          "target_type": "defect",
+          "relation": "related",
+          "note": "computed, rule never fires"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

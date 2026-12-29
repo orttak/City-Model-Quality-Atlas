@@ -1,0 +1,64 @@
+{
+  "type": "fixture",
+  "id": "QIE/i208_1",
+  "role": "defect",
+  "description": "Unit cube with a hole of the same orientation as the outer ring.",
+  "demonstrates": [
+    {
+      "defect": "GE_P_ORIENTATION_RINGS_SAME",
+      "variant": "hole-same-winding",
+      "link": "label"
+    }
+  ],
+  "source": {
+    "source": "qie-3dvalidation",
+    "path": "unittests/i208_1.gml",
+    "commit": "71cd42a10661a7ba4a055a4a63bc2eb6624fff4c",
+    "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation/blob/71cd42a10661a7ba4a055a4a63bc2eb6624fff4c/unittests/i208_1.gml",
+    "sha256": "1c074c366e9e189ca539dea1ba6ee1fc66569e0b6c2c0ba22e690f66e074758a"
+  },
+  "availability": "reference_only",
+  "expected": "208 P_ORIENTATION_RINGS_SAME",
+  "validator_results": [
+    {
+      "tool": "val3dity 2.7.0",
+      "result": "208x1",
+      "note": "run on a CityJSON conversion"
+    },
+    {
+      "tool": "CityDoctor 3.18.3",
+      "result": "GE_P_ORIENTATION_RINGS_SAMEx1",
+      "note": "planarity by distance (default)"
+    }
+  ],
+  "licence": {
+    "spdx": null,
+    "note": "No licence stated. The file is not copied; fetch it from the source."
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "fixtures"
+    },
+    {
+      "rel": "source",
+      "href": "../../../sources/qie-3dvalidation.json",
+      "type": "application/json",
+      "title": "Unit tests of the OGC QIE, experiment 2"
+    },
+    {
+      "rel": "defect",
+      "href": "../../../defects/GE_P_ORIENTATION_RINGS_SAME.json",
+      "type": "application/json",
+      "title": "Inner and outer ring with the same orientation"
+    }
+  ]
+}

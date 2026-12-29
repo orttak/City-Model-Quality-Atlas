@@ -1,0 +1,59 @@
+{
+  "type": "guide",
+  "id": "guide:SE-bldg:GS-PL",
+  "defect": "SE-bldg:GS-PL",
+  "evidence_level": "proposals_only",
+  "untested_proposals": [
+    {
+      "alternatives": "Missing face versus label loss or real atypical construction",
+      "action": "Restore evidenced label or original geometry independently",
+      "precondition": "Trace face labels and roles, test roof plane and eave hypothesis at target epoch",
+      "avoid": "Normal alone cannot settle class, avoid new geometry for missing label",
+      "check_after": "Compare face-to-label mapping, openings, shell and independent roof residuals",
+      "evidence_first": [
+        "source",
+        "meta"
+      ],
+      "evidence_next": [
+        "lod",
+        "bim",
+        "als",
+        "oblique",
+        "true",
+        "air",
+        "photo",
+        "dsm",
+        "street"
+      ]
+    }
+  ],
+  "limitations": [
+    "No repair of this defect was tested. Do not state a repair result."
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "guides"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/SE-bldg_GS-PL.json",
+      "type": "application/json",
+      "title": "GroundSurface mixes directions"
+    },
+    {
+      "rel": "evidence",
+      "href": "./evidence-kinds.json",
+      "type": "application/json",
+      "title": "Kinds of evidence outside the model"
+    }
+  ]
+}

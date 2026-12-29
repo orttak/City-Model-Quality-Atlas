@@ -1,0 +1,48 @@
+{
+  "type": "defect",
+  "id": "ucd:GE_G_VERTEX_NOT_USED",
+  "id_status": "proposed",
+  "title": "Unused vertex",
+  "definition": "A vertex of the vertex list is used by no surface.",
+  "category": {
+    "domain": "geometry",
+    "kind": "geometry",
+    "level": "geometry"
+  },
+  "citygml_classes": [
+    "shared vertex list of CityJSON, OBJ or POLY input (no counterpart in CityGML)"
+  ],
+  "open_question": "In the code list of every val3dity version, not in its documentation. In 2.7.0 the line that raises it is commented out (validate_shell.cpp 78), so the code is listed but no longer raised.",
+  "codes_in_sources": [
+    {
+      "source": "val3dity",
+      "code": "309",
+      "text": "VERTICES_NOT_USED",
+      "versions": "v0.9 to 2.7.0, code list in the source",
+      "kind": "check",
+      "relation": "same",
+      "note": "not in docs/errors.rst; in 2.7.0 the line that raises it is commented out"
+    }
+  ],
+  "fixtures": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "CityGML Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "defects"
+    },
+    {
+      "rel": "guide",
+      "href": "../guides/ucd_GE_G_VERTEX_NOT_USED.json",
+      "type": "application/json",
+      "title": "Repair guide"
+    }
+  ]
+}
