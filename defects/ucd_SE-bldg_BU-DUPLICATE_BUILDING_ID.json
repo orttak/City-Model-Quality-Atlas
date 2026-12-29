@@ -10,8 +10,30 @@
     "level": "feature",
     "iso19157_element": "DQ_CompletenessCommission (twice, as PLATEAU)"
   },
-  "citygml_classes": [
-    "bldg:Building"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:Building"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:Building"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Building"
+      ],
+      "basis": "definition"
+    }
   ],
   "distinguish_from": [
     {
@@ -46,7 +68,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

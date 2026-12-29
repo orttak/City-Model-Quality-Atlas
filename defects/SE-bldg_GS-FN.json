@@ -10,8 +10,31 @@
     "level": "feature",
     "iso19157_element": "DQ_ThematicClassificationCorrectness"
   },
-  "citygml_classes": [
-    "bldg:GroundSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:GroundSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "con:GroundSurface"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "GroundSurface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -80,6 +103,7 @@
   "fixtures": [
     {
       "fixture": "own/08_wall_called_ground",
+      "title": "House with one wall stored as GroundSurface",
       "link": "implied",
       "variant": "vertical",
       "availability": "included",
@@ -93,7 +117,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

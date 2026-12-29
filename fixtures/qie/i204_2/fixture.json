@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "QIE/i204_2",
+  "title": "Cube with an exactly vertical 1 mm fold on top",
   "role": "defect",
   "description": "The same shift, exactly vertical.",
   "demonstrates": [
@@ -35,12 +36,13 @@
     "spdx": null,
     "note": "No licence stated. The file is not copied; fetch it from the source."
   },
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -52,7 +54,7 @@
       "rel": "source",
       "href": "../../../sources/qie-3dvalidation.json",
       "type": "application/json",
-      "title": "Unit tests of the OGC QIE, experiment 2"
+      "title": "OGC experiment test files"
     },
     {
       "rel": "defect",

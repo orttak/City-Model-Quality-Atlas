@@ -10,14 +10,44 @@
     "level": "solid",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Solid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "gml:Solid"
+      ],
+      "basis": "definition",
+      "note": "An inner shell is itself against the CityGML 3.0 conceptual model (20-010, /req/core/isorestrictions: solids have exterior boundaries only). The GML encoding (21-006r2) does not repeat the rule, and the GML schema lets inner shells through."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Solid"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
       "id": "blocker",
       "title": "Cavity divides the volume",
       "description": "The cavity cuts the interior into two parts."
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-v3:core-isorestrictions",
+      "relation": "breaks",
+      "note": "the defect needs an inner shell, which is not allowed here at all"
     }
   ],
   "codes_in_sources": [
@@ -67,6 +97,7 @@
   "fixtures": [
     {
       "fixture": "V3D/404",
+      "title": "Cube with its interior divided by a blocker",
       "link": "label",
       "variant": "blocker",
       "availability": "included",
@@ -80,7 +111,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -93,6 +124,12 @@
       "href": "../guides/ucd_GE_SO_INTERIOR_DISCONNECTED.json",
       "type": "application/json",
       "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_core-isorestrictions.json",
+      "type": "application/json",
+      "title": "Solid has an outer shell only"
     }
   ]
 }

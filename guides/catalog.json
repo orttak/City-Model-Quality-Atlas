@@ -8,13 +8,13 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "item",
@@ -26,553 +26,553 @@
       "rel": "item",
       "href": "./GE_P_DUPLICATED_RINGS.json",
       "type": "application/json",
-      "title": "guide:GE_P_DUPLICATED_RINGS"
+      "title": "Repair guide: Duplicated rings in a polygon"
     },
     {
       "rel": "item",
       "href": "./GE_P_HOLE_OUTSIDE.json",
       "type": "application/json",
-      "title": "guide:GE_P_HOLE_OUTSIDE"
+      "title": "Repair guide: Hole outside its polygon"
     },
     {
       "rel": "item",
       "href": "./GE_P_INNER_RINGS_NESTED.json",
       "type": "application/json",
-      "title": "guide:GE_P_INNER_RINGS_NESTED"
+      "title": "Repair guide: Nested inner rings"
     },
     {
       "rel": "item",
       "href": "./GE_P_INTERIOR_DISCONNECTED.json",
       "type": "application/json",
-      "title": "guide:GE_P_INTERIOR_DISCONNECTED"
+      "title": "Repair guide: Polygon interior disconnected"
     },
     {
       "rel": "item",
       "href": "./GE_P_INTERSECTION_RINGS.json",
       "type": "application/json",
-      "title": "guide:GE_P_INTERSECTION_RINGS"
+      "title": "Repair guide: Rings of a polygon intersect"
     },
     {
       "rel": "item",
       "href": "./GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE.json",
       "type": "application/json",
-      "title": "guide:GE_P_NON_PLANAR_POLYGON_DISTANCE_PLANE"
+      "title": "Repair guide: Polygon not planar (distance to plane)"
     },
     {
       "rel": "item",
       "href": "./GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION.json",
       "type": "application/json",
-      "title": "guide:GE_P_NON_PLANAR_POLYGON_NORMALS_DEVIATION"
+      "title": "Repair guide: Polygon folded (deviating normals)"
     },
     {
       "rel": "item",
       "href": "./GE_P_ORIENTATION_RINGS_SAME.json",
       "type": "application/json",
-      "title": "guide:GE_P_ORIENTATION_RINGS_SAME"
+      "title": "Repair guide: Inner and outer ring with the same orientation"
     },
     {
       "rel": "item",
       "href": "./GE_R_COLLAPSED_TO_LINE.json",
       "type": "application/json",
-      "title": "guide:GE_R_COLLAPSED_TO_LINE"
+      "title": "Repair guide: Ring collapsed to a line"
     },
     {
       "rel": "item",
       "href": "./GE_R_CONSECUTIVE_POINTS_SAME.json",
       "type": "application/json",
-      "title": "guide:GE_R_CONSECUTIVE_POINTS_SAME"
+      "title": "Repair guide: Repeated neighbouring point in a ring"
     },
     {
       "rel": "item",
       "href": "./GE_R_NOT_CLOSED.json",
       "type": "application/json",
-      "title": "guide:GE_R_NOT_CLOSED"
+      "title": "Repair guide: Ring not closed"
     },
     {
       "rel": "item",
       "href": "./GE_R_SELF_INTERSECTION.json",
       "type": "application/json",
-      "title": "guide:GE_R_SELF_INTERSECTION"
+      "title": "Repair guide: Ring intersects itself"
     },
     {
       "rel": "item",
       "href": "./GE_R_TOO_FEW_POINTS.json",
       "type": "application/json",
-      "title": "guide:GE_R_TOO_FEW_POINTS"
+      "title": "Repair guide: Ring with too few points"
     },
     {
       "rel": "item",
       "href": "./GE_S_ALL_POLYGONS_WRONG_ORIENTATION.json",
       "type": "application/json",
-      "title": "guide:GE_S_ALL_POLYGONS_WRONG_ORIENTATION"
+      "title": "Repair guide: All polygons facing inward"
     },
     {
       "rel": "item",
       "href": "./GE_S_MULTIPLE_CONNECTED_COMPONENTS.json",
       "type": "application/json",
-      "title": "guide:GE_S_MULTIPLE_CONNECTED_COMPONENTS"
+      "title": "Repair guide: Shell in several pieces"
     },
     {
       "rel": "item",
       "href": "./GE_S_NON_MANIFOLD_EDGE.json",
       "type": "application/json",
-      "title": "guide:GE_S_NON_MANIFOLD_EDGE"
+      "title": "Repair guide: Non-manifold edge"
     },
     {
       "rel": "item",
       "href": "./GE_S_NON_MANIFOLD_VERTEX.json",
       "type": "application/json",
-      "title": "guide:GE_S_NON_MANIFOLD_VERTEX"
+      "title": "Repair guide: Non-manifold vertex"
     },
     {
       "rel": "item",
       "href": "./GE_S_NOT_CLOSED.json",
       "type": "application/json",
-      "title": "guide:GE_S_NOT_CLOSED"
+      "title": "Repair guide: Shell not closed"
     },
     {
       "rel": "item",
       "href": "./GE_S_POLYGON_WRONG_ORIENTATION.json",
       "type": "application/json",
-      "title": "guide:GE_S_POLYGON_WRONG_ORIENTATION"
+      "title": "Repair guide: Single polygon with wrong orientation"
     },
     {
       "rel": "item",
       "href": "./GE_S_SELF_INTERSECTION.json",
       "type": "application/json",
-      "title": "guide:GE_S_SELF_INTERSECTION"
+      "title": "Repair guide: Shell intersects itself"
     },
     {
       "rel": "item",
       "href": "./GE_S_TOO_FEW_POLYGONS.json",
       "type": "application/json",
-      "title": "guide:GE_S_TOO_FEW_POLYGONS"
+      "title": "Repair guide: Shell with too few polygons"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_AB-AMH.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:AB-AMH"
+      "title": "Repair guide: measuredHeight differs from the geometry"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_AB-ASA.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:AB-ASA"
+      "title": "Repair guide: Storey heights do not match the geometry"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_GS-FN.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:GS-FN"
+      "title": "Repair guide: GroundSurface does not face down"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_GS-PL.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:GS-PL"
+      "title": "Repair guide: GroundSurface mixes directions"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_OCS-FN.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:OCS-FN"
+      "title": "Repair guide: OuterCeilingSurface does not face down"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_OFS-FN.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:OFS-FN"
+      "title": "Repair guide: OuterFloorSurface does not face up"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_RS-FN.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:RS-FN"
+      "title": "Repair guide: RoofSurface does not face up"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_RS-PL.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:RS-PL"
+      "title": "Repair guide: RoofSurface mixes directions"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_WS-FN.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:WS-FN"
+      "title": "Repair guide: WallSurface is not vertical"
     },
     {
       "rel": "item",
       "href": "./SE-bldg_WS-PL.json",
       "type": "application/json",
-      "title": "guide:SE-bldg:WS-PL"
+      "title": "Repair guide: WallSurface mixes directions"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-bldg_BP-DISCONNECTED.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-bldg:BP-DISCONNECTED"
+      "title": "Repair guide: Building part not connected"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-bldg_BP-OVERLAP.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-bldg:BP-OVERLAP"
+      "title": "Repair guide: Building parts overlap"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-bldg_BU-OVERLAP.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-bldg:BU-OVERLAP"
+      "title": "Repair guide: Buildings overlap"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-bldg_BU-TERRAIN_MISMATCH.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-bldg:BU-TERRAIN_MISMATCH"
+      "title": "Repair guide: Building floats above or sinks into the terrain"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-bldg_OP-NO_SHARED_BOUNDARY.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-bldg:OP-NO_SHARED_BOUNDARY"
+      "title": "Repair guide: Opening without shared boundary"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-bldg_OP-OUTSIDE_SURFACE.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-bldg:OP-OUTSIDE_SURFACE"
+      "title": "Repair guide: Opening outside its surface"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-bldg_RO-OUTSIDE_BUILDING.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-bldg:RO-OUTSIDE_BUILDING"
+      "title": "Repair guide: Interior object outside the building"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-core_CO-COLLISION.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-core:CO-COLLISION"
+      "title": "Repair guide: City objects collide"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-core_CO-DISLOCATED.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-core:CO-DISLOCATED"
+      "title": "Repair guide: Object shifted from its true place"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-core_CO-UTILITY_CONNECTION_MISALIGNED.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-core:CO-UTILITY_CONNECTION_MISALIGNED"
+      "title": "Repair guide: Utility connection misaligned"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-core_CO-UTILITY_FLOATING.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-core:CO-UTILITY_FLOATING"
+      "title": "Repair guide: Utility line without connection"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-tran_TA-NOT_CONTINUOUS.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-tran:TA-NOT_CONTINUOUS"
+      "title": "Repair guide: Road surfaces not continuous"
     },
     {
       "rel": "item",
       "href": "./ucd_GE-tran_TA-OVERLAP.json",
       "type": "application/json",
-      "title": "guide:ucd:GE-tran:TA-OVERLAP"
+      "title": "Repair guide: Traffic areas overlap"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_CC_NOT_CONNECTED.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_CC_NOT_CONNECTED"
+      "title": "Repair guide: Composite curve not connected"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_CS_DISCONNECTED_SOLIDS.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_CS_DISCONNECTED_SOLIDS"
+      "title": "Repair guide: Disconnected solid in a composite"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_CS_DUPLICATED_SOLIDS.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_CS_DUPLICATED_SOLIDS"
+      "title": "Repair guide: Duplicated solids in a composite"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_CS_INTERSECTION_SOLIDS.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_CS_INTERSECTION_SOLIDS"
+      "title": "Repair guide: Solids of a composite overlap"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_G_EMPTY.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_G_EMPTY"
+      "title": "Repair guide: Empty geometry"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_G_OUTSIDE_ENVELOPE.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_G_OUTSIDE_ENVELOPE"
+      "title": "Repair guide: Coordinate outside the envelope"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_G_VERTEX_NOT_USED.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_G_VERTEX_NOT_USED"
+      "title": "Repair guide: Unused vertex"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_LS_SELF_INTERSECTION.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_LS_SELF_INTERSECTION"
+      "title": "Repair guide: Line intersects itself"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_P_NULL_AREA.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_P_NULL_AREA"
+      "title": "Repair guide: Tiny or sliver polygon"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_SO_DUPLICATED_SHELLS.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_SO_DUPLICATED_SHELLS"
+      "title": "Repair guide: Duplicated shells in a solid"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_SO_INNER_SHELL_OUTSIDE.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_SO_INNER_SHELL_OUTSIDE"
+      "title": "Repair guide: Inner shell outside the solid"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_SO_INTERIOR_DISCONNECTED.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_SO_INTERIOR_DISCONNECTED"
+      "title": "Repair guide: Solid interior disconnected"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_SO_INTERSECTION_SHELLS.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_SO_INTERSECTION_SHELLS"
+      "title": "Repair guide: Shells of a solid intersect"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_SU_PARTIAL_EDGE.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_SU_PARTIAL_EDGE"
+      "title": "Repair guide: Neighbours share only part of an edge"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_SU_POINT_TOUCH.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_SU_POINT_TOUCH"
+      "title": "Repair guide: T-junction: vertex on a neighbour's edge or face"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_SU_POLYGONS_OVERLAP.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_SU_POLYGONS_OVERLAP"
+      "title": "Repair guide: Overlapping polygons in a surface aggregate"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_TR_NOT_TRIANGLE.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_TR_NOT_TRIANGLE"
+      "title": "Repair guide: Triangle without exactly three corners"
     },
     {
       "rel": "item",
       "href": "./ucd_GE_TS_CLOSED.json",
       "type": "application/json",
-      "title": "guide:ucd:GE_TS_CLOSED"
+      "title": "Repair guide: Closed boundary of a triangulated surface"
     },
     {
       "rel": "item",
       "href": "./ucd_RI-gml_ID-DUPLICATE.json",
       "type": "application/json",
-      "title": "guide:ucd:RI-gml:ID-DUPLICATE"
+      "title": "Repair guide: Duplicate gml:id"
     },
     {
       "rel": "item",
       "href": "./ucd_RI-gml_ID-MISSING.json",
       "type": "application/json",
-      "title": "guide:ucd:RI-gml:ID-MISSING"
+      "title": "Repair guide: gml:id missing"
     },
     {
       "rel": "item",
       "href": "./ucd_RI-gml_SRS-MISSING.json",
       "type": "application/json",
-      "title": "guide:ucd:RI-gml:SRS-MISSING"
+      "title": "Repair guide: Reference system missing"
     },
     {
       "rel": "item",
       "href": "./ucd_RI-gml_SRS-NOT_ALLOWED.json",
       "type": "application/json",
-      "title": "guide:ucd:RI-gml:SRS-NOT_ALLOWED"
+      "title": "Repair guide: Reference system not allowed"
     },
     {
       "rel": "item",
       "href": "./ucd_RI-tran_RD-SURFACES_NOT_REFERENCED.json",
       "type": "application/json",
-      "title": "guide:ucd:RI-tran:RD-SURFACES_NOT_REFERENCED"
+      "title": "Repair guide: Road does not reference its surfaces"
     },
     {
       "rel": "item",
       "href": "./ucd_RI-xlink_HREF-NO_TARGET.json",
       "type": "application/json",
-      "title": "guide:ucd:RI-xlink:HREF-NO_TARGET"
+      "title": "Repair guide: Reference without target"
     },
     {
       "rel": "item",
       "href": "./ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
       "type": "application/json",
-      "title": "guide:ucd:RI-xlink:HREF-WRONG_TARGET_TYPE"
+      "title": "Repair guide: Reference to the wrong type"
     },
     {
       "rel": "item",
       "href": "./ucd_SC-core_CM-NOT_WELL_FORMED.json",
       "type": "application/json",
-      "title": "guide:ucd:SC-core:CM-NOT_WELL_FORMED"
+      "title": "Repair guide: Document not well-formed"
     },
     {
       "rel": "item",
       "href": "./ucd_SC-core_CM-SCHEMA_INVALID.json",
       "type": "application/json",
-      "title": "guide:ucd:SC-core:CM-SCHEMA_INVALID"
+      "title": "Repair guide: Document not schema-valid"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_AB-BOUNDARY_SURFACES_NO_SOLID.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:AB-BOUNDARY_SURFACES_NO_SOLID"
+      "title": "Repair guide: Boundary surfaces do not form a closed solid"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_AB-NO_GROUND_SURFACE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:AB-NO_GROUND_SURFACE"
+      "title": "Repair guide: No GroundSurface"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_AB-NO_ROOF_SURFACE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:AB-NO_ROOF_SURFACE"
+      "title": "Repair guide: No RoofSurface"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_AB-NO_WALL_SURFACE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:AB-NO_WALL_SURFACE"
+      "title": "Repair guide: No WallSurface"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE"
+      "title": "Repair guide: Solid polygon without a boundary surface"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_BS-NORMAL_SIDE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:BS-NORMAL_SIDE"
+      "title": "Repair guide: Boundary surface faces the wrong side"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_BS-WRONG_TYPE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:BS-WRONG_TYPE"
+      "title": "Repair guide: Boundary surface with the wrong type"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_BU-DUPLICATE_BUILDING_ID.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:BU-DUPLICATE_BUILDING_ID"
+      "title": "Repair guide: Duplicate building number"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_CLS-FRAGMENTED.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:CLS-FRAGMENTED"
+      "title": "Repair guide: Fragmented ClosureSurface"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-bldg_RO-POLYGON_WITHOUT_SURFACE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE"
+      "title": "Repair guide: Room polygon without a boundary surface"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CM-UNIT_MISMATCH.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CM-UNIT_MISMATCH"
+      "title": "Repair guide: Unit mismatch"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CM-UNKNOWN_FEATURE_TYPE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CM-UNKNOWN_FEATURE_TYPE"
+      "title": "Repair guide: Unknown feature type"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CO-ATTRIBUTE_IMPLAUSIBLE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CO-ATTRIBUTE_IMPLAUSIBLE"
+      "title": "Repair guide: Implausible attribute value"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CO-ATTRIBUTE_MISSING.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CO-ATTRIBUTE_MISSING"
+      "title": "Repair guide: Required attribute missing"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CO-ATTRIBUTE_NOT_ALLOWED.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CO-ATTRIBUTE_NOT_ALLOWED"
+      "title": "Repair guide: Forbidden attribute present"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CO-ATTRIBUTE_WRONG_VALUE.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CO-ATTRIBUTE_WRONG_VALUE"
+      "title": "Repair guide: Wrong attribute value"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CO-COMMISSION.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CO-COMMISSION"
+      "title": "Repair guide: Surplus object in the model"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CO-GEOMETRY_TYPE_NOT_ALLOWED.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CO-GEOMETRY_TYPE_NOT_ALLOWED"
+      "title": "Repair guide: Geometry type not allowed"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CO-NOT_ALLOWED_IN_LOD.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CO-NOT_ALLOWED_IN_LOD"
+      "title": "Repair guide: Object type not allowed in this LoD"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-core_CO-OMISSION.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-core:CO-OMISSION"
+      "title": "Repair guide: Object missing in the model"
     },
     {
       "rel": "item",
       "href": "./ucd_SE-gml_CT-NOT_IN_CODELIST.json",
       "type": "application/json",
-      "title": "guide:ucd:SE-gml:CT-NOT_IN_CODELIST"
+      "title": "Repair guide: Value not in the code list"
     }
   ]
 }

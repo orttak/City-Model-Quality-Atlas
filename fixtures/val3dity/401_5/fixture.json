@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/401_5",
+  "title": "Cube split apart by a cavity touching three faces",
   "role": "defect",
   "description": "Cube; the cavity touches three faces and splits the volume.",
   "demonstrates": [
@@ -90,12 +91,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

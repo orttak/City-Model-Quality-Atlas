@@ -10,8 +10,30 @@
     "level": "feature",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "bldg:BuildingPart"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:BuildingPart"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:BuildingPart"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "BuildingPart"
+      ],
+      "basis": "definition"
+    }
   ],
   "decidable_from": "observation",
   "variants": [
@@ -99,6 +121,7 @@
   "fixtures": [
     {
       "fixture": "own/11_parts_overlap",
+      "title": "Two overlapping copies of a house as building parts",
       "link": "label",
       "variant": "large-overlap",
       "availability": "included",
@@ -108,6 +131,7 @@
     },
     {
       "fixture": "V3D/601",
+      "title": "Building with two parts overlapping by 50 units",
       "link": "label",
       "variant": "large-overlap",
       "availability": "included",
@@ -117,6 +141,7 @@
     },
     {
       "fixture": "V3D/601_1",
+      "title": "Real building, six parts overlapping by under 1 cm",
       "link": "label",
       "variant": "small-overlap",
       "availability": "reference_only",
@@ -130,7 +155,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

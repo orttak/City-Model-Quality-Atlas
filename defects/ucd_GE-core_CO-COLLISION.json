@@ -9,8 +9,30 @@
     "kind": "geometry",
     "level": "feature"
   },
-  "citygml_classes": [
-    "any two city objects"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "any two city objects"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "any two city objects"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "any two city objects"
+      ],
+      "basis": "definition"
+    }
   ],
   "distinguish_from": [
     {
@@ -51,7 +73,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

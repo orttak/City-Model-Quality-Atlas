@@ -2,6 +2,9 @@
   "type": "source",
   "id": "qualityade",
   "title": "QualityADE",
+  "source_type": "data_model",
+  "publisher": "HFT Stuttgart",
+  "summary": "CityGML extension that stores validation results, with its own requirement and error ids.",
   "version": "schema versions 0.1 to 2.0.0, commit 6169879a73",
   "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/qualityade",
   "licence": {
@@ -497,7 +500,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

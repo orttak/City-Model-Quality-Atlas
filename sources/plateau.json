@@ -1,7 +1,15 @@
 {
   "type": "source",
   "id": "plateau",
-  "title": "PLATEAU Standard Product Specification",
+  "title": "PLATEAU quality rules",
+  "source_type": "specification",
+  "publisher": "PLATEAU, Japan (MLIT)",
+  "summary": "Quality rules for the national 3D city model of Japan.",
+  "citations": [
+    {
+      "text": "PLATEAU Standard Product Specification 5.1, section 6.3 (Japanese)"
+    }
+  ],
   "version": "5.1, section 6.3 (Japanese)",
   "licence": {
     "commercial_use": "yes",
@@ -1027,7 +1035,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

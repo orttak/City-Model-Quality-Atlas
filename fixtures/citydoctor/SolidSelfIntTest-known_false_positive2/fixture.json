@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "HFT/SolidSelfIntTest-known_false_positive2",
+  "title": "Solid self-intersection false positive 2 (undocumented)",
   "role": "unlabelled",
   "description": "No description and no expected result upstream.",
   "source": {
@@ -29,12 +30,13 @@
     "note": "Origin of the geometry not stated in the file, or no defect described. Not copied."
   },
   "demonstrates": [],
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -46,7 +48,7 @@
       "rel": "source",
       "href": "../../../sources/citydoctor.json",
       "type": "application/json",
-      "title": "CityDoctor2"
+      "title": "CityDoctor 2"
     }
   ]
 }

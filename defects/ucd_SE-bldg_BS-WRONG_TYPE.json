@@ -10,8 +10,30 @@
     "level": "feature",
     "iso19157_element": "DQ_ThematicClassificationCorrectness"
   },
-  "citygml_classes": [
-    "bldg:_BoundarySurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:_BoundarySurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "core:AbstractThematicSurface"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "semantic surface"
+      ],
+      "basis": "definition"
+    }
   ],
   "decidable_from": "observation",
   "variants": [
@@ -70,6 +92,18 @@
       "observation": "Rotterdam: 103 vertical roof surfaces are flagged; a vertical piece of roof can be real",
       "basis": "measured",
       "evidence": "D12 section 3"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-v3:con-boundaries",
+      "relation": "related",
+      "note": "the requirement says which types may occur at an object, not whether the type is true for the real building"
+    },
+    {
+      "requirement": "CO-v3:bldg-boundaries",
+      "relation": "related",
+      "note": "the requirement says which types may occur at an object, not whether the type is true for the real building"
     }
   ],
   "codes_in_sources": [
@@ -135,6 +169,7 @@
   "fixtures": [
     {
       "fixture": "own/05_roof_called_wall",
+      "title": "House with the roof stored as WallSurface",
       "link": "label",
       "variant": "roof-as-wall",
       "availability": "included",
@@ -144,6 +179,7 @@
     },
     {
       "fixture": "own/06_wall_called_roof",
+      "title": "House with one wall stored as RoofSurface",
       "link": "label",
       "variant": "wall-as-roof",
       "availability": "included",
@@ -153,6 +189,7 @@
     },
     {
       "fixture": "own/07_ground_called_roof",
+      "title": "House with the ground stored as RoofSurface",
       "link": "label",
       "variant": "ground-as-roof",
       "availability": "included",
@@ -162,6 +199,7 @@
     },
     {
       "fixture": "own/08_wall_called_ground",
+      "title": "House with one wall stored as GroundSurface",
       "link": "label",
       "variant": "wall-as-ground",
       "availability": "included",
@@ -175,7 +213,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -188,6 +226,18 @@
       "href": "../guides/ucd_SE-bldg_BS-WRONG_TYPE.json",
       "type": "application/json",
       "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_con-boundaries.json",
+      "type": "application/json",
+      "title": "Constructions, windows and doors: allowed boundary surfaces"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_bldg-boundaries.json",
+      "type": "application/json",
+      "title": "Building, storey, unit, room: allowed boundary surfaces"
     },
     {
       "rel": "similar",

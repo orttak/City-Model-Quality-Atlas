@@ -1,7 +1,16 @@
 {
   "type": "source",
   "id": "3dcmquality",
-  "title": "3DCMQuality (Akin et al. 2026)",
+  "title": "3DCMQuality ontology",
+  "source_type": "data_model",
+  "publisher": "Akin, Usta, Stoter, Arroyo Ohori and Comert",
+  "summary": "Ontology that states the OGC checks as yes/no properties.",
+  "citations": [
+    {
+      "text": "Akin et al., International Journal of Geographical Information Science",
+      "url": "https://doi.org/10.1080/13658816.2025.2578723"
+    }
+  ],
   "version": "commit 5ce79e2168",
   "url": "https://github.com/alpertungakin/3DCMQuality",
   "licence": {
@@ -449,7 +458,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

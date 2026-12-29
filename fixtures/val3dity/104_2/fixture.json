@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/104_2",
+  "title": "Cube with a side ring that closes on itself too early",
   "role": "defect",
   "description": "Unit cube; a side ring closes in itself before its last vertex.",
   "demonstrates": [
@@ -91,12 +92,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

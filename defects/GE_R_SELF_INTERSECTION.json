@@ -10,8 +10,31 @@
     "level": "ring",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:LinearRing"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:LinearRing"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:LinearRing"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "ring"
+      ],
+      "basis": "definition"
+    }
   ],
   "decidable_from": "source",
   "variants": [
@@ -243,6 +266,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0002",
+      "title": "Gabled house, roof ring using one point twice apart",
       "link": "label",
       "variant": "repeated-point",
       "availability": "included",
@@ -252,6 +276,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0003",
+      "title": "Gabled house, roof ring running twice along one line",
       "link": "label",
       "variant": "doubled-edge",
       "availability": "included",
@@ -261,6 +286,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0004-T0004",
+      "title": "Gabled house with a self-crossing roof ring",
       "link": "label",
       "variant": "bow-tie",
       "availability": "included",
@@ -270,6 +296,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0004-T0005",
+      "title": "Gabled house, roof ring vertex almost touching an edge",
       "link": "label",
       "variant": "point-near-edge",
       "availability": "included",
@@ -279,6 +306,7 @@
     },
     {
       "fixture": "QIE/i104_1",
+      "title": "Cube with a bow-tie top face",
       "link": "label",
       "variant": "bow-tie",
       "availability": "reference_only",
@@ -288,6 +316,7 @@
     },
     {
       "fixture": "QIE/i104_2",
+      "title": "Cube with two top triangles bundled into one ring",
       "link": "label",
       "variant": "merged-triangles",
       "availability": "reference_only",
@@ -297,6 +326,7 @@
     },
     {
       "fixture": "V3D/104",
+      "title": "Cube with a self-crossing top ring",
       "link": "label",
       "variant": "bow-tie",
       "availability": "included",
@@ -306,6 +336,7 @@
     },
     {
       "fixture": "V3D/104_1",
+      "title": "Cube with two of three top triangles in one ring",
       "link": "label",
       "variant": "merged-triangles",
       "availability": "included",
@@ -315,6 +346,7 @@
     },
     {
       "fixture": "V3D/104_2",
+      "title": "Cube with a side ring that closes on itself too early",
       "link": "label",
       "variant": "repeated-point",
       "availability": "included",
@@ -324,6 +356,7 @@
     },
     {
       "fixture": "V3D/104_3",
+      "title": "Cube with bundled top triangles meeting at a corner",
       "link": "label",
       "variant": "merged-triangles",
       "availability": "included",
@@ -333,6 +366,7 @@
     },
     {
       "fixture": "V3D/104_4",
+      "title": "Cube with a 1 mm top fold seen as self-intersection",
       "link": "label",
       "variant": "small-fold",
       "availability": "included",
@@ -346,7 +380,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

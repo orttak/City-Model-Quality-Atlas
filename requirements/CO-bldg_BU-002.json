@@ -1,6 +1,8 @@
 {
   "type": "requirement",
   "id": "CO-bldg:BU-002",
+  "title": "LoD0 footprint and roof edge: 3D points at one height",
+  "format": "CityGML 2.0",
   "standard": "OGC 12-019 (CityGML 2.0)",
   "section": "10.3.9 (2)",
   "module": "building",
@@ -26,7 +28,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

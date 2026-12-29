@@ -1,0 +1,42 @@
+name: New error
+description: An error in a model that no defect of the Atlas describes
+labels: [defect]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong in the model
+      description: "One or two sentences, without the message of the tool"
+    validations:
+      required: true
+  - type: textarea
+    id: closest
+    attributes:
+      label: Closest defects in the Atlas, and why they do not fit
+      description: "For example: GE_S_NOT_CLOSED, but no face is missing here"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: "Tool, exact version, parameters and the original report. Smallest file that shows it, with its licence."
+    validations:
+      required: true
+  - type: textarea
+    id: repair
+    attributes:
+      label: Known cause or repair
+      description: "Leave empty if not known"
+    validations:
+      required: false
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Before sending
+      options:
+        - label: I went through step 1 of CONTRIBUTING.md and searched the open issues.
+          required: true
+        - label: Nothing here is private, and I may share the attached files.
+          required: true
+        - label: This issue was written by an agent. The person it works for agreed to send it.

@@ -1,7 +1,15 @@
 {
   "type": "source",
   "id": "plateau-61",
-  "title": "PLATEAU Technical Report 61",
+  "title": "PLATEAU road generator",
+  "source_type": "tool",
+  "publisher": "PLATEAU, Japan (MLIT)",
+  "summary": "Error names of the road generator described in PLATEAU Technical Report 61.",
+  "citations": [
+    {
+      "text": "PLATEAU Technical Report 61, table 3-15 (Japanese)"
+    }
+  ],
   "version": "table 3-15 (Japanese)",
   "licence": {
     "commercial_use": "yes",
@@ -161,7 +169,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

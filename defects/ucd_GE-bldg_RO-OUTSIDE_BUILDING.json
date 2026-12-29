@@ -10,10 +10,38 @@
     "level": "feature",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "bldg:Room",
-    "bldg:IntBuildingInstallation",
-    "bldg:BuildingFurniture"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:Room",
+        "bldg:IntBuildingInstallation",
+        "bldg:BuildingFurniture"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "bldg:BuildingRoom",
+        "bldg:BuildingInstallation",
+        "bldg:BuildingFurniture"
+      ],
+      "basis": "definition",
+      "note": "Rooms are allowed in every LoD. IntBuildingInstallation is gone: bldg:BuildingInstallation says with con:relationToConstruction whether it is inside or outside."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "BuildingRoom",
+        "BuildingInstallation",
+        "BuildingFurniture"
+      ],
+      "basis": "definition",
+      "note": "There is one BuildingInstallation type for inside and outside."
+    }
   ],
   "codes_in_sources": [
     {
@@ -31,7 +59,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

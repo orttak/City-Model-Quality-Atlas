@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/inner_shell",
+  "title": "Valid cube with a pyramid cavity",
   "role": "control",
   "description": "Cube with a pyramid cavity. Valid.",
   "source": {
@@ -45,12 +46,13 @@
     "note": "Licence of the repository; no separate statement for the data."
   },
   "demonstrates": [],
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

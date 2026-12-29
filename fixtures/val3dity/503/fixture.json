@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/503",
+  "title": "Three cubes, one not connected",
   "role": "defect",
   "description": "Three cubes; one is not connected.",
   "demonstrates": [
@@ -33,12 +34,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "CityJSON 1.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

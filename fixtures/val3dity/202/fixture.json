@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/202",
+  "title": "Cube with the same top hole written twice",
   "role": "defect",
   "description": "Unit cube; the hole of the top face is written twice.",
   "demonstrates": [
@@ -77,12 +78,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

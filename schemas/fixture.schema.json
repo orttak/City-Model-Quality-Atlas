@@ -5,6 +5,7 @@
   "required": [
     "type",
     "id",
+    "title",
     "role",
     "description",
     "demonstrates",
@@ -19,6 +20,9 @@
     "id": {
       "type": "string",
       "pattern": "^[^/]+/.+$"
+    },
+    "title": {
+      "$ref": "common.schema.json#/$defs/title"
     },
     "role": {
       "enum": [
@@ -133,6 +137,20 @@
         "reference_only"
       ],
       "description": "reference_only = not copied; fetch it from source.url and compare the SHA-256."
+    },
+    "format": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/format"
+        },
+        {
+          "enum": [
+            "POLY",
+            "OBJ"
+          ]
+        }
+      ],
+      "description": "Format of the test file. Filled in by tools/atlas.py build for included files."
     },
     "expected": {
       "type": "string",

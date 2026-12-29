@@ -1,7 +1,16 @@
 {
   "type": "source",
   "id": "bonn-axioms",
-  "title": "Groeger and Pluemer, consistency axioms",
+  "title": "Consistency axioms for 3D city models",
+  "source_type": "publication",
+  "publisher": "University of Bonn",
+  "summary": "Mathematical conditions for a consistent model: its parts may meet only in shared boundaries.",
+  "citations": [
+    {
+      "text": "Gröger and Plümer 2010, PFG 2010/3",
+      "url": "https://www.dgpf.de/pfg/2010/pfg2010_3_Groeger.pdf"
+    }
+  ],
   "version": "PFG 2010",
   "licence": {
     "commercial_use": "unclear",
@@ -29,7 +38,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

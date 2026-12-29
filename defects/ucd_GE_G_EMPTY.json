@@ -9,8 +9,30 @@
     "kind": "geometry",
     "level": "geometry"
   },
-  "citygml_classes": [
-    "any gml geometry"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "any gml geometry"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "any gml geometry"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "any geometry"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -110,6 +132,7 @@
   "fixtures": [
     {
       "fixture": "V3D/empty_primitive",
+      "title": "Composite solid with one empty solid",
       "link": "label",
       "variant": "empty-solid",
       "availability": "included",
@@ -123,7 +146,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

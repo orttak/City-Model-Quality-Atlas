@@ -5,6 +5,8 @@
   "required": [
     "type",
     "id",
+    "title",
+    "format",
     "standard",
     "section",
     "module",
@@ -19,6 +21,12 @@
     "id": {
       "$ref": "common.schema.json#/$defs/requirement_id"
     },
+    "title": {
+      "$ref": "common.schema.json#/$defs/title"
+    },
+    "format": {
+      "$ref": "common.schema.json#/$defs/format"
+    },
     "standard": {
       "type": "string",
       "minLength": 1
@@ -29,9 +37,12 @@
     },
     "module": {
       "enum": [
+        "global",
         "core",
+        "construction",
         "building"
-      ]
+      ],
+      "description": "Module of the standard. global = the requirements class of CityGML 3.0 that holds for all modules."
     },
     "citygml_classes": {
       "type": "array",

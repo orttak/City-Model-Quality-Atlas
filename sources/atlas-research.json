@@ -1,7 +1,10 @@
 {
   "type": "source",
   "id": "atlas-research",
-  "title": "Own observations of the research D01 to D16",
+  "title": "Atlas observations",
+  "source_type": "atlas",
+  "publisher": "City Model Quality Atlas",
+  "summary": "What was seen in the research behind the Atlas and is in no other source.",
   "version": "2026-12-28",
   "licence": {
     "spdx": "MIT",
@@ -57,7 +60,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

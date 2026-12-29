@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "own/14_no_solid",
+  "title": "House without lod2Solid",
   "role": "defect",
   "description": "House without lod2Solid.",
   "demonstrates": [
@@ -38,15 +39,16 @@
   "known_correct": "HFT/SimpleSolid_SrefBS",
   "licence": {
     "spdx": "LGPL-3.0-or-later",
-    "holder": "Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart; changes by the CityGML Quality Atlas",
+    "holder": "Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart; changes by the City Model Quality Atlas",
     "note": "Derived from an LGPL file, so the licence of that file applies."
   },
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -58,7 +60,7 @@
       "rel": "source",
       "href": "../../../sources/atlas-research.json",
       "type": "application/json",
-      "title": "Own observations of the research D01 to D16"
+      "title": "Atlas observations"
     },
     {
       "rel": "defect",

@@ -1,0 +1,53 @@
+{
+  "type": "requirement",
+  "id": "CO-v3:core-surface-orientation",
+  "title": "Surfaces face the observer: out of a building, into a room",
+  "format": "CityGML 3.0",
+  "standard": "OGC 20-010 (CityGML 3.0 conceptual model)",
+  "section": "6.4.3",
+  "module": "core",
+  "citygml_classes": [
+    "core:AbstractOccupiedSpace",
+    "core:AbstractUnoccupiedSpace",
+    "core:AbstractThematicSurface"
+  ],
+  "violated_when": "A thematic surface of an occupied space (building, installation, furniture) does not point the same way as the outer shell of its volume; or a thematic surface of an unoccupied space (room, road) does not point the opposite way. The text says \"must\", but the rule has no requirement number.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:SE-bldg:BS-NORMAL_SIDE",
+      "relation": "breaks"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-3.0",
+      "code": null,
+      "text": "Surfaces face the observer: out of a building, into a room",
+      "versions": "OGC 20-010 (CityGML 3.0)",
+      "kind": "rule",
+      "relation": "same",
+      "note": "a rule in the text of the standard, without a number"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_BS-NORMAL_SIDE.json",
+      "type": "application/json",
+      "title": "Boundary surface faces the wrong side"
+    }
+  ]
+}

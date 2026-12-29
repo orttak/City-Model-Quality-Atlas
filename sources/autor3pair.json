@@ -2,6 +2,9 @@
   "type": "source",
   "id": "autor3pair",
   "title": "AUTOr3pair",
+  "source_type": "tool",
+  "publisher": "Lisa Keurentjes, TU Delft (master thesis)",
+  "summary": "Repair program with routines named after the val3dity error codes.",
   "version": "1.0.0, commit 71a2792c09",
   "url": "https://github.com/Lkeurentjes/AUTOr3pair",
   "licence": {
@@ -378,7 +381,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

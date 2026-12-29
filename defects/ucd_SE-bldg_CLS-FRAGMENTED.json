@@ -9,8 +9,30 @@
     "kind": "semantic",
     "level": "feature"
   },
-  "citygml_classes": [
-    "bldg:ClosureSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:ClosureSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "core:ClosureSurface"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "ClosureSurface"
+      ],
+      "basis": "definition"
+    }
   ],
   "open_question": "Known from the development branch of CityDoctor only.",
   "codes_in_sources": [
@@ -36,7 +58,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0002",
+  "title": "Gabled house, wall with two unfilled holes (no stated result)",
   "role": "unlabelled",
   "description": "Gabled house; one wall has two holes that nothing fills. No result stated upstream.",
   "source": {
@@ -99,12 +100,13 @@
     "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
   },
   "demonstrates": [],
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -116,7 +118,7 @@
       "rel": "source",
       "href": "../../../sources/citydoctor.json",
       "type": "application/json",
-      "title": "CityDoctor2"
+      "title": "CityDoctor 2"
     },
     {
       "rel": "scene",

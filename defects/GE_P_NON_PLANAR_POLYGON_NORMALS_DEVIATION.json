@@ -10,8 +10,30 @@
     "level": "polygon",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "surface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -127,6 +149,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0002-T0002",
+      "title": "Stepped-outline block with one folded face",
       "link": "label",
       "variant": "deviating-normals",
       "availability": "included",
@@ -136,6 +159,7 @@
     },
     {
       "fixture": "QIE/i204_1",
+      "title": "Cube with an almost vertical 1 mm fold on top",
       "link": "label",
       "variant": "small-fold",
       "availability": "reference_only",
@@ -145,6 +169,7 @@
     },
     {
       "fixture": "QIE/i204_2",
+      "title": "Cube with an exactly vertical 1 mm fold on top",
       "link": "label",
       "variant": "small-fold",
       "availability": "reference_only",
@@ -154,6 +179,7 @@
     },
     {
       "fixture": "V3D/204_1",
+      "title": "Cube with a small fold in the top face",
       "link": "label",
       "variant": "small-fold",
       "availability": "included",
@@ -167,7 +193,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

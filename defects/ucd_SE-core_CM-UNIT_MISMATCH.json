@@ -10,8 +10,31 @@
     "level": "feature",
     "iso19157_element": "DQ_DomainConsistency"
   },
-  "citygml_classes": [
-    "gml:Envelope, uom"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Envelope, uom"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Envelope, uom"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "referenceSystem"
+      ],
+      "basis": "definition",
+      "note": "Measures carry no unit; only the unit of the reference system can be wrong."
+    }
   ],
   "codes_in_sources": [
     {
@@ -38,7 +61,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

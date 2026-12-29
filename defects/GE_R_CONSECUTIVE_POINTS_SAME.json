@@ -10,8 +10,31 @@
     "level": "ring",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:LinearRing"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:LinearRing"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:LinearRing"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "ring"
+      ],
+      "basis": "definition"
+    }
   ],
   "decidable_from": "file",
   "variants": [
@@ -189,6 +212,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0001",
+      "title": "Gabled house with a repeated point in a roof ring",
       "link": "label",
       "variant": "identical-neighbours",
       "availability": "included",
@@ -198,6 +222,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004",
+      "title": "Gabled house, two roof ring neighbours almost coincide",
       "link": "label",
       "variant": "near-neighbours",
       "availability": "included",
@@ -207,6 +232,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005",
+      "title": "Gabled house, repeated point leaves too few different points",
       "link": "described",
       "variant": "identical-neighbours",
       "availability": "included",
@@ -216,6 +242,7 @@
     },
     {
       "fixture": "QIE/i102_1",
+      "title": "Cube with one repeated vertex in a ring",
       "link": "label",
       "variant": "identical-neighbours",
       "availability": "reference_only",
@@ -225,6 +252,7 @@
     },
     {
       "fixture": "V3D/102",
+      "title": "Cube with a vertex named twice in a row (val3dity test)",
       "link": "label",
       "variant": "identical-neighbours",
       "availability": "included",
@@ -238,7 +266,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

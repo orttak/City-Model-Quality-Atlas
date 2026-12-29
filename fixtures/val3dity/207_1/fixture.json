@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/207_1",
+  "title": "Cube with a ring nested in a nested ring",
   "role": "defect",
   "description": "Unit cube; a ring nested in a nested ring.",
   "demonstrates": [
@@ -83,12 +84,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

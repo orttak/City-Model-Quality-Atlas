@@ -10,8 +10,29 @@
     "level": "ring",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:LinearRing"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:LinearRing"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:LinearRing"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "no",
+      "basis": "definition",
+      "note": "A ring does not repeat its first vertex, so it cannot be left open."
+    }
   ],
   "decidable_from": "file",
   "variants": [
@@ -159,6 +180,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002",
+      "title": "Gabled house, unclosed roof ring with three points",
       "link": "label",
       "variant": "closing-point-missing",
       "availability": "included",
@@ -168,6 +190,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0001",
+      "title": "Gabled house, roof ring without its closing point",
       "link": "label",
       "variant": "closing-point-missing",
       "availability": "included",
@@ -177,6 +200,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0002",
+      "title": "Gabled house, roof ring ends almost meet (tolerance case)",
       "link": "boundary_case",
       "variant": "closed-within-tolerance",
       "availability": "included",
@@ -186,6 +210,7 @@
     },
     {
       "fixture": "QIE/i103_1",
+      "title": "Cube whose first polygon is not closed",
       "link": "label",
       "variant": "closing-point-missing",
       "availability": "reference_only",
@@ -199,7 +224,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

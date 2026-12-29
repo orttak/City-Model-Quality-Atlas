@@ -10,8 +10,31 @@
     "level": "polygon",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "surface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -136,6 +159,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0001",
+      "title": "Gabled house, wall hole crossing the wall outline",
       "link": "label",
       "variant": "inner-crosses-outer",
       "availability": "included",
@@ -145,6 +169,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0003",
+      "title": "Gabled house with two crossing holes in one wall",
       "link": "label",
       "variant": "inner-rings-cross",
       "availability": "included",
@@ -154,6 +179,7 @@
     },
     {
       "fixture": "QIE/i201_1",
+      "title": "Cube with intersecting rings in the top face",
       "link": "label",
       "variant": "inner-rings-cross",
       "availability": "reference_only",
@@ -163,6 +189,7 @@
     },
     {
       "fixture": "V3D/201",
+      "title": "Cube with two overlapping holes in the top face",
       "link": "label",
       "variant": "inner-rings-cross",
       "availability": "included",
@@ -172,6 +199,7 @@
     },
     {
       "fixture": "V3D/201_1",
+      "title": "Single polygon with a hole crossing its outline",
       "link": "label",
       "variant": "inner-crosses-outer",
       "availability": "included",
@@ -185,7 +213,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

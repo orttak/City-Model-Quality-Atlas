@@ -10,8 +10,31 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "bldg:RoofSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:RoofSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "con:RoofSurface"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "RoofSurface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -81,6 +104,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS",
+      "title": "Valid gabled house (base model)",
       "link": "observed",
       "variant": "gable-roof-one-surface",
       "availability": "included",
@@ -90,6 +114,7 @@
     },
     {
       "fixture": "own/00_base",
+      "title": "Valid gabled house with both slopes in one RoofSurface",
       "link": "observed",
       "variant": "gable-roof-one-surface",
       "availability": "included",
@@ -103,7 +128,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

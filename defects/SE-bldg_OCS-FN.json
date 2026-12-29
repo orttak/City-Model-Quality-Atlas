@@ -10,8 +10,30 @@
     "level": "feature",
     "iso19157_element": "DQ_ThematicClassificationCorrectness"
   },
-  "citygml_classes": [
-    "bldg:OuterCeilingSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:OuterCeilingSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "con:OuterCeilingSurface"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "OuterCeilingSurface"
+      ],
+      "basis": "definition"
+    }
   ],
   "codes_in_sources": [
     {
@@ -69,7 +91,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

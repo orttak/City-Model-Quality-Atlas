@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/601",
+  "title": "Building with two parts overlapping by 50 units",
   "role": "defect",
   "description": "Building with two parts that overlap by 50 units.",
   "demonstrates": [
@@ -33,12 +34,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "CityJSON 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

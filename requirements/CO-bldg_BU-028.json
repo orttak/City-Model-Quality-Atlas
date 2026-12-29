@@ -1,6 +1,8 @@
 {
   "type": "requirement",
   "id": "CO-bldg:BU-028",
+  "title": "Furniture implicit geometry: inline or by reference",
+  "format": "CityGML 2.0",
   "standard": "OGC 12-019 (CityGML 2.0)",
   "section": "10.3.9 (28)",
   "module": "building",
@@ -32,7 +34,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

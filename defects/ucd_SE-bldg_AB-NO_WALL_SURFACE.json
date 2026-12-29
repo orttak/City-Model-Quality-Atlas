@@ -10,9 +10,34 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "bldg:_AbstractBuilding",
-    "bldg:WallSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:_AbstractBuilding",
+        "bldg:WallSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:AbstractBuilding",
+        "con:WallSurface"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Building",
+        "BuildingPart",
+        "WallSurface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -44,6 +69,7 @@
   "fixtures": [
     {
       "fixture": "own/03_no_wall_surface",
+      "title": "House with no WallSurface on its wall polygons",
       "link": "label",
       "variant": "wall-labels-lost",
       "availability": "included",
@@ -57,7 +83,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

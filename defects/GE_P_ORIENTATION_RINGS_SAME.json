@@ -10,8 +10,31 @@
     "level": "polygon",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "surface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -111,6 +134,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0006-T0001",
+      "title": "Gabled house, one wall hole wound the wrong way",
       "link": "label",
       "variant": "hole-same-winding",
       "availability": "included",
@@ -120,6 +144,7 @@
     },
     {
       "fixture": "QIE/i208_1",
+      "title": "Cube with a hole wound like the outer ring",
       "link": "label",
       "variant": "hole-same-winding",
       "availability": "reference_only",
@@ -129,6 +154,7 @@
     },
     {
       "fixture": "V3D/208",
+      "title": "Cube with a top hole running like the outline",
       "link": "label",
       "variant": "hole-same-winding",
       "availability": "included",
@@ -142,7 +168,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

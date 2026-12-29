@@ -10,8 +10,31 @@
     "level": "shell",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Solid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Solid"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -127,6 +150,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0003-T0001",
+      "title": "Gabled house with a cube touching at one point",
       "link": "label",
       "variant": "volumes-touch-in-point",
       "availability": "included",
@@ -136,6 +160,7 @@
     },
     {
       "fixture": "QIE/i303_1",
+      "title": "Cube with a dangling face, listed last",
       "link": "label",
       "variant": "dangling-face",
       "availability": "reference_only",
@@ -145,6 +170,7 @@
     },
     {
       "fixture": "QIE/i303_2",
+      "title": "Cube with a dangling face, listed first",
       "link": "label",
       "variant": "dangling-face",
       "availability": "reference_only",
@@ -154,6 +180,7 @@
     },
     {
       "fixture": "QIE/i303_3",
+      "title": "Two cubes sharing one vertex (OGC test)",
       "link": "label",
       "variant": "volumes-touch-in-point",
       "availability": "reference_only",
@@ -163,6 +190,7 @@
     },
     {
       "fixture": "V3D/303",
+      "title": "Cube with a face touching it at one point",
       "link": "label",
       "variant": "dangling-face",
       "availability": "included",
@@ -172,6 +200,7 @@
     },
     {
       "fixture": "V3D/303_1",
+      "title": "Two cubes sharing one vertex (val3dity test)",
       "link": "label",
       "variant": "volumes-touch-in-point",
       "availability": "included",
@@ -181,6 +210,7 @@
     },
     {
       "fixture": "V3D/303_2",
+      "title": "Cube with a tunnel touching the side faces",
       "link": "label",
       "variant": "hole-touches-side",
       "availability": "included",
@@ -194,7 +224,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

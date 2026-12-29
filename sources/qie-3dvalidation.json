@@ -1,7 +1,10 @@
 {
   "type": "source",
   "id": "qie-3dvalidation",
-  "title": "Unit tests of the OGC QIE, experiment 2",
+  "title": "OGC experiment test files",
+  "source_type": "test_data",
+  "publisher": "OGC Quality Interoperability Experiment",
+  "summary": "Small test files of experiment 2, each made to show one error. Linked, not copied.",
   "version": "commit 71cd42a106",
   "url": "https://github.com/tudelft3d/CityGML-QIE-3Dvalidation",
   "licence": {
@@ -15,7 +18,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

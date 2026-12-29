@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0001",
+  "title": "Small gabled house, roof ring with two different points",
   "role": "defect",
   "description": "Small gabled house; one roof ring has two different points.",
   "demonstrates": [
@@ -112,12 +113,13 @@
     "holder": "Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart",
     "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
   },
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -129,7 +131,7 @@
       "rel": "source",
       "href": "../../../sources/citydoctor.json",
       "type": "application/json",
-      "title": "CityDoctor2"
+      "title": "CityDoctor 2"
     },
     {
       "rel": "defect",

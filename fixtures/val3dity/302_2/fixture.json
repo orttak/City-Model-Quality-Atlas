@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/302_2",
+  "title": "GML cube, one top vertex 0.01 off",
   "role": "defect",
   "description": "Unit cube as GML; one vertex of the top face is 0.01 off.",
   "demonstrates": [
@@ -32,12 +33,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

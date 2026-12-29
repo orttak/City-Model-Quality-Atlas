@@ -1,7 +1,15 @@
 {
   "type": "source",
   "id": "sig3d",
-  "title": "SIG3D Modeling Guide",
+  "title": "SIG3D modelling guide",
+  "source_type": "specification",
+  "publisher": "SIG3D, Germany",
+  "summary": "Guide on how to model 3D objects and buildings in CityGML.",
+  "citations": [
+    {
+      "text": "SIG3D Modeling Guide for 3D Objects, part 1 v0.7.x and part 2 v2.0.1"
+    }
+  ],
   "version": "part 1 v0.7.x, part 2 v2.0.1",
   "licence": {
     "spdx": "CC-BY-NC-SA-4.0",
@@ -71,7 +79,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

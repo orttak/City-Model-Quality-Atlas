@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/201_1",
+  "title": "Single polygon with a hole crossing its outline",
   "role": "defect",
   "description": "A single polygon whose hole crosses the outer ring.",
   "demonstrates": [
@@ -78,12 +79,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

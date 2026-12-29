@@ -10,8 +10,31 @@
     "level": "shell",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Solid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Solid"
+      ],
+      "basis": "definition"
+    }
   ],
   "decidable_from": "source",
   "variants": [
@@ -168,6 +191,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001",
+      "title": "Gabled house with an extra wall and a moved vertex",
       "link": "label",
       "variant": "internal-face",
       "availability": "included",
@@ -177,6 +201,7 @@
     },
     {
       "fixture": "QIE/i304_1",
+      "title": "Cube with an extra vertex on only one side of an edge",
       "link": "label",
       "variant": "mislabelled-t-junction",
       "availability": "reference_only",
@@ -186,6 +211,7 @@
     },
     {
       "fixture": "QIE/i304_2",
+      "title": "Cube split by a middle face (OGC test)",
       "link": "label",
       "variant": "internal-face",
       "availability": "reference_only",
@@ -195,6 +221,7 @@
     },
     {
       "fixture": "V3D/304_1",
+      "title": "Cube split by a middle face (val3dity test)",
       "link": "label",
       "variant": "internal-face",
       "availability": "included",
@@ -204,6 +231,7 @@
     },
     {
       "fixture": "V3D/304_2",
+      "title": "Cube with one corner as a separate part",
       "link": "label",
       "variant": "separate-corner",
       "availability": "included",
@@ -217,7 +245,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

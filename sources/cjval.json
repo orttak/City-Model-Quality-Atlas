@@ -2,6 +2,9 @@
   "type": "source",
   "id": "cjval",
   "title": "cjval",
+  "source_type": "tool",
+  "publisher": "Hugo Ledoux",
+  "summary": "Validator for the structure of CityJSON files.",
   "version": "0.10.0, commit c85df3f8aa",
   "url": "https://github.com/cityjson/cjval",
   "licence": {
@@ -71,7 +74,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

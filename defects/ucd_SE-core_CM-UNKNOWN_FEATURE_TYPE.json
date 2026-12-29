@@ -10,8 +10,30 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "core:CityModel"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "core:CityModel"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "core:CityModel"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "CityObjects"
+      ],
+      "basis": "definition"
+    }
   ],
   "codes_in_sources": [
     {
@@ -29,7 +51,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

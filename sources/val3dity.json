@@ -2,6 +2,9 @@
   "type": "source",
   "id": "val3dity",
   "title": "val3dity",
+  "source_type": "tool",
+  "publisher": "TU Delft, 3D geoinformation group",
+  "summary": "Validator for 3D geometry and buildings, with numbered error codes.",
   "version": "2.7.0, commit ea024d2e59, and all tags from 0.9",
   "url": "https://github.com/tudelft3d/val3dity",
   "licence": {
@@ -793,7 +796,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

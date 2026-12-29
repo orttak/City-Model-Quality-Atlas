@@ -10,9 +10,35 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon",
-    "bldg:_BoundarySurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon",
+        "bldg:_BoundarySurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "gml:Polygon",
+        "core:AbstractThematicSurface"
+      ],
+      "basis": "definition",
+      "note": "/req/global/referencinggeometries2 (21-006r2): a polygon stored with a boundary surface may not be stored again in the space; the space refers to it. The solid may also refer to surfaces of an installation. No numbered requirement asks for a boundary surface for every polygon."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "surface",
+        "semantics"
+      ],
+      "basis": "definition",
+      "note": "The polygon has no semantic surface: its entry in semantics.values is null."
+    }
   ],
   "variants": [
     {
@@ -39,6 +65,11 @@
       "requirement": "CO-bldg:BU-004",
       "relation": "breaks_part",
       "note": "second part of the requirement: a solid refers to the polygons of the boundary surfaces"
+    },
+    {
+      "requirement": "CO-v3:global-referencinggeometries2",
+      "relation": "related",
+      "note": "a polygon stored twice instead of referenced looks like a polygon without a surface"
     }
   ],
   "codes_in_sources": [
@@ -107,6 +138,7 @@
   "fixtures": [
     {
       "fixture": "own/01_no_roof_surface",
+      "title": "House with no RoofSurface on its roof polygons",
       "link": "implied",
       "variant": "whole-class",
       "availability": "included",
@@ -116,6 +148,7 @@
     },
     {
       "fixture": "own/02_no_ground_surface",
+      "title": "House with no GroundSurface on its ground polygon",
       "link": "implied",
       "variant": "whole-class",
       "availability": "included",
@@ -125,6 +158,7 @@
     },
     {
       "fixture": "own/03_no_wall_surface",
+      "title": "House with no WallSurface on its wall polygons",
       "link": "implied",
       "variant": "whole-class",
       "availability": "included",
@@ -134,6 +168,7 @@
     },
     {
       "fixture": "own/04_one_wall_unclassified",
+      "title": "House with one unclassified wall polygon",
       "link": "label",
       "variant": "one-polygon",
       "availability": "included",
@@ -147,7 +182,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -165,7 +200,13 @@
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-004.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-004 (OGC 12-019 (CityGML 2.0), 10.3.9 (4))"
+      "title": "Building boundary surfaces: from LoD2, right types, reused"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_global-referencinggeometries2.json",
+      "type": "application/json",
+      "title": "Surface holds the polygon, the space refers to it"
     },
     {
       "rel": "similar",

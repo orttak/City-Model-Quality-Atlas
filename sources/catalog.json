@@ -8,31 +8,31 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "item",
       "href": "./3dcmquality.json",
       "type": "application/json",
-      "title": "3DCMQuality (Akin et al. 2026)"
+      "title": "3DCMQuality ontology"
     },
     {
       "rel": "item",
       "href": "./aigid.json",
       "type": "application/json",
-      "title": "AIGID article with three examples"
+      "title": "Common errors when creating CityGML"
     },
     {
       "rel": "item",
       "href": "./atlas-research.json",
       "type": "application/json",
-      "title": "Own observations of the research D01 to D16"
+      "title": "Atlas observations"
     },
     {
       "rel": "item",
@@ -44,7 +44,7 @@
       "rel": "item",
       "href": "./bonn-axioms.json",
       "type": "application/json",
-      "title": "Groeger and Pluemer, consistency axioms"
+      "title": "Consistency axioms for 3D city models"
     },
     {
       "rel": "item",
@@ -56,13 +56,19 @@
       "rel": "item",
       "href": "./citydoctor.json",
       "type": "application/json",
-      "title": "CityDoctor2"
+      "title": "CityDoctor 2"
     },
     {
       "rel": "item",
       "href": "./citygml-2.0.json",
       "type": "application/json",
-      "title": "OGC CityGML 2.0 Encoding Standard"
+      "title": "CityGML 2.0 standard"
+    },
+    {
+      "rel": "item",
+      "href": "./citygml-3.0.json",
+      "type": "application/json",
+      "title": "CityGML 3.0 standard"
     },
     {
       "rel": "item",
@@ -80,7 +86,7 @@
       "rel": "item",
       "href": "./htw-hft-papers.json",
       "type": "application/json",
-      "title": "Alam et al. 2013; Wagner et al. 2015"
+      "title": "Early CityDoctor codes (2013, 2015)"
     },
     {
       "rel": "item",
@@ -92,31 +98,31 @@
       "rel": "item",
       "href": "./nus-papers.json",
       "type": "application/json",
-      "title": "Biljecki and Tauscher 2019; Lei et al. 2023"
+      "title": "Conversion errors from BIM (IFC) to CityGML"
     },
     {
       "rel": "item",
       "href": "./ogc-qie.json",
       "type": "application/json",
-      "title": "OGC CityGML Quality Interoperability Experiment"
+      "title": "OGC error code list (2016)"
     },
     {
       "rel": "item",
       "href": "./plateau-61.json",
       "type": "application/json",
-      "title": "PLATEAU Technical Report 61"
+      "title": "PLATEAU road generator"
     },
     {
       "rel": "item",
       "href": "./plateau.json",
       "type": "application/json",
-      "title": "PLATEAU Standard Product Specification"
+      "title": "PLATEAU quality rules"
     },
     {
       "rel": "item",
       "href": "./qie-3dvalidation.json",
       "type": "application/json",
-      "title": "Unit tests of the OGC QIE, experiment 2"
+      "title": "OGC experiment test files"
     },
     {
       "rel": "item",
@@ -128,7 +134,7 @@
       "rel": "item",
       "href": "./sig3d.json",
       "type": "application/json",
-      "title": "SIG3D Modeling Guide"
+      "title": "SIG3D modelling guide"
     },
     {
       "rel": "item",

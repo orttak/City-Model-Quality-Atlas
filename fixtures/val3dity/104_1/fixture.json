@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/104_1",
+  "title": "Cube with two of three top triangles in one ring",
   "role": "defect",
   "description": "Unit cube; two of three triangles of the top face are bundled into one ring.",
   "demonstrates": [
@@ -100,12 +101,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

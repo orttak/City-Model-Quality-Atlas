@@ -10,10 +10,36 @@
     "level": "surface aggregate",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:MultiSurface",
-    "gml:CompositeSurface",
-    "gml:Solid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:MultiSurface",
+        "gml:CompositeSurface",
+        "gml:Solid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:MultiSurface",
+        "gml:CompositeSurface",
+        "gml:Solid"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "MultiSurface",
+        "CompositeSurface",
+        "Solid"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -42,6 +68,7 @@
   "fixtures": [
     {
       "fixture": "QIE/i304_1",
+      "title": "Cube with an extra vertex on only one side of an edge",
       "link": "observed",
       "variant": "t-junction-extra-vertex",
       "availability": "reference_only",
@@ -51,6 +78,7 @@
     },
     {
       "fixture": "QIE/v012",
+      "title": "Cube with a T-junction, labelled valid",
       "link": "observed",
       "variant": "t-junction-extra-vertex",
       "availability": "reference_only",
@@ -64,7 +92,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

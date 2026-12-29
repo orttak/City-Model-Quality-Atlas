@@ -9,8 +9,14 @@
     "kind": "topology",
     "level": "feature"
   },
-  "citygml_classes": [
-    "utility line modelled as a city object with ClosureSurface ends (no class in CityGML 2.0)"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "utility line modelled as a city object with ClosureSurface ends (no class in CityGML 2.0)"
+      ]
+    }
   ],
   "open_question": "Known from the development branch of CityDoctor only. CityGML 2.0 has no utility class; the check runs on buildings and other constructions.",
   "codes_in_sources": [
@@ -43,7 +49,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

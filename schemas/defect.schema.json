@@ -9,14 +9,15 @@
     "title",
     "definition",
     "category",
-    "citygml_classes"
+    "formats"
   ],
   "properties": {
     "type": {
       "const": "defect"
     },
     "id": {
-      "$ref": "common.schema.json#/$defs/defect_id"
+      "$ref": "common.schema.json#/$defs/defect_id",
+      "description": "For machines. Never renamed; the web page shows the title."
     },
     "id_status": {
       "enum": [
@@ -26,8 +27,7 @@
       "description": "ogc = code of the OGC Quality Interoperability Experiment (OGC 16-064r1). proposed = id of this project; the prefix ucd: may still change."
     },
     "title": {
-      "type": "string",
-      "minLength": 1
+      "$ref": "common.schema.json#/$defs/title"
     },
     "definition": {
       "type": "string",
@@ -64,13 +64,81 @@
       },
       "additionalProperties": false
     },
-    "citygml_classes": {
+    "formats": {
       "type": "array",
+      "minItems": 1,
+      "description": "What the defect is in each format. The id and the definition are the same for all formats. A format that is missing here has not been looked at.",
       "items": {
-        "type": "string",
-        "minLength": 1
-      },
-      "minItems": 1
+        "type": "object",
+        "required": [
+          "format",
+          "applies"
+        ],
+        "properties": {
+          "format": {
+            "$ref": "common.schema.json#/$defs/format"
+          },
+          "applies": {
+            "enum": [
+              "yes",
+              "changed",
+              "no"
+            ],
+            "description": "yes = the same condition, only class names may differ. changed = the defect exists, but the rule or the way it is stored differs; read the note. no = it cannot occur in this format or is not an error there; read the note."
+          },
+          "classes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "Classes, elements or members concerned, as this format names them."
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "$ref": "common.schema.json#/$defs/basis"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "applies": {
+                  "const": "no"
+                }
+              }
+            },
+            "else": {
+              "required": [
+                "classes"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "applies": {
+                  "const": "yes"
+                }
+              }
+            },
+            "else": {
+              "required": [
+                "note"
+              ]
+            }
+          }
+        ],
+        "additionalProperties": false
+      }
     },
     "decidable_from": {
       "enum": [
@@ -198,6 +266,7 @@
         "type": "object",
         "required": [
           "fixture",
+          "title",
           "link",
           "availability",
           "repaired_versions",
@@ -208,6 +277,9 @@
           "fixture": {
             "type": "string",
             "minLength": 1
+          },
+          "title": {
+            "$ref": "common.schema.json#/$defs/title"
           },
           "link": {
             "type": "string",

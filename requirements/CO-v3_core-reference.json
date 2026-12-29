@@ -1,0 +1,64 @@
+{
+  "type": "requirement",
+  "id": "CO-v3:core-reference",
+  "title": "generalizesTo and relatedTo refer to city objects",
+  "format": "CityGML 3.0",
+  "standard": "OGC 21-006r2 (CityGML 3.0 GML encoding)",
+  "section": "6.2.3",
+  "module": "core",
+  "citygml_classes": [
+    "core:AbstractCityObject",
+    "core:CityObjectRelation"
+  ],
+  "violated_when": "The property generalizesTo of a city object or relatedTo of a CityObjectRelation is given, but does not refer by XLink to a city object.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+      "relation": "related",
+      "note": "the requirement also fixes the type of the link target, for two properties"
+    },
+    {
+      "defect": "ucd:RI-xlink:HREF-NO_TARGET",
+      "relation": "related",
+      "note": "a reference without target does not refer to a city object either"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-3.0",
+      "code": "/req/core/reference",
+      "text": "generalizesTo and relatedTo refer to city objects",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC requirement itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
+      "type": "application/json",
+      "title": "Reference to the wrong type"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-xlink_HREF-NO_TARGET.json",
+      "type": "application/json",
+      "title": "Reference without target"
+    }
+  ]
+}

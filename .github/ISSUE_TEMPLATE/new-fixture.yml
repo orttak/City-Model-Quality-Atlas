@@ -1,4 +1,4 @@
-name: New test geometry
+name: New test model
 description: A file that shows a defect or tests a limit
 labels: [fixture]
 body:

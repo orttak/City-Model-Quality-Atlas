@@ -1,6 +1,8 @@
 {
   "type": "requirement",
   "id": "CO-bldg:BU-009",
+  "title": "Rooms only in LoD4, bounded by interior surface types",
+  "format": "CityGML 2.0",
   "standard": "OGC 12-019 (CityGML 2.0)",
   "section": "10.3.9 (9)",
   "module": "building",
@@ -54,7 +56,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

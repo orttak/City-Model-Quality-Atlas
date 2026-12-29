@@ -10,8 +10,31 @@
     "level": "solid",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Solid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "gml:Solid"
+      ],
+      "basis": "definition",
+      "note": "An inner shell is itself against the CityGML 3.0 conceptual model (20-010, /req/core/isorestrictions: solids have exterior boundaries only). The GML encoding (21-006r2) does not repeat the rule, and the GML schema lets inner shells through."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Solid"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -46,6 +69,13 @@
       "defect": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
       "difference": "The shells cut each other, or the inner shell lies completely outside.",
       "basis": "definition"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-v3:core-isorestrictions",
+      "relation": "breaks",
+      "note": "the defect needs an inner shell, which is not allowed here at all"
     }
   ],
   "codes_in_sources": [
@@ -104,6 +134,7 @@
   "fixtures": [
     {
       "fixture": "V3D/401",
+      "title": "Cube with a pyramid cavity piercing its top",
       "link": "label",
       "variant": "cavity-pierces-outer",
       "availability": "included",
@@ -113,6 +144,7 @@
     },
     {
       "fixture": "V3D/401_1",
+      "title": "Cube with an outside inner pyramid piercing it",
       "link": "label",
       "variant": "cavity-pierces-outer",
       "availability": "included",
@@ -122,6 +154,7 @@
     },
     {
       "fixture": "V3D/401_2",
+      "title": "Cube with two cavities sharing a face",
       "link": "label",
       "variant": "cavities-share-face",
       "availability": "included",
@@ -131,6 +164,7 @@
     },
     {
       "fixture": "V3D/401_3",
+      "title": "Cube with two cavities sharing part of a face",
       "link": "label",
       "variant": "cavities-share-face",
       "availability": "included",
@@ -140,6 +174,7 @@
     },
     {
       "fixture": "V3D/401_4",
+      "title": "Cube with a cavity sharing its bottom face",
       "link": "label",
       "variant": "cavity-shares-outer-face",
       "availability": "included",
@@ -149,6 +184,7 @@
     },
     {
       "fixture": "V3D/401_5",
+      "title": "Cube split apart by a cavity touching three faces",
       "link": "label",
       "variant": "cavity-shares-outer-face",
       "availability": "included",
@@ -158,6 +194,7 @@
     },
     {
       "fixture": "V3D/401_6",
+      "title": "Cube with a cavity touching the bottom and two sides",
       "link": "label",
       "variant": "cavity-shares-outer-face",
       "availability": "included",
@@ -171,7 +208,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -184,6 +221,12 @@
       "href": "../guides/ucd_GE_SO_INTERSECTION_SHELLS.json",
       "type": "application/json",
       "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_core-isorestrictions.json",
+      "type": "application/json",
+      "title": "Solid has an outer shell only"
     },
     {
       "rel": "similar",

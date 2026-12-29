@@ -10,8 +10,31 @@
     "level": "shell",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Solid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Solid"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -150,6 +173,7 @@
   "fixtures": [
     {
       "fixture": "HFT/QA-CS-CONCOMP",
+      "title": "Two gabled houses in one building, local coordinates",
       "link": "label",
       "variant": "separate-volumes",
       "availability": "included",
@@ -159,6 +183,7 @@
     },
     {
       "fixture": "HFT/QA-CS-CONCOMPGK",
+      "title": "Two gabled houses in one building, large coordinates",
       "link": "label",
       "variant": "separate-volumes",
       "availability": "included",
@@ -168,6 +193,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001",
+      "title": "Two gabled houses in one solid",
       "link": "label",
       "variant": "separate-volumes",
       "availability": "included",
@@ -177,6 +203,7 @@
     },
     {
       "fixture": "QIE/i305_1",
+      "title": "Cube and one face in the air (OGC test)",
       "link": "label",
       "variant": "floating-face",
       "availability": "reference_only",
@@ -186,6 +213,7 @@
     },
     {
       "fixture": "QIE/i305_2",
+      "title": "Two cubes, one above the other (OGC test)",
       "link": "label",
       "variant": "separate-volumes",
       "availability": "reference_only",
@@ -195,6 +223,7 @@
     },
     {
       "fixture": "V3D/305",
+      "title": "Cube and one face in the air (val3dity test)",
       "link": "label",
       "variant": "floating-face",
       "availability": "included",
@@ -204,6 +233,7 @@
     },
     {
       "fixture": "V3D/305_1",
+      "title": "Two cubes, one above the other (val3dity test)",
       "link": "label",
       "variant": "separate-volumes",
       "availability": "included",
@@ -217,7 +247,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

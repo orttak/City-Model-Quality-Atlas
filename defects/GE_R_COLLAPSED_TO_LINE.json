@@ -10,8 +10,30 @@
     "level": "ring",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:LinearRing"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:LinearRing"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:LinearRing"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "ring"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -180,6 +202,7 @@
   "fixtures": [
     {
       "fixture": "QIE/i105_1",
+      "title": "Cube with an inner ring collapsed to a line",
       "link": "label",
       "variant": "collapsed-inner-ring",
       "availability": "reference_only",
@@ -193,7 +216,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

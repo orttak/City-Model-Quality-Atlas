@@ -1,0 +1,60 @@
+{
+  "type": "requirement",
+  "id": "CO-v3:con-boundaries",
+  "title": "Constructions, windows and doors: allowed boundary surfaces",
+  "format": "CityGML 3.0",
+  "standard": "OGC 21-006r2 (CityGML 3.0 GML encoding)",
+  "section": "6.8.3, table 16",
+  "module": "construction",
+  "citygml_classes": [
+    "con:AbstractConstruction",
+    "con:AbstractConstructiveElement",
+    "con:AbstractInstallation",
+    "con:AbstractFurniture",
+    "con:Window",
+    "con:Door",
+    "con:OtherConstruction",
+    "con:WindowSurface",
+    "con:DoorSurface"
+  ],
+  "violated_when": "A Window is bounded by something other than a WindowSurface, a Door by something other than a DoorSurface, a construction, constructive element or installation by something other than ground, roof, wall, interior wall, floor, ceiling, outer floor or outer ceiling surfaces, or furniture has a boundary surface at all. ClosureSurface and GenericThematicSurface are allowed for all but furniture, and so are surfaces of ADEs.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:SE-bldg:BS-WRONG_TYPE",
+      "relation": "related",
+      "note": "the requirement says which types may occur at an object, not whether the type is true for the real building"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-3.0",
+      "code": "/req/construction/boundaries",
+      "text": "Constructions, windows and doors: allowed boundary surfaces",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC requirement itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_BS-WRONG_TYPE.json",
+      "type": "application/json",
+      "title": "Boundary surface with the wrong type"
+    }
+  ]
+}

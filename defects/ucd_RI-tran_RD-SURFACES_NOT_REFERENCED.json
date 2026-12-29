@@ -10,8 +10,29 @@
     "level": "feature",
     "iso19157_element": "DQ_ThematicClassificationCorrectness (as PLATEAU)"
   },
-  "citygml_classes": [
-    "tran:Road"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "tran:Road"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "tran:Road"
+      ],
+      "basis": "definition",
+      "note": "A space need not refer to all geometries of its surfaces (/req/global/referencinggeometries2, note 1). Only a delivery profile can ask for it."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "no",
+      "basis": "definition",
+      "note": "Surface types are written on the polygons of the road geometry itself; there is nothing to refer to."
+    }
   ],
   "codes_in_sources": [
     {
@@ -29,7 +50,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

@@ -1,0 +1,61 @@
+{
+  "type": "requirement",
+  "id": "CO-v3:global-gml",
+  "title": "Document is valid against the CityGML 3.0 schemas",
+  "format": "CityGML 3.0",
+  "standard": "OGC 21-006r2 (CityGML 3.0 GML encoding)",
+  "section": "6.1.1",
+  "module": "global",
+  "citygml_classes": [
+    "document"
+  ],
+  "violated_when": "The document does not validate against the XML schemas of CityGML 3.0. It has to be a GML 3.2 document.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:SC-core:CM-SCHEMA_INVALID",
+      "relation": "breaks"
+    },
+    {
+      "defect": "ucd:SC-core:CM-NOT_WELL_FORMED",
+      "relation": "breaks"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-3.0",
+      "code": "/req/global/gml",
+      "text": "Document is valid against the CityGML 3.0 schemas",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC requirement itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SC-core_CM-SCHEMA_INVALID.json",
+      "type": "application/json",
+      "title": "Document not schema-valid"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SC-core_CM-NOT_WELL_FORMED.json",
+      "type": "application/json",
+      "title": "Document not well-formed"
+    }
+  ]
+}

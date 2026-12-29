@@ -10,8 +10,31 @@
     "level": "shell",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Solid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Solid"
+      ],
+      "basis": "definition"
+    }
   ],
   "decidable_from": "file",
   "variants": [
@@ -142,6 +165,7 @@
   "fixtures": [
     {
       "fixture": "QIE/i307_1",
+      "title": "Cube with one reversed face (OGC test)",
       "link": "label",
       "variant": "one-face-reversed",
       "availability": "reference_only",
@@ -151,6 +175,7 @@
     },
     {
       "fixture": "V3D/307",
+      "title": "Cube with one reversed face (val3dity test)",
       "link": "label",
       "variant": "one-face-reversed",
       "availability": "included",
@@ -160,6 +185,7 @@
     },
     {
       "fixture": "V3D/307_1",
+      "title": "Cube with a two-part top, one part reversed",
       "link": "label",
       "variant": "half-face-reversed",
       "availability": "included",
@@ -173,7 +199,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

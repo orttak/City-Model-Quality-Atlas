@@ -10,8 +10,30 @@
     "level": "composite solid",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:CompositeSolid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:CompositeSolid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:CompositeSolid"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "CompositeSolid"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -62,6 +84,7 @@
   "fixtures": [
     {
       "fixture": "V3D/501",
+      "title": "Three cubes in a row, two overlapping by 1 cm",
       "link": "label",
       "variant": "small-overlap",
       "availability": "included",
@@ -71,6 +94,7 @@
     },
     {
       "fixture": "V3D/501_1",
+      "title": "Cube with a second solid inside its cavity",
       "link": "label",
       "variant": "void-filler",
       "availability": "included",
@@ -84,7 +108,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

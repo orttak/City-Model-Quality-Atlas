@@ -1,6 +1,8 @@
 {
   "type": "requirement",
   "id": "CO-core:Core-002",
+  "title": "External reference names its system or the object URI",
+  "format": "CityGML 2.0",
   "standard": "OGC 12-019 (CityGML 2.0)",
   "section": "10.1.6 (2)",
   "module": "core",
@@ -25,7 +27,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

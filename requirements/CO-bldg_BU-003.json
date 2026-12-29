@@ -1,6 +1,8 @@
 {
   "type": "requirement",
   "id": "CO-bldg:BU-003",
+  "title": "Building shell geometry per LoD, one LoD1 form only",
+  "format": "CityGML 2.0",
   "standard": "OGC 12-019 (CityGML 2.0)",
   "section": "10.3.9 (3)",
   "module": "building",
@@ -66,7 +68,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

@@ -10,10 +10,39 @@
     "level": "feature",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "bldg:Window",
-    "bldg:Door",
-    "bldg:_BoundarySurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:Window",
+        "bldg:Door",
+        "bldg:_BoundarySurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "con:WindowSurface",
+        "con:DoorSurface",
+        "con:AbstractConstructionSurface"
+      ],
+      "basis": "definition",
+      "note": "CityGML 3.0 allows openings in every LoD and has no rule like CO-bldg:BU-008. They hang on the surface as con:fillingSurface; the whole window or door can also be an object of its own (con:Window, con:Door). There is no LoD4."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "Window",
+        "Door",
+        "WallSurface",
+        "RoofSurface"
+      ],
+      "basis": "definition",
+      "note": "Windows and doors are semantic surfaces of the geometry, linked by parent and children."
+    }
   ],
   "distinguish_from": [
     {
@@ -38,7 +67,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

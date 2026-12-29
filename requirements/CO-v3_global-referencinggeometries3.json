@@ -1,0 +1,54 @@
+{
+  "type": "requirement",
+  "id": "CO-v3:global-referencinggeometries3",
+  "title": "No geometry shared between levels of detail",
+  "format": "CityGML 3.0",
+  "standard": "OGC 21-006r2 (CityGML 3.0 GML encoding)",
+  "section": "6.1.4",
+  "module": "global",
+  "citygml_classes": [
+    "core:AbstractSpace",
+    "core:AbstractSpaceBoundary",
+    "xlink:href"
+  ],
+  "violated_when": "A geometry of one level of detail refers by XLink to a geometry of another level of detail.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+      "relation": "related",
+      "note": "here the type of the target is right, but the reference itself is not allowed"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-3.0",
+      "code": "/req/global/referencinggeometries3",
+      "text": "No geometry shared between levels of detail",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC requirement itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
+      "type": "application/json",
+      "title": "Reference to the wrong type"
+    }
+  ]
+}

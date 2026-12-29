@@ -1,0 +1,39 @@
+{
+  "type": "requirement",
+  "id": "CO-v3:global-referencinggeometries4",
+  "title": "Shared wall: stored twice, related both ways",
+  "format": "CityGML 3.0",
+  "standard": "OGC 21-006r2 (CityGML 3.0 GML encoding)",
+  "section": "6.1.4",
+  "module": "global",
+  "citygml_classes": [
+    "core:CityObjectRelation"
+  ],
+  "violated_when": "Two top-level features share a geometry, but it is not stored with each of them; or the relation \"shared\" (CityObjectRelation) is given for only one of the two features. The relation itself is optional.",
+  "wording": "own words, not the text of the standard",
+  "codes_in_sources": [
+    {
+      "source": "citygml-3.0",
+      "code": "/req/global/referencinggeometries4",
+      "text": "Shared wall: stored twice, related both ways",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC requirement itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    }
+  ]
+}

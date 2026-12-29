@@ -10,8 +10,30 @@
     "level": "polygon",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "surface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -117,6 +139,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0001",
+      "title": "Gabled house, one hole splitting a wall",
       "link": "label",
       "variant": "one-hole-splits",
       "availability": "included",
@@ -126,6 +149,7 @@
     },
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002",
+      "title": "Gabled house, two holes splitting a wall",
       "link": "label",
       "variant": "two-holes-split",
       "availability": "included",
@@ -135,6 +159,7 @@
     },
     {
       "fixture": "QIE/i205_1",
+      "title": "Cube with a disconnected top face interior (OGC test)",
       "link": "label",
       "variant": "unspecified",
       "availability": "reference_only",
@@ -144,6 +169,7 @@
     },
     {
       "fixture": "V3D/205",
+      "title": "Cube with a disconnected top face interior (val3dity test)",
       "link": "label",
       "variant": "unspecified",
       "availability": "included",
@@ -157,7 +183,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

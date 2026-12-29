@@ -1,7 +1,20 @@
 {
   "type": "source",
   "id": "nus-papers",
-  "title": "Biljecki and Tauscher 2019; Lei et al. 2023",
+  "title": "Conversion errors from BIM (IFC) to CityGML",
+  "source_type": "publication",
+  "publisher": "National University of Singapore",
+  "summary": "Named errors that appear when IFC models are converted, and a known terrain mismatch.",
+  "citations": [
+    {
+      "text": "Biljecki and Tauscher 2019, ISPRS Annals IV-4/W8",
+      "url": "https://doi.org/10.5194/isprs-annals-IV-4-W8-35-2019"
+    },
+    {
+      "text": "Lei et al. 2023, Automation in Construction 147, 104716",
+      "url": "https://doi.org/10.1016/j.autcon.2022.104716"
+    }
+  ],
   "version": "2019 and 2023",
   "licence": {
     "spdx": "CC-BY-4.0",
@@ -151,7 +164,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

@@ -1,0 +1,76 @@
+{
+  "type": "requirement",
+  "id": "CO-v3:global-referencinggeometries2",
+  "title": "Surface holds the polygon, the space refers to it",
+  "format": "CityGML 3.0",
+  "standard": "OGC 21-006r2 (CityGML 3.0 GML encoding)",
+  "section": "6.1.4",
+  "module": "global",
+  "citygml_classes": [
+    "core:AbstractSpace",
+    "core:AbstractSpaceBoundary",
+    "xlink:href"
+  ],
+  "violated_when": "Within one top-level feature, a polygon that is stored with a boundary surface is stored a second time with the space (for example in the solid of the building) instead of being referenced; or a boundary surface refers to a geometry of the space. A space need not refer to all polygons of its surfaces.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
+      "relation": "related",
+      "note": "here the type of the target is right, but the reference itself is not allowed"
+    },
+    {
+      "defect": "ucd:SE-bldg:AB-POLYGON_WITHOUT_SURFACE",
+      "relation": "related",
+      "note": "a polygon stored twice instead of referenced looks like a polygon without a surface"
+    },
+    {
+      "defect": "ucd:SE-bldg:RO-POLYGON_WITHOUT_SURFACE",
+      "relation": "related",
+      "note": "the same for the solid of a room"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-3.0",
+      "code": "/req/global/referencinggeometries2",
+      "text": "Surface holds the polygon, the space refers to it",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC requirement itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_RI-xlink_HREF-WRONG_TARGET_TYPE.json",
+      "type": "application/json",
+      "title": "Reference to the wrong type"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_AB-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Solid polygon without a boundary surface"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_SE-bldg_RO-POLYGON_WITHOUT_SURFACE.json",
+      "type": "application/json",
+      "title": "Room polygon without a boundary surface"
+    }
+  ]
+}

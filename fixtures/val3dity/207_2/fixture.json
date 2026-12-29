@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/207_2",
+  "title": "Cube with doubly nested rings, using hole points",
   "role": "unlabelled",
   "description": "Cube with doubly nested rings, holes written with hole points. No result stated upstream.",
   "source": {
@@ -72,12 +73,13 @@
     "note": "Licence of the repository; no separate statement for the data."
   },
   "demonstrates": [],
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

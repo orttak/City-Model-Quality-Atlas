@@ -10,8 +10,31 @@
     "level": "polygon",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "surface"
+      ],
+      "basis": "definition"
+    }
   ],
   "decidable_from": "observation",
   "variants": [
@@ -205,6 +228,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0002-T0001",
+      "title": "Gabled house with one point off its plane",
       "link": "described",
       "variant": "vertex-off-plane",
       "availability": "included",
@@ -214,6 +238,7 @@
     },
     {
       "fixture": "QIE/t203_1",
+      "title": "Cube, one top point raised by 0.1",
       "link": "boundary_case",
       "variant": "tolerance-series",
       "availability": "reference_only",
@@ -223,6 +248,7 @@
     },
     {
       "fixture": "QIE/t203_2",
+      "title": "Cube, one top point raised by 0.01",
       "link": "boundary_case",
       "variant": "tolerance-series",
       "availability": "reference_only",
@@ -232,6 +258,7 @@
     },
     {
       "fixture": "QIE/t203_3",
+      "title": "Cube, one top point raised by 0.001",
       "link": "boundary_case",
       "variant": "tolerance-series",
       "availability": "reference_only",
@@ -241,6 +268,7 @@
     },
     {
       "fixture": "QIE/t203_4",
+      "title": "Cube, one top point raised by 0.0001",
       "link": "boundary_case",
       "variant": "tolerance-series",
       "availability": "reference_only",
@@ -250,6 +278,7 @@
     },
     {
       "fixture": "QIE/t203_5",
+      "title": "Cube, one top point raised by 0.00001",
       "link": "boundary_case",
       "variant": "tolerance-series",
       "availability": "reference_only",
@@ -259,6 +288,7 @@
     },
     {
       "fixture": "V3D/203",
+      "title": "Cube with one of five top vertices raised",
       "link": "label",
       "variant": "vertex-off-plane",
       "availability": "included",
@@ -268,6 +298,7 @@
     },
     {
       "fixture": "V3D/203_1",
+      "title": "Drilled cube with one hole vertex raised",
       "link": "label",
       "variant": "hole-vertex-off-plane",
       "availability": "included",
@@ -277,6 +308,7 @@
     },
     {
       "fixture": "V3D/203_2",
+      "title": "Cube with one top vertex raised (second height)",
       "link": "label",
       "variant": "vertex-off-plane",
       "availability": "included",
@@ -290,7 +322,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

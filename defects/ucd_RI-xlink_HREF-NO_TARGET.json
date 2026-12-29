@@ -10,8 +10,33 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "xlink:href"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "xlink:href"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "xlink:href"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "parents",
+        "children",
+        "vertices"
+      ],
+      "basis": "definition",
+      "note": "There is no xlink. The same fault is a parent, child or vertex index that does not exist."
+    }
   ],
   "decidable_from": "source",
   "distinguish_from": [
@@ -19,6 +44,13 @@
       "defect": "ucd:RI-xlink:HREF-WRONG_TARGET_TYPE",
       "difference": "The target does not exist, or it exists and has a type that is not allowed.",
       "basis": "definition"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-v3:core-reference",
+      "relation": "related",
+      "note": "a reference without target does not refer to a city object either"
     }
   ],
   "codes_in_sources": [
@@ -62,7 +94,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -75,6 +107,12 @@
       "href": "../guides/ucd_RI-xlink_HREF-NO_TARGET.json",
       "type": "application/json",
       "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_core-reference.json",
+      "type": "application/json",
+      "title": "generalizesTo and relatedTo refer to city objects"
     },
     {
       "rel": "similar",

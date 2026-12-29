@@ -1,0 +1,181 @@
+{
+  "type": "source",
+  "id": "citygml-3.0",
+  "title": "CityGML 3.0 standard",
+  "source_type": "specification",
+  "publisher": "Open Geospatial Consortium (OGC)",
+  "summary": "The standard itself: its rules for buildings and the core that a schema check does not find.",
+  "citations": [
+    {
+      "text": "OGC City Geography Markup Language (CityGML) Part 1: Conceptual Model Standard, OGC 20-010",
+      "url": "https://docs.ogc.org/is/20-010/20-010.html"
+    },
+    {
+      "text": "OGC City Geography Markup Language (CityGML) Part 2: GML Encoding Standard, OGC 21-006r2",
+      "url": "https://docs.ogc.org/is/21-006r2/21-006r2.html"
+    }
+  ],
+  "version": "OGC 20-010 and OGC 21-006r2",
+  "url": "https://docs.ogc.org/is/21-006r2/21-006r2.html",
+  "licence": {
+    "commercial_use": "yes",
+    "material_in_atlas": "requirement ids and short names; content of the requirements in own words",
+    "note": "OGC Document License Agreement: use, copying and modification are allowed if the copyright notice is kept and changes are marked. Copyright 2021 and 2023 Open Geospatial Consortium. The wording of the Atlas is not approved or adopted by OGC."
+  },
+  "codes": [
+    {
+      "code": "/req/global/gml",
+      "text": "Document is valid against the CityGML 3.0 schemas",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:global-gml",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    },
+    {
+      "code": "/req/global/referencinggeometries1",
+      "text": "No geometry reference to another top-level feature",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:global-referencinggeometries1",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    },
+    {
+      "code": "/req/global/referencinggeometries2",
+      "text": "Surface holds the polygon, the space refers to it",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:global-referencinggeometries2",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    },
+    {
+      "code": "/req/global/referencinggeometries3",
+      "text": "No geometry shared between levels of detail",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:global-referencinggeometries3",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    },
+    {
+      "code": "/req/global/referencinggeometries4",
+      "text": "Shared wall: stored twice, related both ways",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:global-referencinggeometries4",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    },
+    {
+      "code": "/req/core/reference",
+      "text": "generalizesTo and relatedTo refer to city objects",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:core-reference",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    },
+    {
+      "code": "/req/core/isorestrictions",
+      "text": "Solid has an outer shell only",
+      "versions": "OGC 20-010 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:core-isorestrictions",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    },
+    {
+      "code": null,
+      "text": "Surfaces face the observer: out of a building, into a room",
+      "versions": "OGC 20-010 (CityGML 3.0)",
+      "kind": "rule",
+      "maps_to": [
+        {
+          "target": "CO-v3:core-surface-orientation",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "a rule in the text of the standard, without a number"
+        }
+      ]
+    },
+    {
+      "code": "/req/construction/boundaries",
+      "text": "Constructions, windows and doors: allowed boundary surfaces",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:con-boundaries",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    },
+    {
+      "code": "/req/building/boundaries",
+      "text": "Building, storey, unit, room: allowed boundary surfaces",
+      "versions": "OGC 21-006r2 (CityGML 3.0)",
+      "kind": "requirement",
+      "maps_to": [
+        {
+          "target": "CO-v3:bldg-boundaries",
+          "target_type": "requirement",
+          "relation": "same",
+          "note": "the OGC requirement itself"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "sources"
+    }
+  ]
+}

@@ -1,7 +1,10 @@
 {
   "type": "source",
   "id": "citydoctor",
-  "title": "CityDoctor2",
+  "title": "CityDoctor 2",
+  "source_type": "tool",
+  "publisher": "HFT Stuttgart",
+  "summary": "Validator for CityGML with repair methods. Its geometry codes follow the OGC list.",
   "version": "3.18.3, commit 031f3296c9, and its history",
   "url": "https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctor2",
   "licence": {
@@ -1185,7 +1188,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

@@ -10,8 +10,31 @@
     "level": "triangle",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Triangle"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Triangle"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Triangle"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "CompositeSurface of TINRelief"
+      ],
+      "basis": "definition",
+      "note": "There is no triangle type; a TINRelief is a CompositeSurface that should hold triangles only."
+    }
   ],
   "codes_in_sources": [
     {
@@ -29,7 +52,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

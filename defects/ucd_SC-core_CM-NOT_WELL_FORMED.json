@@ -9,8 +9,31 @@
     "kind": "schema",
     "level": "feature"
   },
-  "citygml_classes": [
-    "document"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "document"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "document"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "document"
+      ],
+      "basis": "definition",
+      "note": "The document is not well-formed JSON."
+    }
   ],
   "variants": [
     {
@@ -24,6 +47,12 @@
       "defect": "ucd:SC-core:CM-SCHEMA_INVALID",
       "difference": "The XML cannot be parsed, or it parses but breaks the schema.",
       "basis": "definition"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-v3:global-gml",
+      "relation": "breaks"
     }
   ],
   "codes_in_sources": [
@@ -57,6 +86,7 @@
   "fixtures": [
     {
       "fixture": "V3D/invalid_json_cityjson",
+      "title": "CityJSON file with a missing brace",
       "link": "label",
       "variant": "json-missing-brace",
       "availability": "included",
@@ -70,7 +100,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -83,6 +113,12 @@
       "href": "../guides/ucd_SC-core_CM-NOT_WELL_FORMED.json",
       "type": "application/json",
       "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_global-gml.json",
+      "type": "application/json",
+      "title": "Document is valid against the CityGML 3.0 schemas"
     },
     {
       "rel": "similar",

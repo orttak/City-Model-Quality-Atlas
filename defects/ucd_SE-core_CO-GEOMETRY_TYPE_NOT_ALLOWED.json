@@ -10,8 +10,31 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "any feature"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "any feature"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "any feature"
+      ],
+      "basis": "definition",
+      "note": "The geometry types are the same for all features and set in the core: a space has points, curves or surfaces in LoD0, a solid only in LoD1, and solids, surfaces or curves in LoD2 and LoD3. lod1MultiSurface of a building is gone."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "any feature"
+      ],
+      "basis": "definition"
+    }
   ],
   "requirements": [
     {
@@ -54,7 +77,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -72,7 +95,7 @@
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-003.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-003 (OGC 12-019 (CityGML 2.0), 10.3.9 (3))"
+      "title": "Building shell geometry per LoD, one LoD1 form only"
     }
   ]
 }

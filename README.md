@@ -1,63 +1,64 @@
-# CityGML Quality Atlas
+# City Model Quality Atlas
 
-A reference library on defects in CityGML building models. Every tool has its own names for the same defects. The Atlas does three things:
+Defects, rules and test models for 3D city models in CityGML and CityJSON.
 
-- **Resolve.** Give a source, a code and a version. Get the common defect concept.
-- **Explain.** What the defect is, which CityGML classes it concerns, which sources know it, how it differs from similar ones, and what it looks like.
-- **Guide.** What is known about its repair: tested repairs, risks, limits, evidence needed. What is not known is marked as not known.
+**[Open the Atlas](https://orttak.github.io/City-Model-Quality-Atlas/)**
 
-It is a set of linked JSON files. There is no server and no database. It is not a validator and not a repair tool.
+Every checking tool has its own names for the same defects. The Atlas brings them together and answers three questions:
 
-## Look at it
+- **What does this code mean?** val3dity 302, for example, and what other tools call the same thing.
+- **What is wrong?** The defect in plain words, with a 3D example where there is one, and how it differs from similar defects.
+- **What is known about the repair?** Tested repairs, their risks and limits. What nobody has tested is marked as such.
+
+It covers buildings and the core module, for CityGML 2.0, CityGML 3.0 and CityJSON 2.0 ([what differs between them](VERSIONS.md)). It is a set of linked JSON files, not a validator and not a repair tool.
+
+## Run it on your computer
 
 ```
 python -m http.server
 ```
 
-Open <http://localhost:8000/web/>. Each defect with a test geometry is shown in 3D: the defective model on the left, the versions made by repair tools or the known correct building on the right.
+Then open <http://localhost:8000/web/>. To look up a code without the web page:
 
-Agents and programs start at [AGENTS.md](AGENTS.md) or [catalog.json](catalog.json).
+```
+python tools/atlas.py resolve val3dity 302
+```
+
+AI agents and programs start at [AGENTS.md](AGENTS.md) or [catalog.json](catalog.json).
 
 ## Contents
 
-| Folder | What | Number |
-|---|---|---|
-| `defects/` | Defect concepts: 31 with a code of the OGC Quality Interoperability Experiment, 61 with a proposed id | 92 |
-| `requirements/` | Requirements of CityGML 2.0 on the core and building modules | 37 |
-| `sources/` | Tools, standards and papers with their codes, versions and mappings | 20 |
-| `guides/` | One repair guide for each defect, and the kinds of evidence outside the model | 92 + 1 |
-| `fixtures/` | Test geometries: 106 included, 63 as a reference to the upstream file | 169 |
-| `schemas/` | JSON Schema for each kind of record, and shared definitions | 8 |
-| `resolve/index.json`, `index.json` | Lookup tables, generated | |
+| Folder | What is in it |
+|---|---|
+| `defects/` | What can be wrong in a model, independent of any tool |
+| `requirements/` | Rules of the CityGML standard |
+| `sources/` | Tools, standards and papers, and what their codes mean |
+| `guides/` | What is known about the repair of each defect |
+| `fixtures/` | Test models |
+| `schemas/` | The structure of every record |
+| `web/`, `tools/` | The web page, and the program that builds and checks |
 
-Three things are kept apart on purpose:
+`index.json`, `resolve/` and every `catalog.json` and `scene.json` are generated. Do not edit them.
 
-1. A **requirement** is a rule of the standard.
-2. A **defect** is what can be wrong in a model, independent of any tool.
-3. A **check** is what one tool tests in one version. It can cover more or less than the defect.
+## Before you rely on it
 
-## Read this before you rely on it
+- Ids that begin with `ucd:` are proposals, not OGC codes, and may still change.
+- "Valid after repair" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. The repaired building can still be wrong.
+- Repairs were tested on small test files, not on real city data. For most defects no repair was tested.
+- A mapping holds only for the tool versions named in it.
 
-- The ids with the prefix `ucd:` are proposed. They are not OGC codes and may still change (`id_status: proposed`).
-- "Valid after repair" means that val3dity 2.7.0 and CityDoctor 3.18.3 report nothing. It does not mean correct. The repaired version can be another building; the 3D view shows such cases.
-- The repair figures come from small test files, not from real city data. For 62 of 92 defects no repair was tested.
-- 45 defects have no test geometry yet.
-- A mapping holds for the versions named in it. Other versions were not looked at.
+Texts such as "D06 section 6" in the field `evidence` point to reports of the research behind the Atlas. They are not in this repository.
 
-The records come from a closed research archive (D01 to D16, December 2026). Texts such as "D06 section 6" in the field `evidence` point to its reports, which are not part of this repository.
+## Contribute
 
-The structure follows ideas of [STAC](https://stacspec.org) (linked JSON catalogues) and [Portolan](https://portolan-sdi.org) (a catalogue that agents can find their way in). It does not implement either specification.
-
-## Maintain it
+You found an error that is not here? [CONTRIBUTING.md](CONTRIBUTING.md) leads you to the right kind of record, with an example of each. After every change:
 
 ```
 pip install jsonschema
-python tools/atlas.py build    # after every change of a record
-python tools/atlas.py check    # schemas, ids, links, checksums, generated files
+python tools/atlas.py build
+python tools/atlas.py check
 ```
-
-See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 
-Own content: MIT. The test files are not MIT: `fixtures/val3dity/` is GPL-3.0-or-later, `fixtures/citydoctor/` and `fixtures/own/` are LGPL-3.0-or-later. Commercial use is allowed for all of them. [LICENSING.md](LICENSING.md) lists every source with its licence and what was taken from it.
+Own content: MIT. The test files in `fixtures/` are GPL or LGPL; commercial use is allowed for all of them. [LICENSING.md](LICENSING.md) lists every source.

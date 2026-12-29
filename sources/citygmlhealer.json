@@ -2,6 +2,9 @@
   "type": "source",
   "id": "citygmlhealer",
   "title": "CityGmlHealer",
+  "source_type": "tool",
+  "publisher": "DD BIM, HTW Dresden",
+  "summary": "Repair tool for CityGML that reports what it found and what it changed.",
   "version": "0.4.1, commit 800fbf7f07, and its history",
   "url": "https://github.com/dd-bim/CityGmlHealer",
   "licence": {
@@ -734,7 +737,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

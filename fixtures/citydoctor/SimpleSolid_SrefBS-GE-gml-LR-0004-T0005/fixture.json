@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0004-T0005",
+  "title": "Gabled house, roof ring vertex almost touching an edge",
   "role": "defect",
   "description": "Gabled house; a vertex touches an edge of its ring within 0.1.",
   "demonstrates": [
@@ -105,12 +106,13 @@
     "holder": "Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart",
     "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
   },
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -122,7 +124,7 @@
       "rel": "source",
       "href": "../../../sources/citydoctor.json",
       "type": "application/json",
-      "title": "CityDoctor2"
+      "title": "CityDoctor 2"
     },
     {
       "rel": "defect",

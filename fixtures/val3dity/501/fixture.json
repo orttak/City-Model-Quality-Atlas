@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/501",
+  "title": "Three cubes in a row, two overlapping by 1 cm",
   "role": "defect",
   "description": "Three cubes in a row; two overlap by 1 cm.",
   "demonstrates": [
@@ -33,12 +34,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "CityJSON 1.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

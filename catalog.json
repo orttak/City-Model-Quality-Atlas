@@ -1,14 +1,14 @@
 {
   "type": "Catalog",
-  "id": "citygml-quality-atlas",
-  "title": "CityGML Quality Atlas",
-  "description": "Reference library on defects in CityGML building models: which defect a code stands for, how it differs from similar ones, test geometries, and what is known about its repair.",
+  "id": "city-model-quality-atlas",
+  "title": "City Model Quality Atlas",
+  "description": "Defects, rules and test models for 3D city models in CityGML and CityJSON: which defect a code stands for, how it differs from similar ones, test models, and what is known about its repair.",
   "links": [
     {
       "rel": "root",
       "href": "./catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "agents",
@@ -26,7 +26,7 @@
       "rel": "index",
       "href": "./index.json",
       "type": "application/json",
-      "title": "All defects in one file"
+      "title": "All defects, sources, requirements and test models in one file"
     },
     {
       "rel": "resolve",

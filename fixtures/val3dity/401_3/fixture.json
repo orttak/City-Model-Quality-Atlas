@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/401_3",
+  "title": "Cube with two cavities sharing part of a face",
   "role": "defect",
   "description": "Cube with two cavities that share part of a face.",
   "demonstrates": [
@@ -98,12 +99,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

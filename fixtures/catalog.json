@@ -2,1033 +2,1033 @@
   "type": "Catalog",
   "id": "fixtures",
   "title": "Fixtures",
-  "description": "Test geometries, each linked to the defect and variant it shows.",
+  "description": "Test models, each linked to the defect and variant it shows.",
   "links": [
     {
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "item",
       "href": "./citydoctor/AllPolygonsWrongOrientation_Test1/fixture.json",
       "type": "application/json",
-      "title": "HFT/AllPolygonsWrongOrientation_Test1"
+      "title": "All polygons wrongly oriented, test 1 (undocumented)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/feature_types/fixture.json",
       "type": "application/json",
-      "title": "HFT/feature_types"
+      "title": "Feature types test (undocumented)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/QA-CS-CONCOMP/fixture.json",
       "type": "application/json",
-      "title": "HFT/QA-CS-CONCOMP"
+      "title": "Two gabled houses in one building, local coordinates"
     },
     {
       "rel": "item",
       "href": "./citydoctor/QA-CS-CONCOMPGK/fixture.json",
       "type": "application/json",
-      "title": "HFT/QA-CS-CONCOMPGK"
+      "title": "Two gabled houses in one building, large coordinates"
     },
     {
       "rel": "item",
       "href": "./citydoctor/QA-CS-OUTEREDGE/fixture.json",
       "type": "application/json",
-      "title": "HFT/QA-CS-OUTEREDGE"
+      "title": "Two gabled houses in one building, one of them open"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS"
+      "title": "Valid gabled house (base model)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0001-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0001"
+      "title": "Small gabled house, roof ring with two different points"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0001-T0002"
+      "title": "Gabled house, unclosed roof ring with three points"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0001"
+      "title": "Gabled house with a repeated point in a roof ring"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0002/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0002"
+      "title": "Gabled house, roof ring using one point twice apart"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0003/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0003"
+      "title": "Gabled house, roof ring running twice along one line"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0004"
+      "title": "Gabled house, two roof ring neighbours almost coincide"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005"
+      "title": "Gabled house, repeated point leaves too few different points"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0003-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0001"
+      "title": "Gabled house, roof ring without its closing point"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0003-T0002/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0002"
+      "title": "Gabled house, roof ring ends almost meet (tolerance case)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0004-T0004/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0004-T0004"
+      "title": "Gabled house with a self-crossing roof ring"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-LR-0004-T0005/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0004-T0005"
+      "title": "Gabled house, roof ring vertex almost touching an edge"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0001-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0001"
+      "title": "Gabled house, wall hole crossing the wall outline"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0001-T0002/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0002"
+      "title": "Gabled house, wall with two unfilled holes (no stated result)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0001-T0003/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0001-T0003"
+      "title": "Gabled house with two crossing holes in one wall"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0002-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0002-T0001"
+      "title": "Gabled house with one point off its plane"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0002-T0002/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0002-T0002"
+      "title": "Stepped-outline block with one folded face"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0003-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0001"
+      "title": "Gabled house, one hole splitting a wall"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0003-T0002"
+      "title": "Gabled house, two holes splitting a wall"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0004-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0004-T0001"
+      "title": "Gabled house with a hole beside its wall"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001"
+      "title": "Gabled house, one wall hole inside another"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-PO-0006-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0006-T0001"
+      "title": "Gabled house, one wall hole wound the wrong way"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0001-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0001-T0001"
+      "title": "Gabled house with only three faces"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0002-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0002-T0001"
+      "title": "Gabled house, one wall polygon missing a corner"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0003-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0003-T0001"
+      "title": "Gabled house with a cube touching at one point"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0004-T0001"
+      "title": "Gabled house with an extra wall and a moved vertex"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0004-T0002/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0004-T0002"
+      "title": "Gabled house missing one wall"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS-GE-gml-SO-0005-T0001"
+      "title": "Two gabled houses in one solid"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS_SchematronTest/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS_SchematronTest"
+      "title": "Schematron test on the gabled house (undocumented)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SimpleSolid_SrefBS_XMLInvalid/fixture.json",
       "type": "application/json",
-      "title": "HFT/SimpleSolid_SrefBS_XMLInvalid"
+      "title": "Gabled house with properties in the wrong order"
     },
     {
       "rel": "item",
       "href": "./citydoctor/Snapping_test2/fixture.json",
       "type": "application/json",
-      "title": "HFT/Snapping test2"
+      "title": "Snapping test 2 (undocumented)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SolidSelfIntTest-known_false_positive1/fixture.json",
       "type": "application/json",
-      "title": "HFT/SolidSelfIntTest-known_false_positive1"
+      "title": "Solid self-intersection false positive 1 (undocumented)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SolidSelfIntTest-known_false_positive2/fixture.json",
       "type": "application/json",
-      "title": "HFT/SolidSelfIntTest-known_false_positive2"
+      "title": "Solid self-intersection false positive 2 (undocumented)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SolidSelfIntTest-known_false_positive_Big_Mesh1/fixture.json",
       "type": "application/json",
-      "title": "HFT/SolidSelfIntTest-known_false_positive_Big_Mesh1"
+      "title": "Big mesh self-intersection false positive 1 (undocumented)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SolidSelfIntTest-known_false_positive_Big_Mesh2/fixture.json",
       "type": "application/json",
-      "title": "HFT/SolidSelfIntTest-known_false_positive_Big_Mesh2"
+      "title": "Big mesh self-intersection false positive 2 (undocumented)"
     },
     {
       "rel": "item",
       "href": "./citydoctor/SolidSelfIntTest1/fixture.json",
       "type": "application/json",
-      "title": "HFT/SolidSelfIntTest1"
+      "title": "Solid self-intersection test 1 (undocumented)"
     },
     {
       "rel": "item",
       "href": "./own/00_base/fixture.json",
       "type": "application/json",
-      "title": "own/00_base"
+      "title": "Valid gabled house with both slopes in one RoofSurface"
     },
     {
       "rel": "item",
       "href": "./own/01_no_roof_surface/fixture.json",
       "type": "application/json",
-      "title": "own/01_no_roof_surface"
+      "title": "House with no RoofSurface on its roof polygons"
     },
     {
       "rel": "item",
       "href": "./own/02_no_ground_surface/fixture.json",
       "type": "application/json",
-      "title": "own/02_no_ground_surface"
+      "title": "House with no GroundSurface on its ground polygon"
     },
     {
       "rel": "item",
       "href": "./own/03_no_wall_surface/fixture.json",
       "type": "application/json",
-      "title": "own/03_no_wall_surface"
+      "title": "House with no WallSurface on its wall polygons"
     },
     {
       "rel": "item",
       "href": "./own/04_one_wall_unclassified/fixture.json",
       "type": "application/json",
-      "title": "own/04_one_wall_unclassified"
+      "title": "House with one unclassified wall polygon"
     },
     {
       "rel": "item",
       "href": "./own/05_roof_called_wall/fixture.json",
       "type": "application/json",
-      "title": "own/05_roof_called_wall"
+      "title": "House with the roof stored as WallSurface"
     },
     {
       "rel": "item",
       "href": "./own/06_wall_called_roof/fixture.json",
       "type": "application/json",
-      "title": "own/06_wall_called_roof"
+      "title": "House with one wall stored as RoofSurface"
     },
     {
       "rel": "item",
       "href": "./own/07_ground_called_roof/fixture.json",
       "type": "application/json",
-      "title": "own/07_ground_called_roof"
+      "title": "House with the ground stored as RoofSurface"
     },
     {
       "rel": "item",
       "href": "./own/08_wall_called_ground/fixture.json",
       "type": "application/json",
-      "title": "own/08_wall_called_ground"
+      "title": "House with one wall stored as GroundSurface"
     },
     {
       "rel": "item",
       "href": "./own/09_building_id_missing/fixture.json",
       "type": "application/json",
-      "title": "own/09_building_id_missing"
+      "title": "House whose building has no gml:id"
     },
     {
       "rel": "item",
       "href": "./own/10_polygon_id_twice/fixture.json",
       "type": "application/json",
-      "title": "own/10_polygon_id_twice"
+      "title": "House with one gml:id used twice"
     },
     {
       "rel": "item",
       "href": "./own/11_parts_overlap/fixture.json",
       "type": "application/json",
-      "title": "own/11_parts_overlap"
+      "title": "Two overlapping copies of a house as building parts"
     },
     {
       "rel": "item",
       "href": "./own/12_parts_apart/fixture.json",
       "type": "application/json",
-      "title": "own/12_parts_apart"
+      "title": "Two building parts far apart"
     },
     {
       "rel": "item",
       "href": "./own/13_window_outside_wall/fixture.json",
       "type": "application/json",
-      "title": "own/13_window_outside_wall"
+      "title": "House with a window far from its wall"
     },
     {
       "rel": "item",
       "href": "./own/14_no_solid/fixture.json",
       "type": "application/json",
-      "title": "own/14_no_solid"
+      "title": "House without lod2Solid"
     },
     {
       "rel": "item",
       "href": "./qie/i101_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i101_1"
+      "title": "Cube with a two-point top face (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i102_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i102_1"
+      "title": "Cube with one repeated vertex in a ring"
     },
     {
       "rel": "item",
       "href": "./qie/i103_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i103_1"
+      "title": "Cube whose first polygon is not closed"
     },
     {
       "rel": "item",
       "href": "./qie/i104_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i104_1"
+      "title": "Cube with a bow-tie top face"
     },
     {
       "rel": "item",
       "href": "./qie/i104_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i104_2"
+      "title": "Cube with two top triangles bundled into one ring"
     },
     {
       "rel": "item",
       "href": "./qie/i105_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i105_1"
+      "title": "Cube with an inner ring collapsed to a line"
     },
     {
       "rel": "item",
       "href": "./qie/i201_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i201_1"
+      "title": "Cube with intersecting rings in the top face"
     },
     {
       "rel": "item",
       "href": "./qie/i202_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i202_1"
+      "title": "Cube with a duplicate inner ring in the top face"
     },
     {
       "rel": "item",
       "href": "./qie/i204_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i204_1"
+      "title": "Cube with an almost vertical 1 mm fold on top"
     },
     {
       "rel": "item",
       "href": "./qie/i204_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i204_2"
+      "title": "Cube with an exactly vertical 1 mm fold on top"
     },
     {
       "rel": "item",
       "href": "./qie/i205_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i205_1"
+      "title": "Cube with a disconnected top face interior (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i206_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i206_1"
+      "title": "Cube with a hole outside the top face"
     },
     {
       "rel": "item",
       "href": "./qie/i207_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i207_1"
+      "title": "Cube with nested rings in the top face"
     },
     {
       "rel": "item",
       "href": "./qie/i208_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i208_1"
+      "title": "Cube with a hole wound like the outer ring"
     },
     {
       "rel": "item",
       "href": "./qie/i301_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i301_1"
+      "title": "Volume with only three faces"
     },
     {
       "rel": "item",
       "href": "./qie/i301_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i301_2"
+      "title": "Flat cube with zero volume"
     },
     {
       "rel": "item",
       "href": "./qie/i302_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i302_1"
+      "title": "Cube without its bottom (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i302_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i302_2"
+      "title": "Cube with an open hole in the top face (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i303_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i303_1"
+      "title": "Cube with a dangling face, listed last"
     },
     {
       "rel": "item",
       "href": "./qie/i303_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i303_2"
+      "title": "Cube with a dangling face, listed first"
     },
     {
       "rel": "item",
       "href": "./qie/i303_3/fixture.json",
       "type": "application/json",
-      "title": "QIE/i303_3"
+      "title": "Two cubes sharing one vertex (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i304_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i304_1"
+      "title": "Cube with an extra vertex on only one side of an edge"
     },
     {
       "rel": "item",
       "href": "./qie/i304_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i304_2"
+      "title": "Cube split by a middle face (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i305_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i305_1"
+      "title": "Cube and one face in the air (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i305_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i305_2"
+      "title": "Two cubes, one above the other (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i306_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i306_1"
+      "title": "House whose tip reaches below the ground (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i306_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i306_2"
+      "title": "House whose tip touches the bottom (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i306_3/fixture.json",
       "type": "application/json",
-      "title": "QIE/i306_3"
+      "title": "Cube with a face lying inside another face"
     },
     {
       "rel": "item",
       "href": "./qie/i306_4/fixture.json",
       "type": "application/json",
-      "title": "QIE/i306_4"
+      "title": "Torus whose hole touches the side surfaces"
     },
     {
       "rel": "item",
       "href": "./qie/i307_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i307_1"
+      "title": "Cube with one reversed face (OGC test)"
     },
     {
       "rel": "item",
       "href": "./qie/i308_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/i308_1"
+      "title": "Cube with all normals pointing inward"
     },
     {
       "rel": "item",
       "href": "./qie/i308_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/i308_2"
+      "title": "Rotated cube with all normals pointing inward"
     },
     {
       "rel": "item",
       "href": "./qie/t203_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/t203_1"
+      "title": "Cube, one top point raised by 0.1"
     },
     {
       "rel": "item",
       "href": "./qie/t203_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/t203_2"
+      "title": "Cube, one top point raised by 0.01"
     },
     {
       "rel": "item",
       "href": "./qie/t203_3/fixture.json",
       "type": "application/json",
-      "title": "QIE/t203_3"
+      "title": "Cube, one top point raised by 0.001"
     },
     {
       "rel": "item",
       "href": "./qie/t203_4/fixture.json",
       "type": "application/json",
-      "title": "QIE/t203_4"
+      "title": "Cube, one top point raised by 0.0001"
     },
     {
       "rel": "item",
       "href": "./qie/t203_5/fixture.json",
       "type": "application/json",
-      "title": "QIE/t203_5"
+      "title": "Cube, one top point raised by 0.00001"
     },
     {
       "rel": "item",
       "href": "./qie/t302_1/fixture.json",
       "type": "application/json",
-      "title": "QIE/t302_1"
+      "title": "Cube, one top corner 10 cm off"
     },
     {
       "rel": "item",
       "href": "./qie/t302_2/fixture.json",
       "type": "application/json",
-      "title": "QIE/t302_2"
+      "title": "Cube, one top corner 1 cm off"
     },
     {
       "rel": "item",
       "href": "./qie/t302_3/fixture.json",
       "type": "application/json",
-      "title": "QIE/t302_3"
+      "title": "Cube, one top corner 1 mm off"
     },
     {
       "rel": "item",
       "href": "./qie/v001/fixture.json",
       "type": "application/json",
-      "title": "QIE/v001"
+      "title": "Valid unit cube"
     },
     {
       "rel": "item",
       "href": "./qie/v002/fixture.json",
       "type": "application/json",
-      "title": "QIE/v002"
+      "title": "Valid rotated cube"
     },
     {
       "rel": "item",
       "href": "./qie/v003/fixture.json",
       "type": "application/json",
-      "title": "QIE/v003"
+      "title": "Valid cube with a top made of three triangles"
     },
     {
       "rel": "item",
       "href": "./qie/v004/fixture.json",
       "type": "application/json",
-      "title": "QIE/v004"
+      "title": "Valid cube at big coordinates"
     },
     {
       "rel": "item",
       "href": "./qie/v005/fixture.json",
       "type": "application/json",
-      "title": "QIE/v005"
+      "title": "Valid cube at very big coordinates"
     },
     {
       "rel": "item",
       "href": "./qie/v006/fixture.json",
       "type": "application/json",
-      "title": "QIE/v006"
+      "title": "Valid cube with negative heights"
     },
     {
       "rel": "item",
       "href": "./qie/v007/fixture.json",
       "type": "application/json",
-      "title": "QIE/v007"
+      "title": "Valid real building"
     },
     {
       "rel": "item",
       "href": "./qie/v008/fixture.json",
       "type": "application/json",
-      "title": "QIE/v008"
+      "title": "Valid non-convex shape"
     },
     {
       "rel": "item",
       "href": "./qie/v009/fixture.json",
       "type": "application/json",
-      "title": "QIE/v009"
+      "title": "Valid cube with a pyramid roof"
     },
     {
       "rel": "item",
       "href": "./qie/v011/fixture.json",
       "type": "application/json",
-      "title": "QIE/v011"
+      "title": "Valid cube with extra faces filling a hole"
     },
     {
       "rel": "item",
       "href": "./qie/v012/fixture.json",
       "type": "application/json",
-      "title": "QIE/v012"
+      "title": "Cube with a T-junction, labelled valid"
     },
     {
       "rel": "item",
       "href": "./qie/v013/fixture.json",
       "type": "application/json",
-      "title": "QIE/v013"
+      "title": "Valid cube with a hole filled by one surface"
     },
     {
       "rel": "item",
       "href": "./qie/v014/fixture.json",
       "type": "application/json",
-      "title": "QIE/v014"
+      "title": "Valid square torus"
     },
     {
       "rel": "item",
       "href": "./val3dity/101/fixture.json",
       "type": "application/json",
-      "title": "V3D/101"
+      "title": "Cube with rings of only one and two points"
     },
     {
       "rel": "item",
       "href": "./val3dity/102/fixture.json",
       "type": "application/json",
-      "title": "V3D/102"
+      "title": "Cube with a vertex named twice in a row (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/104/fixture.json",
       "type": "application/json",
-      "title": "V3D/104"
+      "title": "Cube with a self-crossing top ring"
     },
     {
       "rel": "item",
       "href": "./val3dity/104_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/104_1"
+      "title": "Cube with two of three top triangles in one ring"
     },
     {
       "rel": "item",
       "href": "./val3dity/104_2/fixture.json",
       "type": "application/json",
-      "title": "V3D/104_2"
+      "title": "Cube with a side ring that closes on itself too early"
     },
     {
       "rel": "item",
       "href": "./val3dity/104_3/fixture.json",
       "type": "application/json",
-      "title": "V3D/104_3"
+      "title": "Cube with bundled top triangles meeting at a corner"
     },
     {
       "rel": "item",
       "href": "./val3dity/104_4/fixture.json",
       "type": "application/json",
-      "title": "V3D/104_4"
+      "title": "Cube with a 1 mm top fold seen as self-intersection"
     },
     {
       "rel": "item",
       "href": "./val3dity/201/fixture.json",
       "type": "application/json",
-      "title": "V3D/201"
+      "title": "Cube with two overlapping holes in the top face"
     },
     {
       "rel": "item",
       "href": "./val3dity/201_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/201_1"
+      "title": "Single polygon with a hole crossing its outline"
     },
     {
       "rel": "item",
       "href": "./val3dity/202/fixture.json",
       "type": "application/json",
-      "title": "V3D/202"
+      "title": "Cube with the same top hole written twice"
     },
     {
       "rel": "item",
       "href": "./val3dity/203/fixture.json",
       "type": "application/json",
-      "title": "V3D/203"
+      "title": "Cube with one of five top vertices raised"
     },
     {
       "rel": "item",
       "href": "./val3dity/203_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/203_1"
+      "title": "Drilled cube with one hole vertex raised"
     },
     {
       "rel": "item",
       "href": "./val3dity/203_2/fixture.json",
       "type": "application/json",
-      "title": "V3D/203_2"
+      "title": "Cube with one top vertex raised (second height)"
     },
     {
       "rel": "item",
       "href": "./val3dity/204_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/204_1"
+      "title": "Cube with a small fold in the top face"
     },
     {
       "rel": "item",
       "href": "./val3dity/204_valid_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/204_valid_1"
+      "title": "Valid cube with a 7 mm hump on one face"
     },
     {
       "rel": "item",
       "href": "./val3dity/204_valid_2/fixture.json",
       "type": "application/json",
-      "title": "V3D/204_valid_2"
+      "title": "Valid cube with a 7 mm dent in one face"
     },
     {
       "rel": "item",
       "href": "./val3dity/205/fixture.json",
       "type": "application/json",
-      "title": "V3D/205"
+      "title": "Cube with a disconnected top face interior (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/206/fixture.json",
       "type": "application/json",
-      "title": "V3D/206"
+      "title": "Cube with the top face hole lying beside it"
     },
     {
       "rel": "item",
       "href": "./val3dity/206_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/206_1"
+      "title": "Cube with an outside hole touching the top face"
     },
     {
       "rel": "item",
       "href": "./val3dity/207/fixture.json",
       "type": "application/json",
-      "title": "V3D/207"
+      "title": "Cube with a hole inside a hole on top"
     },
     {
       "rel": "item",
       "href": "./val3dity/207_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/207_1"
+      "title": "Cube with a ring nested in a nested ring"
     },
     {
       "rel": "item",
       "href": "./val3dity/207_2/fixture.json",
       "type": "application/json",
-      "title": "V3D/207_2"
+      "title": "Cube with doubly nested rings, using hole points"
     },
     {
       "rel": "item",
       "href": "./val3dity/208/fixture.json",
       "type": "application/json",
-      "title": "V3D/208"
+      "title": "Cube with a top hole running like the outline"
     },
     {
       "rel": "item",
       "href": "./val3dity/301/fixture.json",
       "type": "application/json",
-      "title": "V3D/301"
+      "title": "Flat cube with two faces"
     },
     {
       "rel": "item",
       "href": "./val3dity/301_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/301_1"
+      "title": "Cube with only three faces"
     },
     {
       "rel": "item",
       "href": "./val3dity/302/fixture.json",
       "type": "application/json",
-      "title": "V3D/302"
+      "title": "Cube without its bottom (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/302_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/302_1"
+      "title": "Cube with an open hole in the top face (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/302_2/fixture.json",
       "type": "application/json",
-      "title": "V3D/302_2"
+      "title": "GML cube, one top vertex 0.01 off"
     },
     {
       "rel": "item",
       "href": "./val3dity/303/fixture.json",
       "type": "application/json",
-      "title": "V3D/303"
+      "title": "Cube with a face touching it at one point"
     },
     {
       "rel": "item",
       "href": "./val3dity/303_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/303_1"
+      "title": "Two cubes sharing one vertex (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/303_2/fixture.json",
       "type": "application/json",
-      "title": "V3D/303_2"
+      "title": "Cube with a tunnel touching the side faces"
     },
     {
       "rel": "item",
       "href": "./val3dity/303_cs/fixture.json",
       "type": "application/json",
-      "title": "V3D/303_cs"
+      "title": "Open cube with a non-manifold vertex"
     },
     {
       "rel": "item",
       "href": "./val3dity/304_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/304_1"
+      "title": "Cube split by a middle face (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/304_2/fixture.json",
       "type": "application/json",
-      "title": "V3D/304_2"
+      "title": "Cube with one corner as a separate part"
     },
     {
       "rel": "item",
       "href": "./val3dity/305/fixture.json",
       "type": "application/json",
-      "title": "V3D/305"
+      "title": "Cube and one face in the air (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/305_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/305_1"
+      "title": "Two cubes, one above the other (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/306/fixture.json",
       "type": "application/json",
-      "title": "V3D/306"
+      "title": "House whose tip reaches below the ground (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/306_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/306_1"
+      "title": "House whose tip touches the bottom (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/307/fixture.json",
       "type": "application/json",
-      "title": "V3D/307"
+      "title": "Cube with one reversed face (val3dity test)"
     },
     {
       "rel": "item",
       "href": "./val3dity/307_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/307_1"
+      "title": "Cube with a two-part top, one part reversed"
     },
     {
       "rel": "item",
       "href": "./val3dity/401/fixture.json",
       "type": "application/json",
-      "title": "V3D/401"
+      "title": "Cube with a pyramid cavity piercing its top"
     },
     {
       "rel": "item",
       "href": "./val3dity/401_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/401_1"
+      "title": "Cube with an outside inner pyramid piercing it"
     },
     {
       "rel": "item",
       "href": "./val3dity/401_2/fixture.json",
       "type": "application/json",
-      "title": "V3D/401_2"
+      "title": "Cube with two cavities sharing a face"
     },
     {
       "rel": "item",
       "href": "./val3dity/401_3/fixture.json",
       "type": "application/json",
-      "title": "V3D/401_3"
+      "title": "Cube with two cavities sharing part of a face"
     },
     {
       "rel": "item",
       "href": "./val3dity/401_4/fixture.json",
       "type": "application/json",
-      "title": "V3D/401_4"
+      "title": "Cube with a cavity sharing its bottom face"
     },
     {
       "rel": "item",
       "href": "./val3dity/401_5/fixture.json",
       "type": "application/json",
-      "title": "V3D/401_5"
+      "title": "Cube split apart by a cavity touching three faces"
     },
     {
       "rel": "item",
       "href": "./val3dity/401_6/fixture.json",
       "type": "application/json",
-      "title": "V3D/401_6"
+      "title": "Cube with a cavity touching the bottom and two sides"
     },
     {
       "rel": "item",
       "href": "./val3dity/402_in_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/402_in_1"
+      "title": "Cube with the same cavity written twice"
     },
     {
       "rel": "item",
       "href": "./val3dity/403/fixture.json",
       "type": "application/json",
-      "title": "V3D/403"
+      "title": "Cube with its pyramid cavity lying outside"
     },
     {
       "rel": "item",
       "href": "./val3dity/404/fixture.json",
       "type": "application/json",
-      "title": "V3D/404"
+      "title": "Cube with its interior divided by a blocker"
     },
     {
       "rel": "item",
       "href": "./val3dity/405/fixture.json",
       "type": "application/json",
-      "title": "V3D/405"
+      "title": "Pyramid with all normals pointing inward"
     },
     {
       "rel": "item",
       "href": "./val3dity/501/fixture.json",
       "type": "application/json",
-      "title": "V3D/501"
+      "title": "Three cubes in a row, two overlapping by 1 cm"
     },
     {
       "rel": "item",
       "href": "./val3dity/501_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/501_1"
+      "title": "Cube with a second solid inside its cavity"
     },
     {
       "rel": "item",
       "href": "./val3dity/502/fixture.json",
       "type": "application/json",
-      "title": "V3D/502"
+      "title": "Three cubes, two of them identical"
     },
     {
       "rel": "item",
       "href": "./val3dity/503/fixture.json",
       "type": "application/json",
-      "title": "V3D/503"
+      "title": "Three cubes, one not connected"
     },
     {
       "rel": "item",
       "href": "./val3dity/601/fixture.json",
       "type": "application/json",
-      "title": "V3D/601"
+      "title": "Building with two parts overlapping by 50 units"
     },
     {
       "rel": "item",
       "href": "./val3dity/601_1/fixture.json",
       "type": "application/json",
-      "title": "V3D/601_1"
+      "title": "Real building, six parts overlapping by under 1 cm"
     },
     {
       "rel": "item",
       "href": "./val3dity/empty_primitive/fixture.json",
       "type": "application/json",
-      "title": "V3D/empty_primitive"
+      "title": "Composite solid with one empty solid"
     },
     {
       "rel": "item",
       "href": "./val3dity/inner_shell/fixture.json",
       "type": "application/json",
-      "title": "V3D/inner_shell"
+      "title": "Valid cube with a pyramid cavity"
     },
     {
       "rel": "item",
       "href": "./val3dity/invalid_json_cityjson/fixture.json",
       "type": "application/json",
-      "title": "V3D/invalid_json_cityjson"
+      "title": "CityJSON file with a missing brace"
     }
   ]
 }

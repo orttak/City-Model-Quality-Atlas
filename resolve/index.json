@@ -2762,6 +2762,143 @@
         }
       ]
     },
+    "citygml-3.0": {
+      "/req/global/gml": [
+        {
+          "text": "Document is valid against the CityGML 3.0 schemas",
+          "versions": "OGC 21-006r2 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:global-gml",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ],
+      "/req/global/referencinggeometries1": [
+        {
+          "text": "No geometry reference to another top-level feature",
+          "versions": "OGC 21-006r2 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:global-referencinggeometries1",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ],
+      "/req/global/referencinggeometries2": [
+        {
+          "text": "Surface holds the polygon, the space refers to it",
+          "versions": "OGC 21-006r2 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:global-referencinggeometries2",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ],
+      "/req/global/referencinggeometries3": [
+        {
+          "text": "No geometry shared between levels of detail",
+          "versions": "OGC 21-006r2 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:global-referencinggeometries3",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ],
+      "/req/global/referencinggeometries4": [
+        {
+          "text": "Shared wall: stored twice, related both ways",
+          "versions": "OGC 21-006r2 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:global-referencinggeometries4",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ],
+      "/req/core/reference": [
+        {
+          "text": "generalizesTo and relatedTo refer to city objects",
+          "versions": "OGC 21-006r2 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:core-reference",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ],
+      "/req/core/isorestrictions": [
+        {
+          "text": "Solid has an outer shell only",
+          "versions": "OGC 20-010 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:core-isorestrictions",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ],
+      "/req/construction/boundaries": [
+        {
+          "text": "Constructions, windows and doors: allowed boundary surfaces",
+          "versions": "OGC 21-006r2 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:con-boundaries",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ],
+      "/req/building/boundaries": [
+        {
+          "text": "Building, storey, unit, room: allowed boundary surfaces",
+          "versions": "OGC 21-006r2 (CityGML 3.0)",
+          "kind": "requirement",
+          "maps_to": [
+            {
+              "target": "CO-v3:bldg-boundaries",
+              "target_type": "requirement",
+              "relation": "same",
+              "note": "the OGC requirement itself"
+            }
+          ]
+        }
+      ]
+    },
     "citygmlhealer": {
       "GE_R_TOO_FEW_POINTS": [
         {

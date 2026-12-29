@@ -9,8 +9,27 @@
     "kind": "geometry",
     "level": "geometry"
   },
-  "citygml_classes": [
-    "shared vertex list of CityJSON, OBJ or POLY input (no counterpart in CityGML)"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "no",
+      "basis": "definition",
+      "note": "There is no shared vertex list."
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "no",
+      "basis": "definition",
+      "note": "There is no shared vertex list."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "vertices"
+      ],
+      "basis": "definition"
+    }
   ],
   "open_question": "In the code list of every val3dity version, not in its documentation. In 2.7.0 the line that raises it is commented out (validate_shell.cpp 78), so the code is listed but no longer raised.",
   "codes_in_sources": [
@@ -30,7 +49,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

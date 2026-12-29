@@ -2,6 +2,9 @@
   "type": "source",
   "id": "city-energy-analyst",
   "title": "City Energy Analyst",
+  "source_type": "tool",
+  "publisher": "ETH Zurich",
+  "summary": "Energy simulation for city quarters. Only its checks of the building input are used here.",
   "version": "commit 32cd05d4c6",
   "url": "https://github.com/architecture-building-systems/CityEnergyAnalyst",
   "licence": {
@@ -171,7 +174,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

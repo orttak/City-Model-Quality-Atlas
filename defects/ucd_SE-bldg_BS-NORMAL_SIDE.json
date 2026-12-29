@@ -10,14 +10,36 @@
     "level": "feature",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "bldg:_BoundarySurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:_BoundarySurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "con:AbstractConstructionSurface",
+        "core:ClosureSurface"
+      ],
+      "basis": "definition",
+      "note": "The rule is written down (20-010, section 6.4.3): surfaces of occupied spaces such as buildings point the same way as the shell of the solid, surfaces of unoccupied spaces such as rooms point the opposite way, into the room."
+    }
   ],
   "distinguish_from": [
     {
       "defect": "GE_S_ALL_POLYGONS_WRONG_ORIENTATION",
       "difference": "Geometry of the shell, or direction of a thematic surface.",
       "basis": "definition"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "CO-v3:core-surface-orientation",
+      "relation": "breaks"
     }
   ],
   "codes_in_sources": [
@@ -36,7 +58,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -49,6 +71,12 @@
       "href": "../guides/ucd_SE-bldg_BS-NORMAL_SIDE.json",
       "type": "application/json",
       "title": "Repair guide"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_core-surface-orientation.json",
+      "type": "application/json",
+      "title": "Surfaces face the observer: out of a building, into a room"
     },
     {
       "rel": "similar",

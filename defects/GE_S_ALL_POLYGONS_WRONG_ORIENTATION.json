@@ -10,8 +10,31 @@
     "level": "shell",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Solid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Solid"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Solid"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -146,6 +169,7 @@
   "fixtures": [
     {
       "fixture": "QIE/i308_1",
+      "title": "Cube with all normals pointing inward",
       "link": "label",
       "variant": "inside-out",
       "availability": "reference_only",
@@ -155,6 +179,7 @@
     },
     {
       "fixture": "QIE/i308_2",
+      "title": "Rotated cube with all normals pointing inward",
       "link": "label",
       "variant": "inside-out",
       "availability": "reference_only",
@@ -164,6 +189,7 @@
     },
     {
       "fixture": "V3D/405",
+      "title": "Pyramid with all normals pointing inward",
       "link": "label",
       "variant": "inside-out",
       "availability": "included",
@@ -177,7 +203,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

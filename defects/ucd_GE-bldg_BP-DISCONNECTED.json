@@ -10,8 +10,30 @@
     "level": "feature",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "bldg:BuildingPart"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:BuildingPart"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:BuildingPart"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "BuildingPart"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -49,6 +71,7 @@
   "fixtures": [
     {
       "fixture": "own/12_parts_apart",
+      "title": "Two building parts far apart",
       "link": "label",
       "variant": "parts-apart",
       "availability": "included",
@@ -62,7 +85,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

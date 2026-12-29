@@ -2,241 +2,301 @@
   "type": "Catalog",
   "id": "requirements",
   "title": "Requirements",
-  "description": "Requirements of the CityGML 2.0 standard on buildings and the core module.",
+  "description": "Requirements of CityGML 2.0 and 3.0 on buildings and the core module.",
   "links": [
     {
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-001.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-001 (OGC 12-019 (CityGML 2.0), 10.3.9 (1))"
+      "title": "Building and BuildingPart split follows the building"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-002.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-002 (OGC 12-019 (CityGML 2.0), 10.3.9 (2))"
+      "title": "LoD0 footprint and roof edge: 3D points at one height"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-003.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-003 (OGC 12-019 (CityGML 2.0), 10.3.9 (3))"
+      "title": "Building shell geometry per LoD, one LoD1 form only"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-004.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-004 (OGC 12-019 (CityGML 2.0), 10.3.9 (4))"
+      "title": "Building boundary surfaces: from LoD2, right types, reused"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-005.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-005 (OGC 12-019 (CityGML 2.0), 10.3.9 (5))"
+      "title": "Building shell curves only from LoD2 on"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-006.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-006 (OGC 12-019 (CityGML 2.0), 10.3.9 (6))"
+      "title": "Outer BuildingInstallation: from LoD2, smaller than a part"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-007.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-007 (OGC 12-019 (CityGML 2.0), 10.3.9 (7))"
+      "title": "BuildingInstallation surfaces: right types, from LoD2"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-008.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-008 (OGC 12-019 (CityGML 2.0), 10.3.9 (8))"
+      "title": "Openings only from LoD3 on, cut as holes in their surface"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-009.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-009 (OGC 12-019 (CityGML 2.0), 10.3.9 (9))"
+      "title": "Rooms only in LoD4, bounded by interior surface types"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-010.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-010 (OGC 12-019 (CityGML 2.0), 10.3.9 (10))"
+      "title": "IntBuildingInstallation: LoD4 only, in the right place"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-011.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-011 (OGC 12-019 (CityGML 2.0), 10.3.9 (11))"
+      "title": "IntBuildingInstallation surfaces have interior types"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-012.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-012 (OGC 12-019 (CityGML 2.0), 10.3.9 (12))"
+      "title": "Building boundary surface: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-013.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-013 (OGC 12-019 (CityGML 2.0), 10.3.9 (13))"
+      "title": "Outer installation: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-014.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-014 (OGC 12-019 (CityGML 2.0), 10.3.9 (14))"
+      "title": "Interior installation: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-015.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-015 (OGC 12-019 (CityGML 2.0), 10.3.9 (15))"
+      "title": "Building room: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-016.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-016 (OGC 12-019 (CityGML 2.0), 10.3.9 (16))"
+      "title": "Building part: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-017.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-017 (OGC 12-019 (CityGML 2.0), 10.3.9 (17))"
+      "title": "Building address: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-018.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-018 (OGC 12-019 (CityGML 2.0), 10.3.9 (18))"
+      "title": "Opening of a surface: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-019.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-019 (OGC 12-019 (CityGML 2.0), 10.3.9 (19))"
+      "title": "Door address: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-020.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-020 (OGC 12-019 (CityGML 2.0), 10.3.9 (20))"
+      "title": "Outer installation surface: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-021.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-021 (OGC 12-019 (CityGML 2.0), 10.3.9 (21))"
+      "title": "Interior installation surface: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-022.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-022 (OGC 12-019 (CityGML 2.0), 10.3.9 (22))"
+      "title": "Room boundary surface: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-023.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-023 (OGC 12-019 (CityGML 2.0), 10.3.9 (23))"
+      "title": "Room furniture: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-024.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-024 (OGC 12-019 (CityGML 2.0), 10.3.9 (24))"
+      "title": "Room installation: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-025.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-025 (OGC 12-019 (CityGML 2.0), 10.3.9 (25))"
+      "title": "Outer installation implicit geometry: inline or by reference"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-026.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-026 (OGC 12-019 (CityGML 2.0), 10.3.9 (26))"
+      "title": "Interior installation implicit geometry: inline or by reference"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-027.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-027 (OGC 12-019 (CityGML 2.0), 10.3.9 (27))"
+      "title": "Opening implicit geometry: inline or by reference"
     },
     {
       "rel": "item",
       "href": "./CO-bldg_BU-028.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-028 (OGC 12-019 (CityGML 2.0), 10.3.9 (28))"
+      "title": "Furniture implicit geometry: inline or by reference"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-001.json",
       "type": "application/json",
-      "title": "CO-core:Core-001 (OGC 12-019 (CityGML 2.0), 10.1.6 (1))"
+      "title": "CityModel holds only the allowed feature members"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-002.json",
       "type": "application/json",
-      "title": "CO-core:Core-002 (OGC 12-019 (CityGML 2.0), 10.1.6 (2))"
+      "title": "External reference names its system or the object URI"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-003.json",
       "type": "application/json",
-      "title": "CO-core:Core-003 (OGC 12-019 (CityGML 2.0), 10.1.6 (3))"
+      "title": "Address property has the right type"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-004.json",
       "type": "application/json",
-      "title": "CO-core:Core-004 (OGC 12-019 (CityGML 2.0), 10.1.6 (4))"
+      "title": "Pointer: implicit geometry rules belong to the core"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-005.json",
       "type": "application/json",
-      "title": "CO-core:Core-005 (OGC 12-019 (CityGML 2.0), 10.1.6 (5))"
+      "title": "City object member: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-006.json",
       "type": "application/json",
-      "title": "CO-core:Core-006 (OGC 12-019 (CityGML 2.0), 10.1.6 (6))"
+      "title": "Address of a feature: inline or by reference, not both"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-007.json",
       "type": "application/json",
-      "title": "CO-core:Core-007 (OGC 12-019 (CityGML 2.0), 8.3.3 (1))"
+      "title": "Implicit geometry property has the right type"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-008.json",
       "type": "application/json",
-      "title": "CO-core:Core-008 (OGC 12-019 (CityGML 2.0), 8.3.3 (2))"
+      "title": "Library object given by URI has a MIME type"
     },
     {
       "rel": "item",
       "href": "./CO-core_Core-009.json",
       "type": "application/json",
-      "title": "CO-core:Core-009 (OGC 12-019 (CityGML 2.0), 8.3.3 (3))"
+      "title": "ImplicitGeometry: inline or by reference, not both"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_bldg-boundaries.json",
+      "type": "application/json",
+      "title": "Building, storey, unit, room: allowed boundary surfaces"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_con-boundaries.json",
+      "type": "application/json",
+      "title": "Constructions, windows and doors: allowed boundary surfaces"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_core-isorestrictions.json",
+      "type": "application/json",
+      "title": "Solid has an outer shell only"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_core-reference.json",
+      "type": "application/json",
+      "title": "generalizesTo and relatedTo refer to city objects"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_core-surface-orientation.json",
+      "type": "application/json",
+      "title": "Surfaces face the observer: out of a building, into a room"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_global-gml.json",
+      "type": "application/json",
+      "title": "Document is valid against the CityGML 3.0 schemas"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_global-referencinggeometries1.json",
+      "type": "application/json",
+      "title": "No geometry reference to another top-level feature"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_global-referencinggeometries2.json",
+      "type": "application/json",
+      "title": "Surface holds the polygon, the space refers to it"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_global-referencinggeometries3.json",
+      "type": "application/json",
+      "title": "No geometry shared between levels of detail"
+    },
+    {
+      "rel": "item",
+      "href": "./CO-v3_global-referencinggeometries4.json",
+      "type": "application/json",
+      "title": "Shared wall: stored twice, related both ways"
     }
   ]
 }

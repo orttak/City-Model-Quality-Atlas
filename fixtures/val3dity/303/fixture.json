@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/303",
+  "title": "Cube with a face touching it at one point",
   "role": "defect",
   "description": "Unit cube with a face that touches it in one point.",
   "demonstrates": [
@@ -83,12 +84,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

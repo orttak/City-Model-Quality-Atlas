@@ -10,8 +10,31 @@
     "level": "polygon",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ],
+      "basis": "measured",
+      "evidence": "CityDoctor 3.18.3 gives the same codes for the same test model written as CityGML 2.0 and as 3.0"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "surface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -112,6 +135,7 @@
   "fixtures": [
     {
       "fixture": "HFT/SimpleSolid_SrefBS-GE-gml-PO-0005-T0001",
+      "title": "Gabled house, one wall hole inside another",
       "link": "label",
       "variant": "hole-in-hole",
       "availability": "included",
@@ -121,6 +145,7 @@
     },
     {
       "fixture": "QIE/i207_1",
+      "title": "Cube with nested rings in the top face",
       "link": "label",
       "variant": "hole-in-hole",
       "availability": "reference_only",
@@ -130,6 +155,7 @@
     },
     {
       "fixture": "V3D/207",
+      "title": "Cube with a hole inside a hole on top",
       "link": "label",
       "variant": "hole-in-hole",
       "availability": "included",
@@ -139,6 +165,7 @@
     },
     {
       "fixture": "V3D/207_1",
+      "title": "Cube with a ring nested in a nested ring",
       "link": "label",
       "variant": "double-nesting",
       "availability": "included",
@@ -152,7 +179,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

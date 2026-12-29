@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/306_1",
+  "title": "House whose tip touches the bottom (val3dity test)",
   "role": "defect",
   "description": "House whose tip touches the bottom.",
   "demonstrates": [
@@ -112,12 +113,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

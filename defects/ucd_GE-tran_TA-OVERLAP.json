@@ -10,9 +10,35 @@
     "level": "feature",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "tran:TrafficArea",
-    "tran:AuxiliaryTrafficArea"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "tran:TrafficArea",
+        "tran:AuxiliaryTrafficArea"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "tran:TrafficArea",
+        "tran:AuxiliaryTrafficArea",
+        "tran:TrafficSpace"
+      ],
+      "basis": "assumed",
+      "note": "The surfaces belong to traffic spaces (tran:TrafficSpace, tran:AuxiliaryTrafficSpace), and one road can be given in several granularities. Compare only surfaces of the same granularity."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "TrafficArea",
+        "AuxiliaryTrafficArea"
+      ],
+      "basis": "definition"
+    }
   ],
   "codes_in_sources": [
     {
@@ -47,7 +73,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

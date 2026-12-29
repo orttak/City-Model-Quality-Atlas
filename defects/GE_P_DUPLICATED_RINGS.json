@@ -10,8 +10,30 @@
     "level": "polygon",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "surface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -116,6 +138,7 @@
   "fixtures": [
     {
       "fixture": "QIE/i202_1",
+      "title": "Cube with a duplicate inner ring in the top face",
       "link": "label",
       "variant": "same-hole-twice",
       "availability": "reference_only",
@@ -125,6 +148,7 @@
     },
     {
       "fixture": "V3D/202",
+      "title": "Cube with the same top hole written twice",
       "link": "label",
       "variant": "same-hole-twice",
       "availability": "included",
@@ -138,7 +162,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

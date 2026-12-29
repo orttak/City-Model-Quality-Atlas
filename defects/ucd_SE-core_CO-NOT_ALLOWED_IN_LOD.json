@@ -10,8 +10,20 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "any feature"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "any feature"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "no",
+      "basis": "definition",
+      "note": "LoD no longer limits the object types: boundary surfaces, openings and rooms are allowed in LoD0 to LoD3, and LoD4 is gone (20-010, section 6.4.4). A delivery profile may still set limits."
+    }
   ],
   "requirements": [
     {
@@ -115,7 +127,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -133,37 +145,37 @@
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-004.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-004 (OGC 12-019 (CityGML 2.0), 10.3.9 (4))"
+      "title": "Building boundary surfaces: from LoD2, right types, reused"
     },
     {
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-005.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-005 (OGC 12-019 (CityGML 2.0), 10.3.9 (5))"
+      "title": "Building shell curves only from LoD2 on"
     },
     {
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-006.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-006 (OGC 12-019 (CityGML 2.0), 10.3.9 (6))"
+      "title": "Outer BuildingInstallation: from LoD2, smaller than a part"
     },
     {
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-008.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-008 (OGC 12-019 (CityGML 2.0), 10.3.9 (8))"
+      "title": "Openings only from LoD3 on, cut as holes in their surface"
     },
     {
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-009.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-009 (OGC 12-019 (CityGML 2.0), 10.3.9 (9))"
+      "title": "Rooms only in LoD4, bounded by interior surface types"
     },
     {
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-010.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-010 (OGC 12-019 (CityGML 2.0), 10.3.9 (10))"
+      "title": "IntBuildingInstallation: LoD4 only, in the right place"
     }
   ]
 }

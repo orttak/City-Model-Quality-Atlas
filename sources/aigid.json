@@ -1,7 +1,15 @@
 {
   "type": "source",
   "id": "aigid",
-  "title": "AIGID article with three examples",
+  "title": "Common errors when creating CityGML",
+  "source_type": "publication",
+  "publisher": "AIGID, Japan",
+  "summary": "Article with three frequent geometry errors, their causes and fixes.",
+  "citations": [
+    {
+      "text": "AIGID, Causes and fixes of geometry errors that often occur when creating CityGML, June 2025 (Japanese)"
+    }
+  ],
   "version": "2025",
   "licence": {
     "commercial_use": "unclear",
@@ -57,7 +65,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "QIE/i304_1",
+  "title": "Cube with an extra vertex on only one side of an edge",
   "role": "defect",
   "description": "Unit cube; only one of two neighbours has the extra vertex on the common edge.",
   "demonstrates": [
@@ -41,12 +42,13 @@
     "spdx": null,
     "note": "No licence stated. The file is not copied; fetch it from the source."
   },
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -58,7 +60,7 @@
       "rel": "source",
       "href": "../../../sources/qie-3dvalidation.json",
       "type": "application/json",
-      "title": "Unit tests of the OGC QIE, experiment 2"
+      "title": "OGC experiment test files"
     },
     {
       "rel": "defect",

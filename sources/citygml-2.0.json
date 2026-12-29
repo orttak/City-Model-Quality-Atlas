@@ -1,7 +1,16 @@
 {
   "type": "source",
   "id": "citygml-2.0",
-  "title": "OGC CityGML 2.0 Encoding Standard",
+  "title": "CityGML 2.0 standard",
+  "source_type": "specification",
+  "publisher": "Open Geospatial Consortium (OGC)",
+  "summary": "The standard itself: its conformance requirements for the core and building modules.",
+  "citations": [
+    {
+      "text": "OGC City Geography Markup Language (CityGML) Encoding Standard, OGC 12-019",
+      "url": "https://docs.ogc.org/is/12-019/12-019.html"
+    }
+  ],
   "version": "OGC 12-019",
   "url": "https://docs.ogc.org/is/12-019/12-019.html",
   "licence": {
@@ -690,7 +699,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

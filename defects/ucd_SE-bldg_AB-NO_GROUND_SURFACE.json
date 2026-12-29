@@ -10,9 +10,34 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "bldg:_AbstractBuilding",
-    "bldg:GroundSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:_AbstractBuilding",
+        "bldg:GroundSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:AbstractBuilding",
+        "con:GroundSurface"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Building",
+        "BuildingPart",
+        "GroundSurface"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -43,6 +68,7 @@
   "fixtures": [
     {
       "fixture": "own/02_no_ground_surface",
+      "title": "House with no GroundSurface on its ground polygon",
       "link": "label",
       "variant": "ground-label-lost",
       "availability": "included",
@@ -56,7 +82,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

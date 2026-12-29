@@ -10,15 +10,47 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "gml:Polygon",
-    "bldg:Room",
-    "bldg:_BoundarySurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:Polygon",
+        "bldg:Room",
+        "bldg:_BoundarySurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "gml:Polygon",
+        "bldg:BuildingRoom",
+        "core:AbstractThematicSurface"
+      ],
+      "basis": "definition",
+      "note": "/req/global/referencinggeometries2 (21-006r2): a polygon stored with a boundary surface may not be stored again in the space; the space refers to it. The solid may also refer to surfaces of an installation. No numbered requirement asks for a boundary surface for every polygon."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "BuildingRoom",
+        "semantics"
+      ],
+      "basis": "definition",
+      "note": "The polygon has no semantic surface: its entry in semantics.values is null."
+    }
   ],
   "requirements": [
     {
       "requirement": "CO-bldg:BU-009",
       "relation": "breaks_part",
+      "note": "the same for the solid of a room"
+    },
+    {
+      "requirement": "CO-v3:global-referencinggeometries2",
+      "relation": "related",
       "note": "the same for the solid of a room"
     }
   ],
@@ -48,7 +80,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -66,7 +98,13 @@
       "rel": "requirement",
       "href": "../requirements/CO-bldg_BU-009.json",
       "type": "application/json",
-      "title": "CO-bldg:BU-009 (OGC 12-019 (CityGML 2.0), 10.3.9 (9))"
+      "title": "Rooms only in LoD4, bounded by interior surface types"
+    },
+    {
+      "rel": "requirement",
+      "href": "../requirements/CO-v3_global-referencinggeometries2.json",
+      "type": "application/json",
+      "title": "Surface holds the polygon, the space refers to it"
     }
   ]
 }

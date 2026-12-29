@@ -1,0 +1,85 @@
+{
+  "type": "requirement",
+  "id": "CO-v3:core-isorestrictions",
+  "title": "Solid has an outer shell only",
+  "format": "CityGML 3.0",
+  "standard": "OGC 20-010 (CityGML 3.0 conceptual model)",
+  "section": "7.2.1",
+  "module": "core",
+  "citygml_classes": [
+    "gml:Solid"
+  ],
+  "violated_when": "A solid has an inner shell. The rule is in the conceptual model; the GML encoding does not repeat it and the GML schema lets inner shells through.",
+  "wording": "own words, not the text of the standard",
+  "related_defects": [
+    {
+      "defect": "ucd:GE_SO_DUPLICATED_SHELLS",
+      "relation": "breaks",
+      "note": "the defect needs an inner shell, which is not allowed here at all"
+    },
+    {
+      "defect": "ucd:GE_SO_INNER_SHELL_OUTSIDE",
+      "relation": "breaks",
+      "note": "the defect needs an inner shell, which is not allowed here at all"
+    },
+    {
+      "defect": "ucd:GE_SO_INTERIOR_DISCONNECTED",
+      "relation": "breaks",
+      "note": "the defect needs an inner shell, which is not allowed here at all"
+    },
+    {
+      "defect": "ucd:GE_SO_INTERSECTION_SHELLS",
+      "relation": "breaks",
+      "note": "the defect needs an inner shell, which is not allowed here at all"
+    }
+  ],
+  "codes_in_sources": [
+    {
+      "source": "citygml-3.0",
+      "code": "/req/core/isorestrictions",
+      "text": "Solid has an outer shell only",
+      "versions": "OGC 20-010 (CityGML 3.0)",
+      "kind": "requirement",
+      "relation": "same",
+      "note": "the OGC requirement itself"
+    }
+  ],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "City Model Quality Atlas"
+    },
+    {
+      "rel": "parent",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "requirements"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE_SO_DUPLICATED_SHELLS.json",
+      "type": "application/json",
+      "title": "Duplicated shells in a solid"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE_SO_INNER_SHELL_OUTSIDE.json",
+      "type": "application/json",
+      "title": "Inner shell outside the solid"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE_SO_INTERIOR_DISCONNECTED.json",
+      "type": "application/json",
+      "title": "Solid interior disconnected"
+    },
+    {
+      "rel": "defect",
+      "href": "../defects/ucd_GE_SO_INTERSECTION_SHELLS.json",
+      "type": "application/json",
+      "title": "Shells of a solid intersect"
+    }
+  ]
+}

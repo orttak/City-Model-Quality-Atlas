@@ -10,9 +10,33 @@
     "level": "surface aggregate",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:CompositeSurface",
-    "gml:MultiSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:CompositeSurface",
+        "gml:MultiSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:CompositeSurface",
+        "gml:MultiSurface"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "CompositeSurface",
+        "MultiSurface"
+      ],
+      "basis": "definition"
+    }
   ],
   "distinguish_from": [
     {
@@ -73,7 +97,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

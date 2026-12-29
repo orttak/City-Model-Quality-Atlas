@@ -10,8 +10,33 @@
     "level": "feature",
     "iso19157_element": "DQ_QuantitativeAttributeAccuracy"
   },
-  "citygml_classes": [
-    "bldg:_AbstractBuilding"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:_AbstractBuilding"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "changed",
+      "classes": [
+        "bldg:AbstractBuilding",
+        "con:Height"
+      ],
+      "basis": "definition",
+      "note": "measuredHeight is replaced by con:height, which holds the value, what was measured between which two points (highReference, lowReference) and the status measured or estimated. Compare the geometry between the same two points."
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Building",
+        "BuildingPart"
+      ],
+      "basis": "definition"
+    }
   ],
   "codes_in_sources": [
     {
@@ -38,7 +63,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

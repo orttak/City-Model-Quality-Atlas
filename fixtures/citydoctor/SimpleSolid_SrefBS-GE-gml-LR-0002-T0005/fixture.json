@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0002-T0005",
+  "title": "Gabled house, repeated point leaves too few different points",
   "role": "defect",
   "description": "Gabled house; a roof ring repeats a point and has too few different points left, so both validators report the point count instead.",
   "demonstrates": [
@@ -106,12 +107,13 @@
     "holder": "Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart",
     "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
   },
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -123,7 +125,7 @@
       "rel": "source",
       "href": "../../../sources/citydoctor.json",
       "type": "application/json",
-      "title": "CityDoctor2"
+      "title": "CityDoctor 2"
     },
     {
       "rel": "defect",

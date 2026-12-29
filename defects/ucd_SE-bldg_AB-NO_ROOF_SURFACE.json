@@ -10,9 +10,34 @@
     "level": "feature",
     "iso19157_element": "DQ_ConceptualConsistency"
   },
-  "citygml_classes": [
-    "bldg:_AbstractBuilding",
-    "bldg:RoofSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:_AbstractBuilding",
+        "bldg:RoofSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:AbstractBuilding",
+        "con:RoofSurface"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "Building",
+        "BuildingPart",
+        "RoofSurface"
+      ],
+      "basis": "definition"
+    }
   ],
   "decidable_from": "observation",
   "variants": [
@@ -65,6 +90,7 @@
   "fixtures": [
     {
       "fixture": "own/01_no_roof_surface",
+      "title": "House with no RoofSurface on its roof polygons",
       "link": "label",
       "variant": "roof-label-lost",
       "availability": "included",
@@ -78,7 +104,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "HFT/SimpleSolid_SrefBS-GE-gml-LR-0003-T0002",
+  "title": "Gabled house, roof ring ends almost meet (tolerance case)",
   "role": "boundary_case",
   "description": "Gabled house; first and last point of a roof ring are less than 0.1 apart.",
   "demonstrates": [
@@ -111,12 +112,13 @@
     "holder": "Beuth Hochschule für Technik Berlin, Hochschule für Technik Stuttgart",
     "note": "Licence of the repository. The header field 'Lizenz:' of the file, where present, is empty."
   },
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -128,7 +130,7 @@
       "rel": "source",
       "href": "../../../sources/citydoctor.json",
       "type": "application/json",
-      "title": "CityDoctor2"
+      "title": "CityDoctor 2"
     },
     {
       "rel": "defect",

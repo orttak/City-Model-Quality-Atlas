@@ -10,8 +10,30 @@
     "level": "composite solid",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:CompositeSolid"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:CompositeSolid"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:CompositeSolid"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "CompositeSolid"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -50,6 +72,7 @@
   "fixtures": [
     {
       "fixture": "V3D/503",
+      "title": "Three cubes, one not connected",
       "link": "label",
       "variant": "detached-solid",
       "availability": "included",
@@ -63,7 +86,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/601_1",
+  "title": "Real building, six parts overlapping by under 1 cm",
   "role": "defect",
   "description": "Real building with six parts that overlap by less than 1 cm.",
   "demonstrates": [
@@ -25,12 +26,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Part of an open dataset of The Hague; the licence of that data is not stated. Not copied."
   },
+  "format": "CityJSON 1.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

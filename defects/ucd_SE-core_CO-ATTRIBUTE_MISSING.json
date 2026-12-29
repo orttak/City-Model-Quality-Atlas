@@ -10,8 +10,30 @@
     "level": "feature",
     "iso19157_element": "DQ_CompletenessOmission / DQ_NonQuantitativeAttributeCorrectness"
   },
-  "citygml_classes": [
-    "any feature"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "any feature"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "any feature"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "yes",
+      "classes": [
+        "any feature"
+      ],
+      "basis": "definition"
+    }
   ],
   "variants": [
     {
@@ -163,6 +185,7 @@
   "fixtures": [
     {
       "fixture": "own/14_no_solid",
+      "title": "House without lod2Solid",
       "link": "label",
       "variant": "no-solid",
       "availability": "included",
@@ -176,7 +199,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

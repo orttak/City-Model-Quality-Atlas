@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "V3D/303_1",
+  "title": "Two cubes sharing one vertex (val3dity test)",
   "role": "defect",
   "description": "Two unit cubes that share one vertex.",
   "demonstrates": [
@@ -87,12 +88,13 @@
     "holder": "3D geoinformation research group, TU Delft",
     "note": "Licence of the repository; no separate statement for the data."
   },
+  "format": "POLY",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

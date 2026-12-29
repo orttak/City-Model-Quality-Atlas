@@ -10,8 +10,31 @@
     "level": "triangulated surface",
     "iso19157_element": "DQ_TopologicalConsistency"
   },
-  "citygml_classes": [
-    "gml:TriangulatedSurface"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "gml:TriangulatedSurface"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "gml:TriangulatedSurface"
+      ],
+      "basis": "definition"
+    },
+    {
+      "format": "CityJSON 2.0",
+      "applies": "changed",
+      "classes": [
+        "CompositeSurface of TINRelief"
+      ],
+      "basis": "definition",
+      "note": "There is no triangulated surface type; a TINRelief is a CompositeSurface."
+    }
   ],
   "open_question": "The source sentence says the error is a closed boundary. The baseline read it only as TIN rule broken. Nobody checked what the PLATEAU checker tests.",
   "codes_in_sources": [
@@ -31,7 +54,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",

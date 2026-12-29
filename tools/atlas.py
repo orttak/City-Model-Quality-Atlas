@@ -1,4 +1,4 @@
-"""CityGML Quality Atlas: build, check and resolve.
+"""City Model Quality Atlas: build, check and resolve.
 
   python tools/atlas.py build                       write links, catalogues, indexes and 3D scenes from the records
   python tools/atlas.py check                       validate everything; needs `pip install jsonschema`
@@ -6,8 +6,9 @@
 
 The records in defects/, requirements/, guides/, sources/ and fixtures/ are written by hand.
 The keys in GENERATED, every catalog.json, index.json, resolve/index.json and scene.json are written by `build`.
+`build` also fills in a missing format, sha256 or bytes of a test file. It never changes one that is there.
 """
-import hashlib, json, sys
+import hashlib, json, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -18,10 +19,10 @@ GENERATED = ("codes_in_sources", "fixtures", "links")
 FOLDER = {"V3D": "val3dity", "HFT": "citydoctor", "QIE": "qie"}  # short id prefixes used by the records; others equal the folder
 GROUPS = {
     "defects": "Defect concepts: what can be wrong, independent of any tool.",
-    "requirements": "Requirements of the CityGML 2.0 standard on buildings and the core module.",
+    "requirements": "Requirements of CityGML 2.0 and 3.0 on buildings and the core module.",
     "sources": "Tools, standards and papers, each with its own codes and their mapping to defects or requirements.",
     "guides": "Repair knowledge for each defect: causes, tested repairs, risks, evidence needed.",
-    "fixtures": "Test geometries, each linked to the defect and variant it shows.",
+    "fixtures": "Test models, each linked to the defect and variant it shows.",
 }
 
 
@@ -56,11 +57,7 @@ def dump(data, compact=False):
 
 
 def title_of(rec):
-    if rec["type"] == "requirement":
-        return f"{rec['id']} ({rec['standard']}, {rec['section']})"
-    if rec["type"] == "guide":
-        return "Repair guide"
-    return rec.get("title") or rec["id"]
+    return "Repair guide" if rec["type"] == "guide" else rec["title"]
 
 
 def link(rel, src, dst, title, media="application/json"):
@@ -131,17 +128,17 @@ def generate():
     for p, r in recs.items():
         t, i = r["type"], r["id"]
         group = p.split("/")[0]
-        links = [link("root", p, "catalog.json", "CityGML Quality Atlas"), link("parent", p, f"{group}/catalog.json", group)]
+        links = [link("root", p, "catalog.json", "City Model Quality Atlas"), link("parent", p, f"{group}/catalog.json", group)]
         to = lambda rel, rid: links.append(link(rel, p, path_of(by_id[rid]), title_of(by_id[rid])))
         if t in ("defect", "requirement"):
             r["codes_in_sources"] = codes.get(i, [])
         if t == "defect":
-            r["fixtures"] = [{"fixture": f["id"], "link": d["link"], **({"variant": d["variant"]} if d.get("variant") else {}), "availability": f["availability"],
+            r["fixtures"] = [{"fixture": f["id"], "title": f["title"], "link": d["link"], **({"variant": d["variant"]} if d.get("variant") else {}), "availability": f["availability"],
                               "repaired_versions": len(f.get("repairs", [])), "scene": f["id"] in scenes, "href": link("", p, path_of(f), "")["href"]} for f, d in shown.get(i, [])]
             to("guide", "guide:" + i)
             for x in r.get("requirements", []): to("requirement", x["requirement"])
             for x in r.get("distinguish_from", []): to("similar", x["defect"])
-            index.append({"id": i, "title": r["title"], "definition": r["definition"], **{k: r["category"][k] for k in ("domain", "level")}, "citygml_classes": r["citygml_classes"],
+            index.append({"id": i, "title": r["title"], "definition": r["definition"], **{k: r["category"][k] for k in ("domain", "level")}, "formats": [{k: x[k] for k in ("format", "applies", "classes") if k in x} for x in r["formats"]],
                           "codes": sorted({f"{c['source']} {c['code']}" for c in r["codes_in_sources"] if c["code"]}), "fixtures": len(r["fixtures"]),
                           "scenes": sum(x["scene"] for x in r["fixtures"]), "repair_knowledge": by_id["guide:" + i]["evidence_level"], "href": p})
         if t == "requirement":
@@ -158,22 +155,49 @@ def generate():
     for group, text in GROUPS.items():
         p = f"{group}/catalog.json"
         out[p] = dump({"type": "Catalog", "id": group, "title": group.capitalize(), "description": text, "links":
-                       [link("root", p, "catalog.json", "CityGML Quality Atlas"), link("parent", p, "catalog.json", "CityGML Quality Atlas")]
-                       + [link("item", p, q, r["id"] if r["type"] in ("fixture", "guide") else title_of(r)) for q, r in recs.items() if q.startswith(group + "/")]})
+                       [link("root", p, "catalog.json", "City Model Quality Atlas"), link("parent", p, "catalog.json", "City Model Quality Atlas")]
+                       + [link("item", p, q, f"Repair guide: {by_id[r['defect']]['title']}" if r["type"] == "guide" else r["title"]) for q, r in recs.items() if q.startswith(group + "/")]})
     p = "catalog.json"
-    out[p] = dump({"type": "Catalog", "id": "citygml-quality-atlas", "title": "CityGML Quality Atlas", "description":
-                   "Reference library on defects in CityGML building models: which defect a code stands for, how it differs from similar ones, test geometries, and what is known about its repair.",
-                   "links": [link("root", p, p, "CityGML Quality Atlas"), link("agents", p, "AGENTS.md", "How agents use and extend this catalogue", "text/markdown"),
-                             link("describedby", p, "README.md", "Overview", "text/markdown"), link("index", p, "index.json", "All defects in one file"),
+    out[p] = dump({"type": "Catalog", "id": "city-model-quality-atlas", "title": "City Model Quality Atlas", "description":
+                   "Defects, rules and test models for 3D city models in CityGML and CityJSON: which defect a code stands for, how it differs from similar ones, test models, and what is known about its repair.",
+                   "links": [link("root", p, p, "City Model Quality Atlas"), link("agents", p, "AGENTS.md", "How agents use and extend this catalogue", "text/markdown"),
+                             link("describedby", p, "README.md", "Overview", "text/markdown"), link("index", p, "index.json", "All defects, sources, requirements and test models in one file"),
                              link("resolve", p, "resolve/index.json", "Source and code to defect or requirement")]
                    + [link("child", p, f"{g}/catalog.json", g.capitalize()) for g in GROUPS]
                    + [link("schema", p, q.relative_to(ROOT).as_posix(), q.name, "application/schema+json") for q in sorted((ROOT / "schemas").glob("*.json"))]})
-    out["index.json"] = dump({"title": "All defects", "defects": index})
+    out["index.json"] = dump({"title": "All defects, sources, requirements and test models", "defects": index,
+                              "sources": [{**{k: s[k] for k in ("id", "title", "source_type", "publisher", "summary", "version")}, "codes": len({c["code"] or c.get("text") for c in s["codes"] if c["kind"] != "no_code"}), "href": path_of(s)} for s in of("source")],
+                              "requirements": [{**{k: q[k] for k in ("id", "title", "format", "module", "section", "citygml_classes")}, "href": path_of(q)} for q in of("requirement")],
+                              "fixtures": [{**{k: f[k] for k in ("id", "title", "role")}, "source": f["source"]["source"], "scene": f["id"] in scenes, "href": path_of(f)} for f in of("fixture")]})
     out["resolve/index.json"] = dump({"title": "Source, code, version to defect or requirement", "how_to_read": "The relation says what the code is compared with the target: 'narrower' = the code covers less than the defect.", "sources": resolve})
     return out
 
 
+def format_of(path):
+    """Format and version as the file itself states them; None if it does not."""
+    if path.suffix in (".poly", ".obj"): return path.suffix[1:].upper()
+    text = path.read_text(encoding="utf-8", errors="replace")
+    m = re.search(r"http://www\.opengis\.net/citygml/(?:building/)?(\d\.\d)" if path.suffix == ".gml" else r'"version"\s*:\s*"(\d\.\d)"', text)
+    return m and ("CityGML " if path.suffix == ".gml" else "CityJSON ") + m[1]
+
+
+def fill_from_files():
+    for p, r in load().items():
+        if r["type"] == "fixture" and r.get("files") and not r.get("format"):
+            found = format_of((ROOT / p).parent / r["files"][0]["path"])
+            if found:
+                r["format"] = found
+                (ROOT / p).write_text(dump(r), encoding="utf-8", newline="\n")
+        missing = [f for f in r.get("files", []) + r.get("repairs", []) if not f.get("sha256")] if r["type"] == "fixture" else []
+        for f in missing:
+            data = (ROOT / p).parent.joinpath(f["path"]).read_bytes()
+            f["sha256"] = hashlib.sha256(data).hexdigest()
+            if f in r.get("files", []): f["bytes"] = len(data)
+        if missing: (ROOT / p).write_text(dump(r), encoding="utf-8", newline="\n")
+
+
 def build():
+    fill_from_files()
     new = generate()
     for p in ROOT.glob("fixtures/*/*/scene.json"):
         if p.relative_to(ROOT).as_posix() not in new:
@@ -196,18 +220,29 @@ def check():
         for e in validate[r["type"].replace("_", "-")].iter_errors(r):
             say(p, f"{'/'.join(map(str, e.path))}: {e.message[:200]}")
         if path_of(r) != p: say(p, f"id {r['id']} belongs into {path_of(r)}")
+    for text in re.findall(r"```json\n(.*?)```", (ROOT / "CONTRIBUTING.md").read_text(encoding="utf-8"), re.S):  # the examples must follow the schemas too
+        r = json.loads(text)
+        for f in r.get("files", []): f.update(sha256="0" * 64, bytes=0)  # filled in by build
+        for e in validate[r["type"]].iter_errors(r): say("CONTRIBUTING.md", f"example {r['id']}: {e.message[:200]}")
     if errors: return errors  # the checks below rely on the structure
 
     by_id = {}
     for p, r in recs.items():
         if r["id"] in by_id: say(p, f"id {r['id']} used twice")
         by_id[r["id"]] = r
+    titles = {}
+    for p, r in recs.items():
+        if "title" not in r: continue
+        if re.search(r"_|\.(gml|json|poly|obj)\b", r["title"]): say(p, f"title '{r['title']}' looks like a code or file name; write what a person would call it")
+        if titles.setdefault((r["type"], r["title"].lower()), p) != p: say(p, f"title '{r['title']}' is also used by {titles[r['type'], r['title'].lower()]}")
     def ref(p, rid, *types):
         if by_id.get(rid, {}).get("type") not in types: say(p, f"{rid} is not a known {' or '.join(types)}")
     for p, r in recs.items():
         t = r["type"]
         if t == "defect":
             ref(p, "guide:" + r["id"], "guide")
+            names = [x["format"] for x in r["formats"]]
+            for x in {x for x in names if names.count(x) > 1}: say(p, f"{x} is listed twice in formats")
             for x in r.get("distinguish_from", []): ref(p, x["defect"], "defect")
             for x in r.get("requirements", []): ref(p, x["requirement"], "requirement")
         if t == "requirement":
@@ -228,6 +263,7 @@ def check():
                 ref(p, d["defect"], "defect")
                 if d.get("variant") and d["variant"] not in {v["id"] for v in by_id.get(d["defect"], {}).get("variants", [])}: say(p, f"{d['defect']} has no variant {d['variant']}")
             folder = (ROOT / p).parent
+            if r.get("files") and (folder / r["files"][0]["path"]).is_file() and format_of(folder / r["files"][0]["path"]) not in (None, r.get("format")): say(p, f"format is {r.get('format')}, the file says {format_of(folder / r['files'][0]['path'])}")
             listed = {f["path"]: f for f in r.get("files", []) + r.get("repairs", [])}
             on_disk = {q.relative_to(folder).as_posix() for q in folder.rglob("*") if q.is_file()} - {"fixture.json", "scene.json"}
             for name in on_disk ^ set(listed): say(p, f"{name} is {'not listed in the record' if name in on_disk else 'missing'}")
@@ -261,7 +297,9 @@ def resolve(source, code):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     cmd = sys.argv[1:]
-    if cmd == ["build"]: build()
+    if cmd == ["build"]:
+        try: build()
+        except KeyError as e: sys.exit(f"build stopped at {e}: a record lacks a field or points to a record that does not exist. Run `python tools/atlas.py check`; it names the file.")
     elif cmd == ["check"]:
         found = check()
         print("\n".join(found) or "ATLAS OK")

@@ -1,6 +1,7 @@
 {
   "type": "fixture",
   "id": "QIE/v003",
+  "title": "Valid cube with a top made of three triangles",
   "role": "control",
   "description": "Cube whose top consists of three triangles.",
   "source": {
@@ -29,12 +30,13 @@
     "note": "No licence stated. The file is not copied; fetch it from the source."
   },
   "demonstrates": [],
+  "format": "CityGML 2.0",
   "links": [
     {
       "rel": "root",
       "href": "../../../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
@@ -46,7 +48,7 @@
       "rel": "source",
       "href": "../../../sources/qie-3dvalidation.json",
       "type": "application/json",
-      "title": "Unit tests of the OGC QIE, experiment 2"
+      "title": "OGC experiment test files"
     }
   ]
 }

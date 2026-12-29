@@ -10,8 +10,22 @@
     "level": "feature",
     "iso19157_element": "DQ_QuantitativeAttributeAccuracy"
   },
-  "citygml_classes": [
-    "bldg:_AbstractBuilding"
+  "formats": [
+    {
+      "format": "CityGML 2.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:_AbstractBuilding"
+      ]
+    },
+    {
+      "format": "CityGML 3.0",
+      "applies": "yes",
+      "classes": [
+        "bldg:AbstractBuilding"
+      ],
+      "basis": "definition"
+    }
   ],
   "codes_in_sources": [
     {
@@ -38,7 +52,7 @@
       "rel": "root",
       "href": "../catalog.json",
       "type": "application/json",
-      "title": "CityGML Quality Atlas"
+      "title": "City Model Quality Atlas"
     },
     {
       "rel": "parent",
